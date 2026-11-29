@@ -679,4 +679,192 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Infographic of an aeroponic arrangement in a screen house. Young potato plants from the TPS nursery stand in holes in the lid of a dark chamber; inside, their roots hang in the air and many small red and cream seed tubers form on stolons, fed by a fine mist from nozzles, with a pump returning the water to a tank below. Labels: Young plants from the TPS nursery; Lid keeps the chamber dark; Seed tubers form on stolons; Roots hang in the air; Fine mist feeds the roots; Water returns to the tank. Panel: Picked as they grow, a gloved hand picking tubers into a tray. Comparison: In the soil, 7 to 8 tubers; in aeroponics, 70 to 100 seed tubers. Bottom line: These small seed tubers are planted out as seed for the next potato crop. Pedaver.com.",
   "kp235-img-01.jpg":
     "Infographic of the PQNK alley cropping model. Top: a bird's-eye view of long mulched beds running north to south, in a repeating pattern of three crop beds of turmeric, then two tree beds of mixed fruit trees (citrus, guava, mango) and tall timber trees, labelled 3 crop beds and 2 tree beds. The sun's path runs from Morning in the east to Evening in the west, with tree shadows labelled Moving shade sweeping across the turmeric beds; wind arrows from the side are labelled Windbreak; a compass reads North to South. Bottom: a cross-section of one tree bed and three turmeric beds under thick straw mulch, labelled Mulch 5 to 6 in., with falling tree leaves labelled Leaves feed the mulch, deep tree roots, turmeric rhizomes in dark soil, and Cool, living soil.",
+  "kp17-img-01.jpg":
+    "Drawing titled Over All Layout Plan: a one-acre field seen from above, drawn as long parallel beds running the length of the field, marked Wide across the top and Length down the side. Beds of fruit trees in plan view alternate with beds of field crops, with small tractor symbols in the alleys and the project boundary drawn as a red dashed line.",
+  "kp17-img-03.jpg":
+    "Drawing titled (PQNK) Typical One Acre Multi Fruit Plants & Crops Elevation Detail: a side view along a fruit bed, with tall date palms 20 feet apart, smaller fruit plants 5 feet apart between them, crop plants at their feet and a person for scale. Labels: Date palm, Fruit plants, Raised bed, Mulching minimum 5 to 6 inches, Soil.",
+  "kp17-img-04.jpg":
+    "Drawing titled (PQNK) Typical One Acre Multi Fruit Plants & Crops Section Detail: a cross-section across the field showing fruit-plant beds with date palms and fruit trees, separated by several narrower crop beds with vegetables, all raised above water channels and temporary water channels. Labels: Date palm, Fruit plants, Raised bed, Mulching minimum 5 to 6 inches, Fruit plants beds, Crops beds, Temporary water channel, Water channels, Soil.",
+  "kp99-img-01.jpg":
+    "Illustration of a one-acre vegetable farm worked by a family: people kneeling at metal seedling-block frames on raised beds, trays of young seedlings being carried, rows of lettuce, cabbage and maize on mulched beds, and a small shaded nursery, in early morning light.",
+  "kp99-img-02.jpg":
+    "Drawing of the seedling-block frame: a square metal grid frame 36 inches by 36 inches with two handles, divided into 36 cells of 6 inches, made of 2-inch by 1-inch metal pipe.",
+  "kp99-img-09.jpg":
+    "Photograph of a field of young vegetable plants in long, straight rows on raised beds, with trees on the horizon.",
+  "kp122-img-01.jpg":
+    "Illustration titled The Lush Planet: the Earth glowing green with forests and oceans, birds and a deer around it. Labels: Lush green continents, Diverse life, Mineral richness within the soil.",
+  "kp122-img-02.jpg":
+    "Slide titled What factors contributed to the decline between 1958 and the present day? Pictures of smoking power-station chimneys and an old truck under Emissions from fossil fuels, and a tractor ploughing under Industrial agriculture, with the labels Destruction of soil system, Agrochemicals (a fertiliser bag marked 10-20-10 with Cadmium salts) and Drowning of microbes (a flooded field). A red bubble reads: There are three times more carbon dioxide in the soil, which is being released by plowing. Footer: In just 62 years, the ecosystem collapsed, which sustained for millions of years… Vegetation & soil maintained the balance - industrial crop production processes imbalanced the ecosystem by evaporating water & releasing CO2 absorbed by plants & retained by soil!",
+  "kp122-img-03.jpg":
+    "Illustration titled Disruption & Decline, The Agricultural Crossroads: a man standing where a path forks. The left road reads Augment evolved practices without regard for ecosystem impacts; the right road reads Study natural ecosystems and align farming with nature's processes.",
+  "kp122-img-04.jpg":
+    "Slide titled Agriculture Story, with the note Agriculture has overlooked science, resulting in costly consequences. Drawings of ancient farmers with digging sticks and hoes, a farmer ploughing with a buffalo, a farmer behind a pair of oxen, and a tractor with a disc plough labelled WMD: Weapon of Mass Destruction. Captions: Evolved Method: Burying Seeds for Thousands of Years, Ignoring the Natural Ecosystem; Mechanization accelerated the deterioration of natural systems; Ancient/Conventional/Industrial (ACI) Agriculture: A Destructive Production System.",
+  "kp122-img-05.jpg":
+    "Slide titled Fungi converted rock to dirt, and microbes made it soil. ACI turned it back to Dirt. PQNK is regenerating the SOIL. Arrows lead from a rock (Mycorrhizae) to dirt (Microbes) to a handful of dark soil under straw (Human), and back by an arrow labelled Learned human to cracked, dry soil. A box reads: Microorganisms turned dirt into fertile soil, but industrial agriculture has reverted it to lifeless dirt. Footer: ACI: Ancient practices augmented to Conventional and to devastating Industrial.",
+  "kp122-img-06.jpg":
+    "Slide titled Path of Cover-Up Technologies. Down the left: Ancient, Conventional (Sustained till 1958, Fellow-land, Animal grazing), Transition to industrial (Groundbreaker for devastation: Tillage & Agrochemicals) and Industrial (Augmentation of tillage to space agrochemicals). Right: Industrial Organic Food, with Organic farming is a hideous extension of industrial agriculture; Supplemented LOOT: Cashing on health pretext; Stage is set for additional LOOT: Highest cost of production, Lowest food quality, Flourishing Pharma, Controlling food, Benefitting from shortages; All of it is self-created; Making mandatory use of fiddled Seed further fractures the natural ecosystem. The entire set was designed to provide precise solutions for more overall control. Footer: Suffer the masses for larger benefit is the big game.",
+  "kp122-img-07.jpg":
+    "Illustration titled The True Cost of Industrial Food Production. Environmental Costs: CO2, three times more carbon dioxide released from soil; water pollution and depletion; biodiversity loss. Human Costs: declining nutritional content in food; rising health issues; farmer dependency on input suppliers; economic vulnerability for producers; control of food systems by corporations.",
+  "kp122-img-08.jpg":
+    "Illustration titled Renewal & Restoration: a tractor ploughing a field beside a young tree, with the points: Tilled agriculture has reached its most destructive potential; Soil disturbance disrupts natural plant support systems; \"Requires\" chemical interventions; Perpetuates a cycle of dependency and degradation; Results in profit loss for farmers and poor food quality.",
+  "kp122-img-09.jpg":
+    "Illustration titled PQNK, The Regenerative Solution: a young plant growing from soil beside a tree. Text: PQNK stands for Paedar Qudratti Nizam Kashatqari. Meaning: regenerative & sustainable Pristine Organic Farming System. Pronounced as \"picnic\". Core principles: minimal soil disturbance, quality mulch coverage, appropriate irrigation, and working with natural processes.",
+  "kp122-img-10.jpg":
+    "Illustration titled How PQNK Works: a tree whose roots run down through layers labelled Rock, Dirt and Soil. Beside it: Re-establishes the natural rock → dirt → soil cycle; Supports mycorrhizal fungi networks; Promotes healthy microbe populations; Builds carbon-rich, water-retentive soil; Creates disease and pest resistance naturally.",
+  "kp122-img-11.jpg":
+    "Drawing of an orange tractor pulling a disc plough.",
+  "kp122-img-12.jpg":
+    "Drawing of early farmers working the soil with digging sticks and hoes, and a farmer ploughing with an ox.",
+  "kp122-img-13.jpg":
+    "Drawing of a farmer guiding a wooden plough pulled by a pair of oxen.",
+  "kp122-img-14.jpg":
+    "Photograph of a field flooded with water between rows of young crop plants.",
+  "kp122-img-15.jpg":
+    "Photograph of young wheat plants growing up through a thick layer of straw mulch on a bed.",
+  "kp122-img-16.jpg":
+    "Photograph of a dense stand of tall, healthy wheat plants in the field.",
+  "kp122-img-17.jpg":
+    "Slide titled PQNK specific machines. One-time application: Subsoiler to break the hardpan; Bed shaper to make permanent beds; Expected results permanent beds (beds 42 inches wide on a 58-inch track, furrows 16 inches wide at the top, 9 inches deep and 8 inches at the bottom). Crop after crop: SIPP, Slit Insertion Precision Planter (No-till), with the parts labelled Live mulch crimper, Mulcher tines, Seed depth controller & slit insertion, Seed box & singular, Seeder driver & side presser. Note: Five rows, all crops planter suitable for 65 to 85 HP tractors.",
+  "kp122-img-18.jpg":
+    "Photograph of a large group of farmers and participants gathered for a photo on the lawn in front of a house.",
+  "kp122-img-19.jpg":
+    "Photograph of a field demonstration: a tractor with a planter working a field while a crowd of farmers walks behind and watches.",
+  "kp122-img-20.jpg":
+    "Illustration titled For Environmentalists: a young woman with a tablet shaking hands with an older farmer in overalls, a boy beside them, in front of green fields.",
+  "kp122-img-21.jpg":
+    "Photograph of a man in white clothes and a cap standing in a tall stand of sugarcane.",
+  "kp122-img-22.jpg":
+    "Photograph labelled Mulching & planting on PQNK: a green planter working through tall cover-crop residue, cutting it into mulch while planting.",
+  "kp122-img-23.jpg":
+    "Photograph of a dense, healthy crop of young sugarcane.",
+  "kp122-img-24.jpg":
+    "Photograph of vine crops with large green leaves and yellow flowers growing along mulched beds.",
+  "kp122-img-27.jpg":
+    "Infographic in four panels. For Farmers: reduced input costs (fertilizers, pesticides, irrigation), improved yield stability, enhanced crop resilience to climate extremes, greater profit retention. For Consumers: more nutritious food, reduced chemical exposure, better taste and quality, connection to natural food systems, improved health outcomes. For the Environment: carbon sequestration, water conservation, biodiversity protection, reduced pollution, climate change mitigation. For Communities: food security, economic resilience, reduced healthcare costs, sustainable livelihoods, environmental health.",
+  "kp122-img-28.jpg":
+    "Illustration of a farmer kneeling beside young plants next to a signpost that reads Document changes in soil health, input costs, and yields.",
+  "kp122-img-30.jpg":
+    "Illustration titled For Consumers: a woman in a shop holding a bag marked PQNK Grown and a basket of vegetables, with icons of a question mark, a handshake, an apple, a loudspeaker and a label.",
+  "kp126-img-01.jpg":
+    "Badge reading Celebration 50 Years Anniversary, in gold on black.",
+  "kp126-img-13.jpg":
+    "Photograph of an award ceremony: a man in a dark suit handing over an award while other men look on.",
+  "kp126-img-19.jpg":
+    "Photograph of officials and farmers gathered around a pipe pouring water from a solar water pump.",
+  "kp126-img-20.jpg":
+    "Photograph of officials in suits at the inauguration of a solar water pump, one pointing ahead.",
+  "kp126-img-21.jpg":
+    "Photograph of rows of solar panels on frames in a dry field, with water flowing from the pump into a channel.",
+  "kp126-img-22.jpg":
+    "Photograph of a rice transplanter loaded with seedling mats, with a worker beside it in a dry field.",
+  "kp126-img-29.jpg":
+    "Photograph labelled Wheat on PQNK in Balochistan, No irrigation, no agrochemicals: a green wheat crop in rows.",
+  "kp126-img-30.jpg":
+    "Photograph of a green precision planter behind a tractor, working through crop residue.",
+  "kp126-img-32.jpg":
+    "Photograph of an infrared thermometer pointed at bare soil, reading 66.0.",
+  "kp126-img-33.jpg":
+    "Photograph of a tractor pulling a green planter with yellow seed boxes through tall residue, a man walking beside it.",
+  "kp126-img-34.jpg":
+    "Photograph of young crop plants growing in rows on raised beds, seen along a furrow.",
+  "kp126-img-35.jpg":
+    "Photograph of a hand holding a thick clump of wheat tillers from a single planting.",
+  "kp126-img-36.jpg":
+    "Photograph of a uniform field of wheat coming into ear, in long rows on beds.",
+  "kp126-img-37.jpg":
+    "Photograph of a green wheat crop in rows on beds, with date palms behind.",
+  "kp126-img-38.jpg":
+    "Photograph of a large, even field of young green wheat.",
+  "kp126-img-39.jpg":
+    "Photograph of young corn plants in rows on raised beds, with water standing in the furrow between them.",
+  "kp126-img-43.jpg":
+    "Photograph of a man in white clothes and a cap standing in a tall stand of sugarcane.",
+  "kp126-img-44.jpg":
+    "Photograph of a dense crop of young sugarcane.",
+  "kp126-img-45.jpg":
+    "Photograph of four men talking in a sugarcane field.",
+  "kp126-img-49.jpg":
+    "Two photographs compared: top, Conventional practice of garlic production, a bare, thin crop; bottom, PQNK production system for Garlic, a full, green crop on beds.",
+  "kp126-img-50.jpg":
+    "Photograph of a field where onion or garlic bulbs have been lifted and laid in rows on the beds.",
+  "kp126-img-51.jpg":
+    "Photograph of a dense, healthy stand of garlic.",
+  "kp126-img-52.jpg":
+    "Photograph of a smiling boy holding a bunch of large, white, freshly lifted garlic bulbs.",
+  "kp126-img-53.jpg":
+    "Photograph of a garlic crop in rows on beds, with a man walking in the field.",
+  "kp126-img-57.jpg":
+    "Photograph of a citrus tree in an orchard with tall grass and weeds growing as ground cover.",
+  "kp126-img-58.jpg":
+    "Photograph of a mango tree in full bloom, with flower panicles and small young fruits.",
+  "kp126-img-59.jpg":
+    "Photograph of a citrus tree loaded with ripe orange fruit.",
+  "kp126-img-60.jpg":
+    "Two photographs titled Mango orchard on death row, recovered within just nine months with PQNK - Mango Research Station Sujjabad reports: the same mango tree in September 2019, dry and dying, and in July 2020, full and green.",
+  "kp126-img-61.jpg":
+    "Photograph of a row of citrus trees laden with oranges, beside a straw-covered strip.",
+  "kp126-img-64.jpg":
+    "Photograph of a crop growing among tall grasses and green cover in the field.",
+  "kp126-img-65.jpg":
+    "Photograph of tall crop plants growing beside a straw-mulched strip.",
+  "kp126-img-71.jpg":
+    "Photograph of a peanut plant pulled up, its roots heavy with peanut pods.",
+  "kp126-img-72.jpg":
+    "Photograph of a large, even field of a green crop in rows.",
+  "kp126-img-73.jpg":
+    "Photograph of a dense row of young green plants.",
+  "kp126-img-74.jpg":
+    "Photograph of a field of a low green crop in neat rows.",
+  "kp126-img-75.jpg":
+    "Photograph of chilli plants laden with red and green chillies.",
+  "kp126-img-76.jpg":
+    "Photograph of a market yard with red dried chillies spread in large heaps on the ground and traders walking among them.",
+  "kp126-img-77.jpg":
+    "Photograph of tomato plants with clusters of green tomatoes.",
+  "kp126-img-80.jpg":
+    "Banner reading One Acre Prosperity Model on PQNK, Bio diversity: Nectrine, Guava, Date, Lemon & Peach, with the PQNK logo, over a background of fruit trees.",
+  "kp126-img-81.jpg":
+    "Photograph of a subsoiler mounted on a tractor, its shank lifted above the soil, ready to break the hardpan.",
+  "kp126-img-86.jpg":
+    "Pedaver slide titled Beyond greed: our call for collaboration to build a food system that nourishes everyone, with bullet points on directed agricultural research since the Second World War, the PQNK process and machines being complete, and a call for training farms, machinery support and a natural food chain, beside three photographs.",
+  "kp126-img-89.jpg":
+    "Photograph of a large group of trainees and participants seated and standing for a group photo on the lawn in front of a house.",
+  "kp126-img-92.jpg":
+    "Diagram titled The Crucial Role of Process in Productivity: Trained Manpower leads to Process (supported by Finance, Value Addition, Application Tools and Marketing), which leads to Viable Productivity, then to Import substitution & Exports, and finally to Sustainable Prosperity.",
+  "kp135-img-01.jpg":
+    "Illustration titled Potato Production Systems Compared, Conventional Deep Burial vs PQNK Surface Mulch Planting. Left, Conventional Potato Farming: a tractor on bare ridged soil with potatoes buried deep. Right, PQNK (Paedar Qudratti Nizam Kashatqari) System: raised beds under thick straw mulch, with potato plants above and tubers forming just under the mulch.",
+  "kp135-img-07.jpg":
+    "Photograph labelled Potato stamping: young potato plants whose stems and leaves have been gently pressed down by a roller stamper.",
+  "kp140-img-01.jpg":
+    "Photograph of a PQNK wheat ear lying on a digital scale.",
+  "kp140-img-02.jpg":
+    "Photograph of a conventional wheat ear lying on a digital scale, for comparison.",
+  "kp140-img-03.jpg":
+    "Slide titled What should be in soil? Water & vapours 25% overall; Air 25% overall; Organic matter 5%, we have about 0.5%; Sand (largest) 40% dry soil; Silt (finer) 25% dry soil; Clay (finest) 25% dry soil. When sand, silt, clay, and humus are each present in mentioned quantities, it is a good loam.",
+  "kp140-img-04.jpg":
+    "Pedaver slide of a jar test: a soil sample shaken and settled in water in a glass jar, its layers labelled soil sample, shaken & settled, organic matter, clay, silt and sand. Caption: Cloudy water in the top of the jar indicates plenty of clay.",
+  "kp140-img-05.jpg":
+    "Pedaver slide titled Effects of soil temperatures: 21 C (70 F): 100% moisture used for growth; 38 C (100 F): 15% moisture used for growth, 85% moisture lost through evaporation and transpiration; 50 C (122 F): organic matter burn out; 54 C (130 F): 100% moisture lost through evaporation and transpiration; 60 C (140 F): soil biota/bacteria die.",
+  "kp140-img-07.jpg":
+    "Pedaver slide titled Corn in Wheat - Garlic, with Asif Sharif speaking in a video window. The text, cut at the left edge, says weather is changing erratically, temperatures are touching 30C while wheat is forming ears, and advises planting corn on both sides of the bed to shade wheat and garlic. Two photographs show rows of young corn growing between rows of wheat. Footer: Think smart, use PQNK to overcome weather manipulations.",
+  "kp140-img-08.jpg":
+    "Slide over a green field, cut at the left edge: Raised bed, No-Till, Precision planting is the End-to-End solution: 1. No runoff water, no loss of topsoil; 2. Total water absorption; 3. No surface and capillary evaporation water loss; 4. Maximum water use efficiency, better than drip; 5. No need for tillage & agrochemicals; 6. Very low cost of production; 7. Times better yield; 8. Higher export quality organic plus produce. www.facebook.com/pedaver.",
+  "kp158-img-01.jpg":
+    "Screenshot of an email from Norman Thomas Uphoff to Asif Sharif, 21 June 2025, subject This sounds pretty grim: Dear Asif, I had not been keeping track of the agroclimate in South Asia, but it looks like Pakistan is getting a triple whammy, an expression that you might have learned while in North Carolina. Dreadful, dreadful. Possibly if SRI and SCI crops show greater resilience, this could help to persuade farmers (and government) to get on board with SRI and SCI. If you put any pictures, text and numbers together on this, I will be glad to help polish as this could be a teachable moment, which could put at least a little silver lining on this huge black cloud! I hope that you are keeping well, Norman.",
+  "kp158-img-02.jpg":
+    "Screenshot of Asif Sharif's reply, 22 June 2025: Dear Norman, After years of dedicated involvement in process development and on-ground testing by thousands of practicing farmers, we have concluded that SRI/SCI is not a comprehensive solution to the existing challenges, global warming, erratic climate events, water scarcity, soil degradation, rising production costs, and the declining nutritional density and diversity of our food. Many entities advocate for regenerative agriculture under various names, yet none fully grasp the root causes or offer viable, practical solutions. Unfortunately, those who do understand are often influenced by input supply companies. At this point, SRI/SCI can serve as a reference, but the name is irrelevant. Instead, we must promote a comprehensive solution already practiced by hundreds of thousands of farmers, a solution that is rapidly gaining traction and debunking myths perpetuated by interest groups for commercial gain. We should focus not on names, fame, awards, or rewards, but on delivering real solutions. The fundamental additions needed in SRI/SCI are: 1. No soil inundation with water; 2. No-tillage practices; 3. Soil covered with thick organic mulch. Soil temperature is a key driver of warming, a problem that cannot be solved without organic mulch cover. Bare soil is 30°C warmer than mulched soil. It's time to reset the fundamental principles of SRI/SCI. Regards, Asif Sharif.",
+  "kp158-img-03.jpg":
+    "Screenshot of Asif Sharif's email to Norman Thomas Uphoff of 25 June 2025, beginning Dear Norman, I am not disputing the benefits that SRI has provided in alleviating poverty; its full text follows below.",
+  "kp158-img-04.jpg":
+    "Screenshot of the email exchange in which Norman Thomas Uphoff asks about seeds sown in ploughed soil and Asif Sharif answers in bold italics; the full text follows below.",
+  "kp160-img-01.jpg":
+    "Diagram of watermelon pruning: a main stem branching into sub-branches, each ending in a single round green fruit.",
+  "kp160-img-02.jpg":
+    "Photograph of a trellis tunnel of bamboo and wire over a raised bed beside a water-filled furrow, with crops growing on the bed.",
+  "kp160-img-03.jpg":
+    "Pedaver slide titled Transition from Irrigation regime to Soil Moisture Management (SMM): 1. Flood irrigation, 2. Furrow irrigation, 3. Sprinkler and drip irrigation, 4. Raised bed irrigation (grouped as Periodical irrigations), 5. Soil Moisture Management (SMM, Ecosystem Science), with photographs labelled Flood, Sprinkler, Drip, Furrow and Raised-bed.",
+  "kp160-img-04.jpg":
+    "Screenshot of a WhatsApp message in the PQNK 3 by Pedaver group from Farmer Gaubharat Organic, replying to the watermelon PDF: Sir, I have no words to express my gratitude. Your understanding of farming is truly exceptional, and I believe you are a gift from God to humanity and nature. You generously spend your valuable time answering each of my questions with such depth and clarity, and I am overwhelmed by your kindness. Thank you from the bottom of my heart. Your contribution to nature is priceless, and your guidance is helping us overcome our mental blocks. PQNK is not just a farming technique, it is a revolution in agriculture.",
+  "kp177-img-01.jpg":
+    "Illustration titled The Broken Chain, The Restoration of Symbiosis: two hands pulling apart a chain. On the left, over cracked dry land, the broken links are labelled ACI Soil, Hollow Food and Sick Body; on the right, over green fields at sunrise, a chain woven with roots and leaves is labelled Living Soil, PQNK Plant and Vital Human Body.",
 };
