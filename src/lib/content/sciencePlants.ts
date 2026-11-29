@@ -186,7 +186,7 @@ export const cropAfterCrop = {
 export const biodiversityProtection = {
   title: "Biodiversity Changes Plant Protection",
   body: "Crops exist within biological food webs. Greater functional biodiversity creates more ecological relationships through which pest and disease populations may be moderated, and PQNK therefore seeks biological regulation rather than permanent chemical dependence.",
-  caveat: "This is not a claim that all pests disappear, that pesticides can never be required, that every organism is beneficial, or that intervention is impossible during transition. The detailed mechanism belongs to a future Crop Protection Science treatment.",
+  caveat: "This is not a claim that insects disappear: they still visit the crop, but where every PQNK step is followed pest pressure stays below 2% and is gone within days, from the first season, with no pesticide. The mechanism is set out in Crop Protection Science.",
 };
 
 export const plantHealth = {

@@ -265,7 +265,7 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Nutrition during transition", "Routine fertiliser programmes are common.", "4 kg NP/acre with furrow water only when genuine deficiency is observed during crops 1–3; repeat only if needed.", "Conditional PQNK safety net."],
     ["Sucrose", "Varies with variety, maturity, climate and management.", "PQNK field records report 10–14% in some comparisons.", "Field records; confirm by mill or laboratory analysis."],
     ["Yield", "Varies widely by variety, environment and management.", "Documented PQNK cases report over 2,000 maunds per acre, up to 2,800 maunds (about 112 t).", "Field records; compare with the local conventional baseline."],
-    ["Pest and disease pressure", "Red rot, borers, mites and other problems may require management.", "Routine pesticide use avoided; biological regulation encouraged; targeted intervention allowed when verified pressure reaches the transition threshold.", "Monitor; no crop is immune."],
+    ["Pest and disease pressure", "Red rot, borers, mites and others are sprayed.", "No pesticide; BT, predators and the plant’s immunity keep pressure below 2% where every step is followed.", "PQNK rule: below 2%."],
     ["Trash management", "Burning or removal is still used in some systems.", "Retain suitable dry trash as mulch; green tops may be used as fodder; mulcher for broad-acre residue distribution.", "PQNK standard."],
   ] },
   "ch38-table-00.png": { headers: ["Month", "Avg day high °C", "Avg night low °C", "Day length h", "Avg RH"], rows: [

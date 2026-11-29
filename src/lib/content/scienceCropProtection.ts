@@ -90,8 +90,8 @@ export const lundgrenCorrection = {
 export const biologicalRegulation = {
   title: "Biological Regulation",
   mechanisms: ["predators", "parasitoids", "microbial pathogens", "entomopathogenic fungi", "bacteria", "viruses", "food-web relationships", "habitat effects", "plant physiological resistance/tolerance", "biodiversity-mediated regulation"],
-  guardrail: "No single mechanism guarantees control.",
-  statement: "Predator presence does not guarantee control.",
+  guardrail: "No single organism does the work alone.",
+  statement: "BT, the predator team and the plant's own immune system protect the crop together.",
   systemNote: "The system is ecological regulation, not replacing one pesticide with one predator.",
 };
 

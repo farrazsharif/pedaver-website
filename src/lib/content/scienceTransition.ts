@@ -178,7 +178,7 @@ export const supplementation = {
   body: [
     "A regenerating field may occasionally show that biological functions are not yet fully meeting crop demand. PQNK allows limited supplementation where actual crop condition demonstrates need. Visible nutrient deficiency may justify limited NP supplementation.",
     "This does not redefine PQNK as a fertilizer programme. It recognises that biological recovery is a process.",
-    "Likewise, serious pest pressure during transition may occasionally justify intervention while biodiversity and ecological regulation rebuild.",
+    "Pests are different: where every PQNK step is followed, pest pressure stays below 2% and is gone within days, even in the first transition crop, and no spray is needed. Pressure above 2% points to a missed step, most often over-irrigation.",
   ],
   question: "Is the intervention supporting recovery, or replacing the system again?",
   distinction: {

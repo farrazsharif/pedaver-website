@@ -108,14 +108,14 @@ export const biologicalRegulation = {
   insectPresenceBody:
     "An insect observed on a crop is not automatically evidence of economic crop damage. PQNK does not seek biological emptiness.",
   decisionHierarchy: ["Presence", "Population", "Damage", "Economic significance", "Management decision"],
-  transitionCaveat: "During transition, biological regulation may not yet be fully established, and intervention may still be justified when actual crop risk requires it.",
+  transitionCaveat: "Even during transition, where every PQNK step is followed, pest pressure stays below 2% and is gone within days; pressure above 2% points to a missed step to put right, not a reason to spray.",
 };
 
 export const predatorHabitat = {
   title: "Predators Require Habitat Too",
   body: "Predators themselves require habitat, food and continuity. Permanent biological cover, living roots, crop diversity and reduced disturbance help maintain the habitat predators depend on.",
   statement: "Biological regulation requires biological continuity.",
-  caveat: "Predator presence does not guarantee control.",
+  caveat: "Predators protect the crop where their habitat is kept continuous.",
 };
 
 export const disease = {
@@ -274,7 +274,7 @@ export const notDisorder = {
 export const duringTransition = {
   title: "Biodiversity During Transition",
   body: "Biodiversity does not return instantly when tillage or chemicals stop. Habitat recovery may require root recolonization, organic cover, pore recovery, fungal development, microbial reorganization, predator–prey establishment and time.",
-  interventionNote: "Temporary intervention can still be necessary.",
+  interventionNote: "Temporary nutritional support (4 kg NP) or weed control can still be needed in the first crops; pests need no spray where every step is followed.",
   question: "Is the intervention supporting recovery, or replacing the system again?",
   linkLabel: "Continue with the PQNK Transition Model",
   linkHref: "/science/transition",

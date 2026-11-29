@@ -128,7 +128,7 @@ export const productionFunctions: ScienceTopic[] = [
     name: "Natural Crop Protection",
     tagline: "Restoring Biological Regulation",
     summary:
-      "Natural ecosystems are not free of insects, fungi or microorganisms. They remain productive because biological populations exist within relationships. PQNK approaches crop protection through biodiversity, plant condition, habitat and ecological regulation rather than assuming that the presence of an organism automatically requires eradication. Corrective intervention may still be necessary during transition: the direction of travel is toward biological regulation rather than routine chemical protection.",
+      "Natural ecosystems are not free of insects, fungi or microorganisms. They remain productive because biological populations exist within relationships. PQNK approaches crop protection through biodiversity, plant condition, habitat and ecological regulation rather than assuming that the presence of an organism automatically requires eradication. Where every PQNK step is followed, pest pressure stays below 2% from the first season, even in transition, and no chemical protection is needed.",
     futureRoute: "/science/crop-protection",
   },
 ];
