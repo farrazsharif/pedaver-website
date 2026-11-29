@@ -6283,6 +6283,31 @@ export const papers: Paper[] = [
       "Raising TPS is technical work; a farmer or group that can do it is no longer tied to buying seed tubers every season.",
     ],
   },
+  {
+    slug: "shade-for-turmeric-trees-in-pqnk-alleys",
+    kpNumber: 235,
+    libraryDate: "2026-11-29",
+    category: "Crop-Specific Guides",
+    title: "Shade for Turmeric: Trees in PQNK Alleys Against Summer Heat",
+    summary:
+      "A farmer whose turmeric was damaged by a long hot, dry spell asked which trees to plant for shade and later timber income. The PQNK answer: living, mulched soil first, then the alley cropping model, two beds of mixed fruit and timber trees after every three crop beds, laid out north to south.",
+    publishedDate: "2026-11-29",
+    pdfPath: "/papers/shade-for-turmeric-trees-in-pqnk-alleys.pdf",
+    abstract: [
+      "Turmeric is planted in March and April and harvested at the end of October or in November, when the cold dries its leaves, so it stands in the field through the hottest months. A farmer on the Ghaggar flood plain in Sirsa, Haryana, India, lost much of his turmeric to a long spell of high temperature without rain and asked which timber trees to plant to shade the crop without harming its yield or quality.",
+      "Heat damage begins in bare, hot soil. The first protection is a permanent bed under at least 5 to 6 inches of organic mulch, where the soil stays cool, water and air stay in the right proportion, and the living soil makes its own micro-environment around the plants.",
+      "The second is the PQNK alley cropping model: after every three crop beds, two beds of mixed fruit and timber trees, running north to south. The tree lines make the farm cooler and more humid, break hot winds and earn an income around the year, while their moving shade relieves the crop without ever leaving it in shade all day.",
+    ],
+    keyTakeaways: [
+      "Turmeric stands in the field from March or April to October or November, through the whole hot season.",
+      "Heat damage starts below, in bare, hot, dry soil, before the leaves scorch.",
+      "Permanent beds under 5 to 6 inches (13 to 15 cm) of organic mulch keep the soil cool and alive; the mulch may touch the stems.",
+      "PQNK alley cropping: after every three crop beds, two beds of mixed trees, for income around the year, a cooler and more humid farm, and a windbreak.",
+      "Rows run north to south, so the shade of each tree line sweeps across the alley and no bed stays in shade all day.",
+      "Mix fruit trees (citrus, guava, mango) with timber trees (poplar, Melia dubia, shisham), and favour deep-rooted trees whose leaves feed the mulch.",
+      "Prune lower branches to keep the canopy high, and thin a thick canopy after four or five years; prunings go back onto the beds as mulch.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

@@ -17839,6 +17839,102 @@
 "why":"how a plant reproduces by true seed from the flower and by tubers from the soil"
 }
 ]
+},
+{
+"slug":"shade-for-turmeric-trees-in-pqnk-alleys",
+"primarySubject":"Protecting turmeric from summer heat waves on PQNK: living mulched soil first, then the alley cropping model of two tree beds after every three crop beds, laid out north to south, with mixed fruit and timber trees",
+"questionsAnswered":[
+"How do I protect turmeric (haldi) from summer heat and long dry spells?",
+"Which trees should I plant to shade turmeric?",
+"Does turmeric grow well under the shade of trees?",
+"What is the PQNK alley cropping model?",
+"How many crop beds and tree beds are used in PQNK alley cropping?",
+"Why should beds and tree rows run north to south?",
+"Which fruit and timber trees can be grown in the tree beds of an alley?",
+"How does mulch protect a crop from heat?"
+],
+"keywords":[
+"turmeric",
+"haldi",
+"shade",
+"heat wave",
+"summer heat",
+"dry spell",
+"alley cropping",
+"tree beds",
+"crop beds",
+"north to south",
+"moving shade",
+"windbreak",
+"mulch",
+"permanent raised beds",
+"micro-environment",
+"timber trees",
+"fruit trees",
+"poplar",
+"Melia dubia",
+"shisham",
+"citrus",
+"guava",
+"mango",
+"pruning",
+"Sirsa",
+"Haryana",
+"Ghaggar"
+],
+"geography":"Sirsa, Haryana, India as the case; global",
+"crops":[
+"Turmeric",
+"Chilli",
+"Citrus",
+"Guava",
+"Mango"
+],
+"fieldProblems":[
+"Heat Stress on Crop",
+"Soil Temperature Extremes",
+"Bare / Exposed Soil",
+"Drought / Water Scarcity"
+],
+"problemFamily":[
+"Heat, Weather & Climate",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Agroforestry / Windbreaks",
+"Shade Cropping",
+"Intercropping / Companion Planting",
+"Surface Mulching (General)",
+"Permanent Raised Bed Formation",
+"Pruning (General)"
+],
+"machineryTools":[],
+"climateType":[
+"Heat / Heatwave-Prone",
+"Semi-Arid"
+],
+"scientificDomains":[
+"Climate",
+"Production Architecture",
+"Soil"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover",
+"Maximum Biodiversity",
+"No Soil Disturbance"
+],
+"productionStages":[
+"Establishment",
+"Vegetative Growth"
+],
+"evidenceType":"Field Observation",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/climate",
+"why":"how tree lines and mulched living soil cool a farm and protect a crop from heat"
+}
+]
 }
 
 ]
