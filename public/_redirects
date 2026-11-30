@@ -20,3 +20,54 @@ https://www.pedaver.com/*  https://pedaver.com/:splat  301!
 # Short share link for the complete PQNK book (2026-11-08): the book page carries the cover as its link preview.
 /book     /books/natural-ecosystem-science/   301
 /book/    /books/natural-ecosystem-science/   301
+
+# Old SkyHost/WordPress addresses Google still tries (with the trailing slash, 2026-11-30).
+/index.php                                   /                  301
+/pqnk-paedar-qudratti-nizam-e-kashatqari/    /science/          301
+/advisory/                                   /field-evidence/   301
+/sample-page/                                /founder/          301
+/pqnk-community/                             /ask/              301
+
+# Long pedaver.com links wrap onto a second line in our PDFs, and Google follows the first half
+# as a link. Each half-address goes to its page (from a scan of every PDF in public/, 2026-11-30;
+# a half that could mean several pages goes to the library).
+/books/natural-ecosystem-science/soil-moisture-              /books/natural-ecosystem-science/soil-moisture-management/   301
+/books/natural-ecosystem-science/the-                        /books/natural-ecosystem-science/the-eight-step-transition-protocol/   301
+/books/natural-ecosystem-science/the-natural-                /books/natural-ecosystem-science/the-natural-water-system/   301
+/papers/achieving-high-yields-in-mature-pqnk-                /papers/achieving-high-yields-in-mature-pqnk-potato-systems/   301
+/papers/ask-pqnk-field-                                      /papers/ask-pqnk-field-answers-5/   301
+/papers/chemical-fertiliser-                                 /papers/chemical-fertiliser-dependency-pqnk/   301
+/papers/cold-and-                                            /papers/cold-and-heat-induced-vascular-stress-in-plants/   301
+/papers/contour-line-farming-through-the-                    /papers/contour-line-farming-through-the-pqnk-lens/   301
+/papers/farm-design-and-conversion-to-                       /papers/farm-design-and-conversion-to-pqnk/   301
+/papers/from-philosophy-to-form-vandana-shiva-and-           /papers/from-philosophy-to-form-vandana-shiva-and-pqnk/   301
+/papers/fruit-tree-                                          /papers/fruit-tree-alleys-and-filler-crops-on-pqnk/   301
+/papers/harvesting-without-                                  /papers/harvesting-without-irrigation/   301
+/papers/how-much-water-does-                                 /papers/how-much-water-does-mulch-catch-from-the-night-air/   301
+/papers/how-much-water-does-mulch-catch-from-the-            /papers/how-much-water-does-mulch-catch-from-the-night-air/   301
+/papers/how-much-water-does-one-irrigation-                  /papers/how-much-water-does-one-irrigation-use/   301
+/papers/nutrition-dense-food-                                /papers/nutrition-dense-food-and-ecological-quality/   301
+/papers/planting-sugarcane-setts-in-the-centre-of-the-       /papers/planting-sugarcane-setts-in-the-centre-of-the-bed/   301
+/papers/pqnk-and-                                            /papers/pqnk-and-agricultural-swaraj/   301
+/papers/pqnk-wheat-growing-                                  /papers/pqnk-wheat-growing-checklist/   301
+/papers/restoring-earths-                                    /papers/restoring-earths-hydrological-cycle-to-mitigate-erratic-weather/   301
+/papers/rethinking-agricultural-                             /papers/rethinking-agricultural-systems-the-pqnk-framework/   301
+/papers/shade-for-                                           /papers/shade-for-turmeric-trees-in-pqnk-alleys/   301
+/papers/the-                                                 /papers/   301
+/papers/the-future-of-                                       /papers/the-future-of-potato-cultivation-through-pqnk/   301
+/papers/the-hidden-crisis-industrial-agriculture-and-        /papers/the-hidden-crisis-industrial-agriculture-and-the-water-cycle/   301
+/papers/the-hot-field-naked-                                 /papers/the-hot-field-naked-soil-hardpan-and-erratic-weather/   301
+/papers/the-hot-field-naked-soil-hardpan-and-erratic-        /papers/the-hot-field-naked-soil-hardpan-and-erratic-weather/   301
+/papers/the-paradox-                                         /papers/the-paradox-of-resistance-pests-adapt-humans-degrade/   301
+/papers/the-plant-does-not-produce-for-                      /papers/the-plant-does-not-produce-for-humans-alone/   301
+/papers/the-pqnk-                                            /papers/the-pqnk-food-chain-bio-potentiation/   301
+/papers/the-underground-network-we-have-been-                /papers/the-underground-network-we-have-been-farming-against/   301
+/papers/true-potato-seed-                                    /papers/true-potato-seed-tps/   301
+/papers/when-13-inches-                                      /papers/when-13-inches-of-rain-falls-in-eight-hours/   301
+/papers/when-13-inches-of-rain-falls-in-eight-               /papers/when-13-inches-of-rain-falls-in-eight-hours/   301
+/papers/when-a-natural-climate-cycle-                        /papers/when-a-natural-climate-cycle-meets-a-broken-planet/   301
+/papers/whole-food-                                          /papers/whole-food-from-a-living-soil/   301
+/papers/why-                                                 /papers/why-pqnk-sugarcane-does-not-need-earthing-up/   301
+/papers/why-pqnk-sugarcane-does-not-                         /papers/why-pqnk-sugarcane-does-not-need-earthing-up/   301
+/papers/why-pqnk-sugarcane-does-not-need-earthing-           /papers/why-pqnk-sugarcane-does-not-need-earthing-up/   301
+/papers/why-pqnk-sugarcane-tillers-from-the-                 /papers/why-pqnk-sugarcane-tillers-from-the-inside/   301
