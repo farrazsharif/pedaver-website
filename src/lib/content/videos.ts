@@ -57,6 +57,13 @@ export const workshopVideos: ExternalVideoEntry[] = [
 
 export const videos: VideoEntry[] = [
   {
+    videoId: "keQKBXneI8s",
+    title: "Busted: the Agricultural and Climate Myths",
+    channel: "founder",
+    description:
+      "Eight common beliefs about farming and climate, each set against what PQNK shows in the field: that more ploughing, machines and inputs give bigger harvests; that the world cannot be fed without fertilisers and pesticides; that crops cannot grow without irrigation; that farming has no future; that weeds are the enemy; that land must be left to rest; that farming must harm people and the environment; and that global warming comes from carbon dioxide alone, when overused groundwater and industrial farming also add water vapour, a potent greenhouse gas. The same myths are set out in KP-126.",
+  },
+  {
     videoId: "T03n8FqZ-eg",
     title: "PQNK: The Natural Ecosystem Science of Production Agriculture (Story Book, V2)",
     channel: "official",

@@ -18827,6 +18827,7 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
     { type: "heading", text: "Busted the myths - Achieved milestones at a glance" },
     { type: "imageGroup", files: ["kp126-table-01.png"] },
     { type: "paragraph", runs: [{ text: "One intervention, seven myths busted", bold: true }] },
+    { type: "paragraph", runs: [{ text: "Watch the video: Busted: the Agricultural and Climate Myths, the same myths and one more, on climate and water vapour, each with the PQNK reality: https://youtu.be/keQKBXneI8s" }] },
     { type: "heading", text: "Interventions and achievements in chronological order 1973-77" },
     { type: "caption", text: "Syphon tubes to irrigate" },
     { type: "imageGroup", files: ["kp126-img-02.jpg"] },
