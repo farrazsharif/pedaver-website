@@ -1091,6 +1091,21 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "kpIoeSim_8E",
     tags: ["tractor", "narrow wheels", "spoke wheels", "steel wheels", "machinery", "permanent raised beds", "furrows", "soil compaction", "bed sides", "planting", "harvesting"],
   },
+  {
+    feNumber: 70,
+    title: "Onions Thriving on PQNK Raised Beds Under Straw Mulch",
+    evidenceTypes: ["Field Evidence"],
+    cropOrTopic: "Young onion crop in lines along PQNK raised beds, growing up through a thick cover of straw mulch",
+    year: 2026,
+    date: "2026-12-01",
+    summary:
+      "A short field video, without narration, of a farmer's onion crop on PQNK raised beds. The onions stand green and upright in several lines along each bed, with a thick layer of straw mulch covering the soil completely, on the beds and down into the furrows between them. The camera walks along the beds and then comes in close, showing healthy young plants rising cleanly through the mulch, with no bare ground anywhere. The crop is even from one bed to the next: onions thriving in a living, covered soil.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/-z6vpIXPI9w",
+    videoId: "-z6vpIXPI9w",
+    relatedCropSlug: "onion-garlic",
+    tags: ["onion", "vegetables", "field evidence", "permanent raised beds", "mulch", "straw mulch", "permanent cover", "no bare soil", "furrows", "winter"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
