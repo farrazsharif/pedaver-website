@@ -551,9 +551,9 @@ const en = {
   books: {
     pageTitle: "PQNK Books",
     pageSubtitle:
-      "A four-book series documenting the Natural Ecosystem Science of Production Agriculture, published progressively as each is completed.",
+      "A four-book series documenting the Natural Ecosystem Science of Production Agriculture. Book 1 is complete; the other three are in preparation.",
     libraryNote:
-      "Four books make up the complete PQNK series. Each is published here progressively, chapter by chapter, as it is written and reviewed, not held back until the whole book is finished.",
+      "The PQNK series comprises four books. Book 1 is available here as a complete First Edition, free to read, listen to and download. Books 2 to 4 are in preparation and will be published progressively as their chapters are completed and reviewed.",
     statusInProgress: "Publication in Progress",
     statusComplete: "Complete First Edition",
     progressiveNote:

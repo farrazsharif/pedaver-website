@@ -13,7 +13,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "PQNK Books | Pedaver",
   description:
-    "The PQNK book series: structured, systematic bodies of knowledge published chapter by chapter as each is completed and reviewed.",
+    "The PQNK book series. Book 1 is a complete First Edition, free to read, listen to and download; Books 2 to 4 are in preparation.",
   path: "/books",
 });
 
