@@ -157,11 +157,9 @@ revoked in cPanel too — the old deploy no longer exists).
 
 ## 8. Open / optional items
 
-- **Analytics is OFF on Pages.** Google Analytics and Microsoft Clarity aren't
-  running because their values live in GitHub secrets that can't be read back. To
-  restore: get the GA Measurement ID and Clarity Project ID and add them as **Pages
-  environment variables** (`NEXT_PUBLIC_GA_MEASUREMENT_ID`,
-  `NEXT_PUBLIC_CLARITY_PROJECT_ID`). The site works fine without them.
+- **Analytics is ON (restored 2026-12-02).** GA4 and Clarity IDs are Pages environment
+  variables (`NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC_CLARITY_PROJECT_ID`), set by
+  Faraz, who manages Cloudflare. No data exists for 2026-10-18 to 2026-12-02.
 - **Google Search Console** is already verified via the `google-site-verification`
   **DNS TXT** record (carried over to Cloudflare) — nothing to restore there.
 - **CSP is Report-Only.** Once the browser console shows no violations in normal

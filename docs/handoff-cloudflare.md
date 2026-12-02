@@ -51,12 +51,11 @@ build/deploy details.
 - **Secrets:** the `R2_*` GitHub secrets need **Object Read & Write on all buckets**.
   The `CPANEL_*` secrets are now unused (only the retired manual deploy references
   them).
-- **Analytics is currently OFF** — Google Analytics, Microsoft Clarity, and the
-  Google Search Console verification tag — because those values lived in GitHub
-  secrets that can't be read back. They need to be re-entered as **Pages environment
-  variables** (`NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC_CLARITY_PROJECT_ID`,
-  `NEXT_PUBLIC_GSC_VERIFICATION`) when the values are available. The site works fine
-  without them.
+- **Analytics is ON again since 2026-12-02.** Faraz added `NEXT_PUBLIC_GA_MEASUREMENT_ID`
+  and `NEXT_PUBLIC_CLARITY_PROJECT_ID` as Pages environment variables (Production) and
+  rebuilt. From 2026-10-18 to 2026-12-02 neither recorded anything. Search Console is
+  verified by the DNS TXT record and was never affected. Cloudflare Web Analytics is
+  also enabled on the Pages project.
 
 ## If a Pages build fails
 
