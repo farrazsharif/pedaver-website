@@ -159,7 +159,7 @@ export const books: Book[] = [
     status: "complete",
     edition: "First Edition 2026",
     shareImage: "/books/natural-ecosystem-science/og-book.jpg?v=1",
-    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=5",
+    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=6",
     // Editorial contents structure below is synced to the locked V60 manuscript's Table
     // of Contents (as of 2026-08-30): 8 Parts, 66 chapters. Chapter titles/subtitles here
     // reproduce V60's chapter names exactly; where V60's TOC gives a short bare title and
@@ -265,7 +265,7 @@ export const books: Book[] = [
           "Why the four-hundred-million-year natural ecosystem, not the fertiliser bag, is where production agriculture should start: plants build themselves from air and water, the soil supplies a net 0.083%, and the biological machinery that makes minerals accessible, not their absence, is what modern agriculture has destroyed.",
         publishedDate: "2026-08-27",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/earths-original-design.pdf?v=4",
+        pdfPath: "/books/natural-ecosystem-science/earths-original-design.pdf?v=5",
         slidesPdfPath: "/books/natural-ecosystem-science/earths-original-design-slides.pdf",
         videoId: "MdbXdcgHkLU",
         body: [
@@ -345,7 +345,7 @@ export const books: Book[] = [
           "How bare rock becomes living soil, and living soil becomes a plant that manufactures its own nutrition: the four-stage biological engine, rock to dirt to soil to life, that Ancient Conventional Industrial (ACI) agriculture dismantles at every stage, and that PQNK restores in sequence.",
         publishedDate: "2026-08-29",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/rock-dirt-soil-life.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/rock-dirt-soil-life.pdf?v=3",
         slidesPdfPath: "/books/natural-ecosystem-science/rock-dirt-soil-life-slides.pdf",
         body: [
   { type: "openingQuote", text: "“The farmer who has never seen his soil alive does not know what farming is. He has only seen what farming has done to soil that was once alive.”" },
@@ -440,7 +440,7 @@ export const books: Book[] = [
         publishedDate: "2026-08-31",
         modifiedDate: "2026-09-29",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/the-0-083-paradox.pdf?v=3",
+        pdfPath: "/books/natural-ecosystem-science/the-0-083-paradox.pdf?v=4",
         slidesPdfPath: "/books/natural-ecosystem-science/the-0-083-paradox-slides.pdf",
         body: [
   { type: "imageGroup", files: ["ch3-img-01b.png"] },
@@ -644,7 +644,7 @@ export const books: Book[] = [
         publishedDate: "2026-09-06",
         modifiedDate: "2026-10-02",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/the-natural-water-system.pdf?v=3",
+        pdfPath: "/books/natural-ecosystem-science/the-natural-water-system.pdf?v=4",
         body: [
   { type: "imageGroup", files: ["ch5-img-01.png"] },
   { type: "openingQuote", text: "“The farmer who irrigates a PQNK field is not adding water. He is topping up a system that is already working. The farmer who irrigates a conventional field is not farming. He is keeping a patient alive on a drip.”" },
@@ -738,7 +738,7 @@ export const books: Book[] = [
         publishedDate: "2026-09-07",
         modifiedDate: "2026-11-29",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/natures-pest-protection.pdf?v=4",
+        pdfPath: "/books/natural-ecosystem-science/natures-pest-protection.pdf?v=5",
         body: [
   { type: "imageGroup", files: ["ch6-img-01.png"] },
   { type: "openingQuote", text: "“The pesticide salesman and the fertiliser salesman went to agricultural school together. They learned the same lesson: first destroy the system that makes your product unnecessary, then sell the product. They have been remarkably successful students.”" },
@@ -904,7 +904,7 @@ export const books: Book[] = [
           "Agriculture's long war on the soil did not begin with malice but with fear and convenience: the first cultivators buried seed to protect it, and in opening the ground they severed the mycorrhizal threads, oxidised the organic matter and broke the aggregate structure that made the soil productive. The damage was tiny and local at first, but the method worked, so it was repeated, and for ten thousand years the same self-reinforcing pattern held, an initial yield benefit from consumed biological capital, a slow decline blamed on the land rather than the practice, and always more of the same intervention. This chapter traces that arc from the first dug hole to the 1840s birth of the chemical-fertiliser industry and the post-war chemical capture, shows how the research that should have corrected the error came to be funded by the industries the evidence implicated, and reads Pakistan's compressed Green-Revolution history as the pattern's clearest contemporary case.",
         publishedDate: "2026-09-09",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/the-first-error.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/the-first-error.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch8-img-01.png"] },
   { type: "openingQuote", text: "“The first farmer did not destroy the earth intentionally. He destroyed it innocently. He was afraid, and he wanted control. Both are very human. Both are understandable. Neither excuses ten thousand years of not asking what he had actually done.”" },
@@ -1178,7 +1178,7 @@ export const books: Book[] = [
         publishedDate: "2026-09-12",
         modifiedDate: "2026-09-29",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/captured-science.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/captured-science.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch12-img-01.png"] },
   { type: "openingQuote", text: "“We tried to publish our findings. We wrote to major publishers. Their answer was always the same: it must go through peer review. And who are the peers? Professors whose careers are built on the old story. Researchers funded by the companies whose products our findings make unnecessary. Asking them to review PQNK is like asking candle-makers to peer-review the lightbulb.”" },
@@ -1325,7 +1325,7 @@ export const books: Book[] = [
           "An earlier version of this chapter compressed the economics of degenerative agriculture into a single manufactured total, $1.9 trillion in annual cost, a $2.8 trillion restoration dividend, $4.7 trillion net. Source verification found that total could not be defended, two of its component citations could not be traced to any real institutional publication, and it has been withdrawn. This chapter rebuilds the economics from three independently sourced, correctly-scoped institutional estimates, FAO's ~$12 trillion/year global agrifood hidden costs, UNCCD's ~$878 billion/year cost of land-degradation inaction, and FAO's ~$400 billion/year soil-loss figure, reported separately because their boundaries overlap, never summed. It explains why farm-gate profitability can coexist with a much larger social cost, replaces the fabricated $2.8 trillion PQNK dividend with UNCCD's real documented restoration economics, grounds PQNK's own economic case in measurable, crop-by-crop cost reductions including the NARC trial's 58% cost-of-production reduction, brings the argument home to Pakistan through independently verified national figures rather than any allocation of the retired global total, and reframes agricultural subsidy from financing input dependency to financing the transition away from it.",
         publishedDate: "2026-09-12",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/the-true-cost.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/the-true-cost.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch14-img-01b.png"] },
   { type: "openingQuote", text: "“The reason ACI agriculture appears profitable is that it does not pay its bills. The soil pays. The water pays. The farmer pays. The sick person pays. The future pays. The industry collects. Pedaver does not need the biggest number to prove that. It needs the number it can defend.”" },
@@ -1840,7 +1840,7 @@ export const books: Book[] = [
           "A prolonged interruption to Asif Sharif's agricultural and commercial work, from the late 1990s through 2006, separated decades of accumulated field knowledge from the business structures through which it had previously been applied. From 2006, rebuilding began with FarmAll Technology, solar irrigation work that exposed the limits of cheaper pumping alone, and a growing written record, the Knowledge Papers, that let PQNK travel independently of its originator and reach farmers directly. The chapter closes Part Three by tracing how field experience, engineering and a self-funded, farmer-connected knowledge network converted decades of practice into a documented natural ecosystem science.",
         publishedDate: "2026-09-17",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/adversity-as-laboratory.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/adversity-as-laboratory.pdf?v=3",
         body: [
   { type: "openingQuote", text: "“I feel honoured and proud to have made that sacrifice in service of my fellow farming community.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2006" },
@@ -2201,7 +2201,7 @@ export const books: Book[] = [
           "Soil Moisture Management (SMM) treats the soil profile itself as the primary water-management medium: a moist, aerated root zone maintained by the 30/70 Rule (roughly 30 percent water-filled, 70 percent air-filled pore space), supplementary irrigation applied through the half-depth furrow rule, and four natural contributors (rainfall, dew, atmospheric humidity, stored subsoil moisture) doing as much of the work as conditions allow. Documented crop comparisons range from approximately 77 to 92 percent irrigation-water saving, but the chapter is explicit that this is not a fixed ceiling or a universal formula. It also makes the case, directly, that PQNK's much lower irrigation volume means a correspondingly lower total salt load from any given water source, a genuine structural advantage for managing saline water, alongside hardpan correction that lets water move freely down below the root zone and a biologically active rhizosphere buffering root-zone chemistry.",
         publishedDate: "2026-09-18",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/soil-moisture-management.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/soil-moisture-management.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch26-img-01.png"] },
   { type: "openingQuote", text: "“The farmer who irrigates a PQNK field is not simply watering a crop. He is supplementing a soil-water system already receiving moisture from rainfall and, where conditions permit, dew, atmospheric moisture and stored subsoil water. Irrigation supplies the deficit. The soil is the water manager.”" },
@@ -2465,7 +2465,7 @@ export const books: Book[] = [
         publishedDate: "2026-09-21",
         modifiedDate: "2026-09-29",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/sipp-and-precision-planting.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/sipp-and-precision-planting.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch29-img-01.png"] },
   { type: "openingQuote", text: "“The conventional seed drill was designed to drop seed randomly along a furrow cut through a tilled bed. We needed a planter that could place each seed individually through three inches of straw into undisturbed soil beneath. No such machine existed. We built it. That is the SIPP. It is not a modification of a conventional planter. It is a different idea entirely.”" },
@@ -2806,7 +2806,7 @@ export const books: Book[] = [
           "Chapter 32 compares PQNK with certified organic agriculture, conservation agriculture and no-till, regenerative agriculture and natural farming at the level of system requirements rather than labels. It sets out a fair basis for comparison, the four non-negotiable PQNK rules and the field architecture that implements them, a side-by-side comparison of what each framework requires, maturity as a field condition rather than a calendar deadline, three classes of evidence (documented fact, interpretation and inference), and a practical field-audit framework, closing with the principle that the field, not the label, decides whether a system is working.",
         publishedDate: "2026-09-25",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/field-evidence-and-the-authority-of-living-ecosystems.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/field-evidence-and-the-authority-of-living-ecosystems.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch32-img-01.png"] },
   { type: "caption", text: "Each approach brings something of value; PQNK applies all four rules together in one field, and the field shows whether it works." },
@@ -3035,7 +3035,7 @@ export const books: Book[] = [
         publishedDate: "2026-09-30",
         modifiedDate: "2026-11-29",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/cotton.pdf?v=3",
+        pdfPath: "/books/natural-ecosystem-science/cotton.pdf?v=4",
         body: [
   { type: "imageGroup", files: ["ch35-img-00.png"] },
   { type: "openingQuote", text: "“The conventional cotton farmer may apply pesticide twelve times in a season and harvest sixty to one hundred bolls per plant. In the mature PQNK field shown to farmers, no pesticide was applied and the crop carried about two hundred bolls per plant. Farmers asked, ‘Why are we spraying?’ I replied, ‘That is the right question. Now ask it about the fertiliser.’”" },
@@ -3246,7 +3246,7 @@ export const books: Book[] = [
           "Chapter 38 shows how permanent beds and organic mulch separate the potato’s tuber zone from the season above it: bare soil passes 70 °C in summer while the soil under mulch stays at 30–33 °C, so crop can follow crop on the same bed. It covers the Punjab climate year, the thermal shield, precision seed pieces coated with cement, keeping seed free of disease without buying new seed, Soil Moisture Management, late blight and the economics of circular production.",
         publishedDate: "2026-10-05",
         version: "1.2",
-        pdfPath: "/books/natural-ecosystem-science/potato.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/potato.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch38-img-00.png"] },
   { type: "openingQuote", text: "“The conventional potato farmer spends heavily on seed and grows one crop a year. The PQNK potato farmer plants a fraction of that seed, grows crop after crop on the same permanent bed, and meets the market more than once a year. The circular system is not a farming technique. It is a business model.”" },
@@ -3419,7 +3419,7 @@ export const books: Book[] = [
           "Chapter 40 sets out how PQNK restores citrus, mango and pomegranate orchards that conventional management is killing: the Toba Tek Singh Kinnow records (70 to 80 percent A-grade fruit against 40 to 50 percent, net return Rs. 500,000 to 800,000 per acre, 77 to 92 percent less water), the orchard protocol of hardpan fracture between the rows, mulch under the canopy, furrow water never above a 4-inch head and under-canopy diversity, the revival of declining trees, mango and alternate bearing, and orchards as the income centre of the One Acre farm.",
         publishedDate: "2026-10-11",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/orchards.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/orchards.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch40-img-01.jpg"] },
   { type: "caption", text: "Kinnow citrus in fruit" },
@@ -3669,7 +3669,7 @@ export const books: Book[] = [
           "Chapter 43 closes Part Five with livestock and fodder, the element that completes the PQNK biological circle. The farm grows its own feed on permanent beds: alfalfa, with more than 20 percent crude protein, Rhodes grass, sorghum and silage maize, while weeds from the margins become green fodder and dung stays on the land where it falls. Feed cost falls from as much as 72 percent of milk value to the 22 to 30 percent PQNK targets, and the mineral-rich fodder carries its quality through milk to the people who drink it, from soil to soul.",
         publishedDate: "2026-10-20",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/livestock-and-fodder.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/livestock-and-fodder.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch43-img-01.jpg"] },
   { type: "openingQuote", text: "“The conventional dairy farmer spends seventy percent of his income on purchased feed. He is a feed purchaser who happens to own cows. The PQNK farmer grows his feed from his land, feeds it to his animals, lets their dung return to the land where it falls, and receives milk from a biological circle that costs him almost nothing. He is a farmer. There is a difference.”" },
@@ -3727,7 +3727,7 @@ export const books: Book[] = [
           "Chapter 44 opens Part Six with One Acre Prosperity, the PQNK design that lets one household earn a dignified living from a single acre. After the conversion steps and a Jantar cover crop, a young high-density orchard is planted and high-value, low-volume crops such as garlic and onion are grown between the trees from the first season, crop-in-crop, by the family’s own labour; one acre of garlic alone can earn over Rs. 400,000 in six months. Trees, field crops, vegetables and livestock together aim at Rs. 1,000,000 or more a year with zero purchased inputs once the soil matures, with food security for the family first.",
         publishedDate: "2026-10-22",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/one-acre-prosperity.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/one-acre-prosperity.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch44-img-01.jpg"] },
   { type: "caption", text: "The One Acre Prosperity Model: One Acre, One Family, One System, Rs. 1,000,000–1,750,000 Annual Gross Income" },
@@ -3788,7 +3788,7 @@ export const books: Book[] = [
           "Chapter 45 treats PQNK as a hydrological solution. Wherever industrial agriculture has hardened the soil, the same land floods in the rainy season, thirsts in the dry season and draws its aquifers down, and all three crises share one cause: a hardpan-sealed, biologically dead soil that repels water. Broken hardpan, permanent beds and mulch let rain into the soil (13 inches in eight hours on PQNK beds, KP-213), cut irrigation water by 77 to 92 percent and let aquifers recharge. Using Pakistan as the documented case, with its 2010 and 2022 floods and falling Punjab water table, the chapter shows how prevention in the soil is cheaper than any flood.",
         publishedDate: "2026-10-22",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/water-floods-and-aquifer-replenishment.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/water-floods-and-aquifer-replenishment.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch45-img-01.png"] },
   { type: "caption", text: "Sealed soil sheds the rain as floods and leaves the aquifer empty; PQNK soil takes it in, stores it and recharges the water table." },
@@ -3846,7 +3846,7 @@ export const books: Book[] = [
           "Chapter 46 makes the climate case for PQNK. Agriculture emits through three channels, carbon dioxide from tilled soil, nitrous oxide from synthetic nitrogen and methane from flooded paddies and livestock, and PQNK addresses all three while turning the soil into a carbon sink. Carbon uptake follows leaf area and crop density, and retention follows undisturbed, mulched soil; even at the standing-forest rate, PQNK across the world’s 1.5 billion hectares of arable land would take up about 5.8 billion tonnes of CO₂ a year, before the emissions it stops. It also restores the atmospheric water cycle, at zero or negative cost to the farmer.",
         publishedDate: "2026-10-23",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/climate-carbon-and-atmospheric-water.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/climate-carbon-and-atmospheric-water.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch46-img-01.png"] },
   { type: "caption", text: "PQNK: Restoring the World’s Living Carbon Sink, about 5.8 billion tonnes of CO₂ a year at the standing-forest rate, more on mature beds, plus the emissions it stops" },
@@ -4219,7 +4219,7 @@ export const books: Book[] = [
         publishedDate: "2026-10-25",
         modifiedDate: "2026-10-25",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/the-four-step-pqnk-transition-protocol.pdf?v=3",
+        pdfPath: "/books/natural-ecosystem-science/the-four-step-pqnk-transition-protocol.pdf?v=4",
         body: [
   { type: "imageGroup", files: ["ch53-img-01.png"] },
   { type: "caption", text: "The Four-Step PQNK Transition Protocol: the machine opens the path, life performs the deeper restoration." },
@@ -4362,7 +4362,7 @@ export const books: Book[] = [
           "Chapter 54 sets out the PQNK bed system as the physical architecture of living agriculture. The flat, flooded, tilled field destroys soil continuity; the permanent raised bed replaces it. Beds and furrows are a permanent machinery path: a 42-inch bed and an 18-inch furrow on 60-inch centres, sized to the wheel track of 45 to 65 HP tractors with narrow tyres, so that every wheel stays in the furrow. The chapter covers zero-levelled long fields with a slow furrow flow, Jantar as the first crop, ecological memory, the three living zones, and the bed as gradient generator, biological battery and climate moderator.",
         publishedDate: "2026-10-26",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/the-pqnk-bed-system.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/the-pqnk-bed-system.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch54-img-01.png"] },
   { type: "caption", text: "The PQNK Bed System: the architecture serves the biology, and the biology builds the architecture." },
@@ -4478,7 +4478,7 @@ export const books: Book[] = [
           "Chapter 55 explains the first crop on newly formed PQNK beds: the living subsoiler that closes the gap between mechanical correction and biological recovery. Jantar is the first choice in the warm season; in the cold season a fast-growing, deep-rooted, short-duration local crop such as radish, mustard, oats or barley does the work. Its roots open and line deep channels, its canopy shields the bed, and when it is cut its roots stay in the soil and its biomass stays on the surface. It restarts the energy flow to soil life, builds living structure, and prepares the field for permanent no-till.",
         publishedDate: "2026-10-26",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/jantar.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/jantar.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch55-img-01.png"] },
   { type: "caption", text: "Jantar: steel opens the soil once; living roots keep it open for good." },
@@ -4826,7 +4826,7 @@ export const books: Book[] = [
           "Chapter 60 makes the trained farmer the primary instrument of PQNK. A lab report describes last week; the farmer reads color, aroma, texture and flavor in the field today, continuously and at no cost. Three levels guide the way: daily sensory reading, the refractometer as a temporary training aid, and occasional community confirmation. Pest pressure above 2 percent is a signal to find the cause, too much water, blocked roots or broken soil life, not to spray the symptom.",
         publishedDate: "2026-10-27",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/the-farmer-as-the-ultimate-instrument.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/the-farmer-as-the-ultimate-instrument.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch60-img-01.png"] },
   { type: "caption", text: "The Farmer as the Ultimate Instrument: the trained senses read the field in real time." },
@@ -5129,7 +5129,7 @@ export const books: Book[] = [
           "The author thanks the family, friends, farmers, advocates and colleagues who shaped PQNK and carried it forward, from his grandfather's free high school of 1917 to the farmers, writers, economists, lawyers and volunteers who stood by the work, and Vasudha Sardar, who gave the book its final form.",
         publishedDate: "2026-10-28",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/acknowledgements.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/acknowledgements.pdf?v=3",
         body: [
   { type: "paragraph", runs: [{ text: "Every system of knowledge is the product not of one mind but of the lives that shaped it. The understanding that became PQNK was grown in conditions that no institution could have provided: conditions of family, friendship, adversity, and loyalty that left their mark on both the farmer and the farming." }] },
   { type: "paragraph", runs: [{ text: "Mian Khair Mohammad", bold: true }, { text: ", my grandfather, was a man who understood, long before it was fashionable to say so, that knowledge is the only inheritance that cannot be taken away. In 1917, in a village fifty-six miles from the nearest school, he established a high school and opened its doors free of charge to every child who wished to learn. The institution he built changed the fate of an entire district: Toba Tek Singh went on to attain the highest literacy rate in rural subcontinental India. He left me two lessons that have governed every decision of my working life. The first: respect everything in creation, living and dead, for every form of life carries a purpose you may not yet understand. The second: theft is a cause of injustice, but it is never the thief who is the problem; punish those who create the conditions that make theft necessary. These were not convenient principles. They have cost me something at every turn. They have also been correct at every turn." }] },
