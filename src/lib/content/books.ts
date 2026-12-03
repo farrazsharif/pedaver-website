@@ -443,7 +443,7 @@ export const books: Book[] = [
         pdfPath: "/books/natural-ecosystem-science/the-0-083-paradox.pdf?v=3",
         slidesPdfPath: "/books/natural-ecosystem-science/the-0-083-paradox-slides.pdf",
         body: [
-  { type: "imageGroup", files: ["ch3-img-01.png"] },
+  { type: "imageGroup", files: ["ch3-img-01b.png"] },
   { type: "paragraph", runs: [{ text: "Plants are built mainly from air and water. The 0.083% in this chapter’s title is not the plant’s mineral content; it is the small share of minerals that leaves the field in the harvest, explained in “The 0.083% in Practice”." }] },
   { type: "openingQuote", text: "“The fertiliser salesman has built his entire business on one lie: that the soil is empty. It is not empty. It has never been empty. What is empty is the biological system that accesses what is there. And he emptied it.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2022" },
@@ -1117,7 +1117,7 @@ export const books: Book[] = [
         version: "1.0",
         pdfPath: "/books/natural-ecosystem-science/the-68-year-experiment.pdf?v=2",
         body: [
-  { type: "imageGroup", files: ["ch11-img-01.png"] },
+  { type: "imageGroup", files: ["ch11-img-01b.jpg"] },
   { type: "openingQuote", text: "“We do not have a food production problem. We have a food production accounting problem. We count the yield and call it success. We do not count the soil, the water, the biology, the nutrition, or the health. If we counted everything, we would have stopped decades ago.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2024" },
   { type: "paragraph", runs: [{ text: "The year 1958 is used in this book as the opening benchmark of a 68-year agricultural experiment, the period in which the industrial production package moved from earlier development into rapid global expansion. Agricultural soils were already affected by centuries of tillage, grazing, erosion, salinity and nutrient depletion. What changed in the decades that followed was the scale and intensity of intervention. Mechanisation, soluble fertilisers, pesticides, large irrigation systems, standardised high-yielding varieties, credit and extension increasingly operated together as a production architecture. The central question of this chapter is therefore not whether agriculture before 1958 was pristine. It was not. The question is what happened to soil, water, biodiversity, nutrition and farmer economics as industrial correction became the dominant response to agricultural limitations." }] },
@@ -1327,7 +1327,7 @@ export const books: Book[] = [
         version: "1.0",
         pdfPath: "/books/natural-ecosystem-science/the-true-cost.pdf?v=2",
         body: [
-  { type: "imageGroup", files: ["ch14-img-01.png"] },
+  { type: "imageGroup", files: ["ch14-img-01b.png"] },
   { type: "openingQuote", text: "“The reason ACI agriculture appears profitable is that it does not pay its bills. The soil pays. The water pays. The farmer pays. The sick person pays. The future pays. The industry collects. Pedaver does not need the biggest number to prove that. It needs the number it can defend.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2026" },
   { type: "paragraph", runs: [{ text: "Every cost described in the six preceding chapters of Part Two, the soil degradation, the water table collapse, the nutritional decline, the biodiversity loss, the climate contribution, the farmer economic collapse, the healthcare burden, the social disintegration, has a monetary dimension. Some of these costs are measured with reasonable confidence by major institutions. Others can only be estimated. A smaller number, the permanent loss of species, the intergenerational consequences of nutritional deficiency, the civilisational risk of permanent aquifer loss, resist reliable monetisation altogether and must be acknowledged as qualitative rather than quantitative." }] },
@@ -1454,10 +1454,9 @@ export const books: Book[] = [
   { type: "paragraph", runs: [{ text: "This chapter marks a departure from the analytical register of the chapters before it. Parts One and Two argued through biology, chemistry, economics and institutional history. Part Three is a human and field story: the account of a man who spent his working life in the fields, the machinery halls and the government offices of Pakistan’s agricultural transformation, who gradually came to question what that transformation was doing to soil, farmers and the production system itself, and who ultimately redirected his engineering toward an alternative." }] },
   { type: "paragraph", runs: [{ text: "It matters to the book because PQNK did not emerge from opposition to mechanisation or from distance from commercial agriculture. It emerged after decades of practical engagement with the system itself. That history explains why PQNK combines biological principles with engineering, machinery and field management, rather than treating natural farming as a return to a pre-mechanised past." }] },
   { type: "heading", text: "1973: ARRIVAL AT THE FRONTIER" },
-  { type: "imageGroup", files: ["ch16-img-02.png"] },
+  { type: "imageGroup", files: ["ch16-img-03b.png"] },
   { type: "paragraph", runs: [{ text: "Farm design itself became part of that early work. Traditional irrigation layouts in Punjab followed the Bunna-Kiarri pattern, small fields bounded on an acre-by-acre basis and suited to bullock-drawn implements, not to machinery. Mechanised operation required a different geometry: long, uniform fields that let machinery run efficiently from end to end. Furrow irrigation, regulated at each furrow by a syphon tube rather than released and left to find its own level across the whole field, gave the water a precision the old boundary-based layout never had. That precision, developed here for entirely practical, mechanical reasons, built the foundation for what would later become Soil Moisture Management, the PQNK principle that treats how carefully water is regulated, not merely how much is applied, as the thing that actually determines whether a crop thrives." }] },
-  { type: "imageGroup", files: ["ch16-img-03.png"] },
-  { type: "caption", text: "Planting potato in October, harvesting in January; immediately planting corn, harvesting in May; replanting corn soon after, harvesting in September and replanting. The new cycle starts with potato." },
+  { type: "imageGroup", files: ["ch16-img-02.png"] },
   { type: "paragraph", runs: [{ text: "One example from this period illustrates the pattern. Working with imported seed, from Cargill, Deltapine and other suppliers, for corn, cotton, sunflower and potato, Sharif developed a potato-corn-corn-potato rotation that drew three crops from the same land in a single year: potato planted in October and harvested in January, corn planted immediately after and harvested by May, a second corn crop planted and harvested by September, and the cycle restarting with potato. The rotation did not depend on more land or more purchased input. It depended on using the land’s own calendar more completely, and its effect reached well beyond his own fields: potato became a major cash crop across the districts where the rotation spread, and hundreds of cold-storage facilities were built in the years that followed to hold it. It was the same logic that would later shape PQNK: more production drawn from what the land and the season already offered, not from adding to them." }] },
   { type: "paragraph", runs: [{ text: "In 1973, Asif Sharif began his agricultural engineering career during a period of rapid agricultural modernisation in Pakistan. The Green Revolution had already reshaped crop production, and government, international development organisations and private industry were promoting mechanization, improved seed, irrigation and agrochemical inputs as the route to higher production. Over the years that followed, tractors, combine harvesters, precision planters, sprayers, land-levelling equipment and increasingly specialised crop-production technologies became central to his work." }] },
   { type: "paragraph", runs: [{ text: "Sharif’s role in this transformation was practical and direct. He imported, demonstrated, adapted and operated machinery for planting, irrigation, harvesting and land preparation, while working with farmers across Punjab. His own chronological record documents early use of long furrows, ridge planting, syphon-tube irrigation and foliar application in the 1970s, followed by machinery and crop innovations that expanded through the 1980s and 1990s. The immediate gains were often real: operations became faster, placement more precise, harvesting losses could be reduced, and improved crop material could raise output under favourable conditions." }] },
@@ -2751,7 +2750,6 @@ export const books: Book[] = [
   { type: "heading", text: "CROP SELECTION MATRIX" },
   { type: "paragraph", runs: [{ text: "Examples are prompts, not prescriptions. A crop belongs in OAP only if it is agronomically suitable, marketable or useful to the household, compatible with the system, and manageable by the available people." }] },
   { type: "imageGroup", files: ["ch31-table-08.png"] },
-  { type: "imageGroup", files: ["ch31-img-02-field.jpg"] },
   { type: "paragraph", runs: [{ text: "A young permanent-bed system. The economic model should grow with management skill and biological maturity rather than outrun them." }] },
   { type: "heading", text: "PHASED IMPLEMENTATION" },
   { type: "paragraph", runs: [{ text: "Tree establishment deserves particular caution. A dense young plantation can appear highly efficient because canopies are small. By the time competition becomes visible, removal may be emotionally and financially difficult. The correct question is not “How many trees fit today?” but “How many managed canopies will leave productive alleys in ten years?” Temporary fillers can be used only when their planned removal date and economics are explicit." }] },
@@ -2764,6 +2762,7 @@ export const books: Book[] = [
   { type: "paragraph", runs: [{ text: "Income rule: “income per acre” means the net return over a stated area and production period: gross sales less all paid costs, household labour and crop losses. A farmer’s statement is labelled as reported evidence." }] },
   { type: "heading", text: "ECONOMICS: FROM YIELD TO HOUSEHOLD PROSPERITY" },
   { type: "paragraph", runs: [{ text: "OAP economics has four components. First, saleable production creates cash. Second, food retained by the household replaces purchases. Third, declining agricultural inputs and water use reduce recurring outflow. Fourth, trees, soil function, seed, knowledge and market relationships build productive assets. A conventional gross-margin sheet captures only part of this value, but every claimed benefit must still be recorded honestly." }] },
+  { type: "imageGroup", files: ["ch31-img-02b.jpg"] },
   { type: "paragraph", runs: [{ text: "A planning ambition of Rs 1 million or more per acre per year has been used in OAP development, and higher scenarios have been explored. These figures are targets to test, not entitlements produced by the label OAP. Revenue depends on crop portfolio, price, establishment stage, harvest duration, post-harvest loss, market reach and skill. The responsible path is to publish auditable cases and improve the model from them." }] },
   { type: "paragraph", runs: [{ text: "The economic case is strengthened by PQNK’s cost trajectory. In a wheat comparison associated with NARC/PNARD, the reported PQNK production cost was Rs 11,660 against Rs 26,236 under the comparison system, a reduction of about 56%. Such trial results support the principle that recovered ecological functions can reduce recurring cost, but they should not be treated as the automatic budget of every OAP farm. Local baseline, crop mix and transition stage still matter." }] },
   { type: "heading", text: "A SIMPLE ANNUAL DASHBOARD" },
@@ -2809,6 +2808,8 @@ export const books: Book[] = [
         version: "1.0",
         pdfPath: "/books/natural-ecosystem-science/field-evidence-and-the-authority-of-living-ecosystems.pdf?v=2",
         body: [
+  { type: "imageGroup", files: ["ch32-img-01.png"] },
+  { type: "caption", text: "Each approach brings something of value; PQNK applies all four rules together in one field, and the field shows whether it works." },
   { type: "openingQuote", text: "“The purpose of comparison is not to diminish sincere efforts to improve agriculture. It is to identify what each system actually requires, what it leaves optional, and what a farmer can verify in the field.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2022" },
   { type: "imageGroup", files: ["ch32-table-00.png"] },
@@ -2897,6 +2898,8 @@ export const books: Book[] = [
         version: "1.2",
         pdfPath: "/books/natural-ecosystem-science/rice.pdf?v=2", // ?v= makes browsers fetch the replaced PDF, not a cached copy
         body: [
+  { type: "imageGroup", files: ["ch33-img-00.jpg"] },
+  { type: "caption", text: "Rice crop, 71 days after transplanting in moist soil on raised beds." },
   { type: "openingQuote", text: "“Rice is one of agriculture’s most water-intensive staple crops. The 2009 raised-bed trial, with a hybrid coarse rice, produced 12.84 tonnes per hectare, compared with a regional average of about 4 tonnes. Later mature PQNK field records of Basmati used about 8 percent of the water of the flooded-rice reference. The two results are separate, but together they make rice the system’s most demanding proof of concept.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2026" },
   { type: "paragraph", runs: [{ text: "Part Five tests the science and protocol developed in Parts One through Four against crop-specific evidence. Each chapter separates peer-reviewed findings from later PQNK field records and compares results only where the season, soil, climate, and baseline permit a valid comparison. The purpose is to show what PQNK changes in the root zone, crop, water use, yield, and farm accounts." }] },
@@ -2965,6 +2968,7 @@ export const books: Book[] = [
         version: "1.0",
         pdfPath: "/books/natural-ecosystem-science/wheat.pdf?v=2",
         body: [
+  { type: "imageGroup", files: ["ch34-img-00.jpg"] },
   { type: "openingQuote", text: "“The NARC researcher looked at 86 tillers from a single seed and said, ‘This is impossible.’ I asked, ‘Impossible by what standard?’ He replied, ‘By every standard we have.’ I said, ‘Then those standards were developed in damaged soil.’ He looked at the plant again. He did not argue.”" },
   { type: "attribution", text: "Asif Sharif, Islamabad, 2022" },
   { type: "paragraph", runs: [{ text: "Wheat is Pakistan’s principal food-security crop. It is the staple around which procurement, pricing, input support and national food policy repeatedly turn. It is also the subject of an important institutional comparison of PQNK and conventional management: a trial at Pakistan’s National Agricultural Research Centre (NARC), Islamabad, in which the treatments were grown side by side under the same season, location and wheat variety and assessed by the same research team." }] },
@@ -3033,6 +3037,7 @@ export const books: Book[] = [
         version: "1.1",
         pdfPath: "/books/natural-ecosystem-science/cotton.pdf?v=3",
         body: [
+  { type: "imageGroup", files: ["ch35-img-00.png"] },
   { type: "openingQuote", text: "“The conventional cotton farmer may apply pesticide twelve times in a season and harvest sixty to one hundred bolls per plant. In the mature PQNK field shown to farmers, no pesticide was applied and the crop carried about two hundred bolls per plant. Farmers asked, ‘Why are we spraying?’ I replied, ‘That is the right question. Now ask it about the fertiliser.’”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2019" },
   { type: "paragraph", runs: [{ text: "Cotton helped build Pakistan’s agricultural and textile economy, yet it also exposes the weaknesses of input-dependent production more clearly than almost any other crop. It stands at the centre of four turning points in Asif Sharif’s agricultural journey: the bollworm crisis of the 1970s, the whitefly and cotton leaf curl crisis of the 1980s, the promise and limitations of BT cotton in the 1990s, and the PQNK field observations culminating in cotton plants carrying up to 200 bolls without routine pesticide spraying. Cotton makes the central PQNK argument visible: pest pressure cannot be separated from plant nutrition, soil aeration, moisture management, biodiversity and the production system that connects them." }] },
@@ -3098,6 +3103,7 @@ export const books: Book[] = [
         version: "1.0",
         pdfPath: "/books/natural-ecosystem-science/maize.pdf?v=2",
         body: [
+  { type: "imageGroup", files: ["ch36-img-00.png"] },
   { type: "openingQuote", text: "“The economic strength of PQNK maize is not one extraordinary harvest. It is the ability to shorten the interval between crops, retain the biological infrastructure, and use more of the year productively. Where climate, variety and management permit, the same permanent bed can carry successive maize crops with progressively lower dependence on purchased inputs.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2020" },
   { type: "paragraph", runs: [{ text: "Maize is a strategically important crop in Pakistan because it links crop farming with poultry, livestock, starch and food-processing industries. It is also well suited to demonstrate one of PQNK’s most important economic principles: the permanent production system can reduce the unproductive interval between harvest and the next establishment. The benefit comes from cropping frequency and continuity, not from a promise that every farm will harvest four maize crops every year." }] },
@@ -3163,6 +3169,7 @@ export const books: Book[] = [
         version: "1.3",
         pdfPath: "/books/natural-ecosystem-science/sugarcane.pdf?v=3",
         body: [
+  { type: "imageGroup", files: ["ch37-img-00.png"] },
   { type: "openingQuote", text: "“Bamboo teaches a simple lesson: a perennial system becomes stronger when its living base is protected rather than rebuilt after every harvest. PQNK applies that principle to sugarcane. The first crop establishes the clump, roots and biological soil environment. Later ratoons begin with that living infrastructure already in place.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2021" },
   { type: "paragraph", runs: [{ text: "Sugarcane is a perennial grass, yet it is often managed as though each planting were a short-lived production cycle. Conventional ratooning is well established, but ratoon performance can decline because of variety, disease, soil condition, waterlogging, harvest damage and management. PQNK asks a different question: how long can a healthy sugarcane clump remain productive if the soil is left undisturbed, roots are retained, residues are returned, traffic is controlled and moisture is managed without prolonged saturation?" }] },
@@ -3241,6 +3248,7 @@ export const books: Book[] = [
         version: "1.2",
         pdfPath: "/books/natural-ecosystem-science/potato.pdf?v=2",
         body: [
+  { type: "imageGroup", files: ["ch38-img-00.png"] },
   { type: "openingQuote", text: "“The conventional potato farmer spends heavily on seed and grows one crop a year. The PQNK potato farmer plants a fraction of that seed, grows crop after crop on the same permanent bed, and meets the market more than once a year. The circular system is not a farming technique. It is a business model.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2022" },
   { type: "pullParagraph", text: "Circular production is possible only when the potato’s biological requirements are separated from the conventional seasonal calendar. Air temperature, night temperature, day length and humidity affect the canopy; soil temperature governs the environment in which stolons and tubers actually develop." },
@@ -3324,6 +3332,7 @@ export const books: Book[] = [
         version: "1.1",
         pdfPath: "/books/natural-ecosystem-science/garlic-onion-and-vegetables.pdf?v=2",
         body: [
+  { type: "imageGroup", files: ["ch39-img-00.png"] },
   { type: "openingQuote", text: "“The farmer who tells me he cannot make a living from one acre has not grown PQNK garlic on it. Garlic at Rs. 400,000 net from half an acre in one rabi season alongside onion at Rs. 200,000 from the same beds, with fenugreek, spinach, and fennel harvested weekly between them, is Rs. 1,000,000 from one acre in six months, from one rabi season. And the inputs cost almost nothing by the second season.”" },
   { type: "attribution", text: "Asif Sharif, Lahore, 2022" },
   { type: "paragraph", runs: [{ text: "The vegetables chapter presents the most dramatic income numbers in Part Five because vegetables, grown under PQNK management on the permanent raised bed system with zero purchased inputs by the second season, produce returns per acre per season that exceed those of any annual grain crop and most annual cash crops. They do so in 90 to 160 days, on one acre, without specialised equipment, at near-zero operating cost once the biological system is established." }] },
