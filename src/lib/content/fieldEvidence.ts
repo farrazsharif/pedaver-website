@@ -1123,6 +1123,22 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "sugarcane",
     tags: ["sugarcane", "gurr", "jaggery", "farmer testimony", "quality", "value addition", "farm product", "Sialkot", "Ejaz Rizvi", "winter"],
   },
+  {
+    feNumber: 72,
+    title: "Rapeseed on PQNK Beds, India: An Even Crop Six Weeks After Sowing, One Watering, Dry Bed Tops",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Rapeseed (sarson) on 54-inch PQNK raised beds, sown 21 October, coming into first flower",
+    year: 2026,
+    date: "2026-12-03",
+    location: "India",
+    farmer: "Grewal",
+    summary:
+      "Grewal, a farmer in India, walks through his rapeseed (sarson) on PQNK raised beds on 1 December and speaks to fellow farmers in Punjabi. This variety, which he calls 452, was sown on 21 October on 54-inch (137 cm) beds, and the crop has had one watering, on 21 November. Along the beds the plants stand thick, even and deep green in their lines, with the first yellow flowers opening. He invites farmers to look at the middle rows and say if any look poor in colour or height, and he shows bed after bed so that no one can think the good ones were picked. He then shows that the bed tops are completely dry: the water ran along the furrows and did not climb over the beds, as people sometimes assume. The next block, another variety, was watered a day earlier, and he ends by asking farmers what they think of the crop.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/KeNaRaMbiGw",
+    videoId: "KeNaRaMbiGw",
+    tags: ["rapeseed", "sarson", "mustard", "canola", "oilseed", "farmer testimony", "field evidence", "permanent raised beds", "54-inch beds", "furrows", "one watering", "even crop", "flowering", "India", "Grewal", "winter"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
