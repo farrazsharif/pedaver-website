@@ -159,7 +159,7 @@ export const books: Book[] = [
     status: "complete",
     edition: "First Edition 2026",
     shareImage: "/books/natural-ecosystem-science/og-book.jpg?v=1",
-    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=4",
+    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=5",
     // Editorial contents structure below is synced to the locked V60 manuscript's Table
     // of Contents (as of 2026-08-30): 8 Parts, 66 chapters. Chapter titles/subtitles here
     // reproduce V60's chapter names exactly; where V60's TOC gives a short bare title and
@@ -265,7 +265,7 @@ export const books: Book[] = [
           "Why the four-hundred-million-year natural ecosystem, not the fertiliser bag, is where production agriculture should start: plants build themselves from air and water, the soil supplies a net 0.083%, and the biological machinery that makes minerals accessible, not their absence, is what modern agriculture has destroyed.",
         publishedDate: "2026-08-27",
         version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/earths-original-design.pdf?v=3",
+        pdfPath: "/books/natural-ecosystem-science/earths-original-design.pdf?v=4",
         slidesPdfPath: "/books/natural-ecosystem-science/earths-original-design-slides.pdf",
         videoId: "MdbXdcgHkLU",
         body: [
@@ -315,9 +315,9 @@ export const books: Book[] = [
   { type: "paragraph", runs: [{ text: "The answer lies, in part, in a soil bacterium called Bacillus thuringiensis, known universally as BT. Multiple species of BT bacteria inhabit healthy soil, and each produces proteins that are specifically toxic to the larvae of particular insect groups, caterpillars, bollworms, beetles, sucking insects, whitefly, mosquitoes. Each BT species targets a different set. Together, they constitute a comprehensive, species-specific, biological pest management system, one that is free, self-renewing, and leaves no toxic residue in the food produced." }] },
   { type: "paragraph", runs: [{ text: "The agricultural industry discovered BT bacteria in the 1950s and responded by attempting to commercialise them, first as spray-on biological pesticides, then, more lucratively, by inserting the BT gene into crop plants to produce " }, { text: "‘" }, { text: "BT cotton" }, { text: "’ " }, { text: "and " }, { text: "‘" }, { text: "BT corn" }, { text: "’" }, { text: ". Billions of dollars were made. What was never told to farmers, and what took a field researcher fifty years of patient observation to understand and document, is this: BT bacteria are already in the soil. They have always been there. They require no purchase, no application, and no genetic modification. They require only one thing: a living soil ecosystem in which to thrive. The same tillage, flooding, and chemical applications that destroy the nutrient-cycling biology also destroy the pest-protection biology. And then, into the biological void thus created, the industry sells a substitute." }] },
   { type: "paragraph", runs: [{ text: "Beyond BT bacteria, a healthy agricultural ecosystem supports a vast and diverse community of organisms that collectively regulate pest populations. Predatory insects and spiders, parasitoids, birds, reptiles, entomopathogenic fungi and bacteria, and many other organisms form interconnected biological control networks. PQNK therefore does not depend on an arbitrary number of " }, { text: "“" }, { text: "natural predators." }, { text: "” " }, { text: "Its strength lies in restoring the biodiversity, habitat and ecological relationships through which pest populations are naturally kept in balance. When the soil food web and the wider farm ecosystem remain intact, pest regulation becomes an ecosystem function rather than a chemical management operation." }] },
+  { type: "imageGroup", files: ["ch1-img-05.png"] },
   { type: "imageGroup", files: ["ch1-img-04.png"] },
   { type: "caption", text: "PQNK cotton: no purchased inputs, the soil surface kept permanently covered with organic mulch." },
-  { type: "imageGroup", files: ["ch1-img-05.png"] },
   { type: "pullParagraph", text: "Every pesticide ever sold was sold into a biological vacuum that did not exist in nature. The vacuum was created first. Then the product was sold to fill it." },
   { type: "heading", text: "ABUNDANCE AS THE DEFAULT STATE" },
   { type: "paragraph", runs: [{ text: "Everything described in this chapter, the geological mineral bank, the mycorrhizal delivery system, the microbial assembly line, the water management, the temperature regulation, the biological pest control, was operating, in full and perfect integration, across the entire land surface of this planet for four hundred million years. Not in special places. Not under exceptional conditions. Everywhere. In what we now call deserts, in what we now call the tropics, in the temperate zones, in the rain shadows of mountain ranges. Wherever life" }, { text: " could find a foothold, the system organised itself and began producing." }] },
@@ -4219,7 +4219,7 @@ export const books: Book[] = [
         publishedDate: "2026-10-25",
         modifiedDate: "2026-10-25",
         version: "1.1",
-        pdfPath: "/books/natural-ecosystem-science/the-four-step-pqnk-transition-protocol.pdf?v=2",
+        pdfPath: "/books/natural-ecosystem-science/the-four-step-pqnk-transition-protocol.pdf?v=3",
         body: [
   { type: "imageGroup", files: ["ch53-img-01.png"] },
   { type: "caption", text: "The Four-Step PQNK Transition Protocol: the machine opens the path, life performs the deeper restoration." },
