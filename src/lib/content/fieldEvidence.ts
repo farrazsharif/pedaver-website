@@ -1106,6 +1106,23 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "onion-garlic",
     tags: ["onion", "vegetables", "field evidence", "permanent raised beds", "mulch", "straw mulch", "permanent cover", "no bare soil", "furrows", "winter"],
   },
+  {
+    feNumber: 71,
+    title: "Gurr (Jaggery) from PQNK Sugarcane, Sialkot: So Light It Melts in the Mouth",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Gurr (jaggery) made from sugarcane grown on PQNK, from the boiling pan to the finished blocks",
+    year: 2026,
+    date: "2026-12-03",
+    location: "Sialkot",
+    farmer: "Ejaz Rizvi",
+    summary:
+      "Ejaz Rizvi of Sialkot shows the gurr (jaggery) his family has been making since 1 December from sugarcane grown on PQNK. The video moves between the cane juice boiling in the pan and the finished gurr, golden-brown blocks broken open on a sheet. He says that when Asif Sharif saw it, he said he had never seen gurr of this standard before: it is so light that it starts to melt as soon as you put it in your mouth, and he puts this down to PQNK alone. Recorded on the third day of gurr making, the video is his update: he is very happy to have produced a farm product of a level that, he says, no one can beat, and he gives all the credit to Asif Sharif.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/gvs7buO3j2w",
+    videoId: "gvs7buO3j2w",
+    relatedCropSlug: "sugarcane",
+    tags: ["sugarcane", "gurr", "jaggery", "farmer testimony", "quality", "value addition", "farm product", "Sialkot", "Ejaz Rizvi", "winter"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
