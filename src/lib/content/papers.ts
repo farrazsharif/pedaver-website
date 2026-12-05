@@ -6308,6 +6308,31 @@ export const papers: Paper[] = [
       "Prune lower branches to keep the canopy high, and thin a thick canopy after four or five years; prunings go back onto the beds as mulch.",
     ],
   },
+  {
+    slug: "farming-beyond-the-dollar-pqnk-and-global-shocks",
+    kpNumber: 237,
+    libraryDate: "2026-12-05",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "Farming Beyond the Dollar: How a Distant War Reaches the Field, and Why PQNK Farms Stand Firm",
+    summary:
+      "Professor Jayati Ghosh's 4 December 2026 interview traces how a war in the Gulf, rising US interest rates and falling currencies end up as hunger in poor households. This paper follows that chain down to the farm, where diesel, fertiliser and pesticide tie the ACI farmer to oil and the dollar, and shows why a PQNK farm stands largely outside it.",
+    publishedDate: "2026-12-05",
+    pdfPath: "/papers/farming-beyond-the-dollar-pqnk-and-global-shocks.pdf",
+    abstract: [
+      "In an interview broadcast on 4 December 2026, the development economist Professor Jayati Ghosh described how the 2026 war in the Gulf region hit the poorest people of the developing world hardest: higher oil prices, higher interest rates and falling currencies arrived together. Food became dearer even where it is grown at home, because diesel drives the tractors, the tube well pumps and the trucks, and governments under debt programmes cut food and fuel subsidies.",
+      "Conventional agriculture, which PQNK calls ACI (Ancient Conventional Industrial) agriculture, runs on bought inputs whose prices follow oil and the dollar: diesel for ploughing, energy to pump water, chemical fertiliser and pesticides. For a farmer this is a rising bill in a bad season; for a country it is foreign exchange spent every year.",
+      "PQNK removes most of that bill: no tillage once the permanent beds are made, no purchased fertiliser or pesticide at maturity, and far less water to pump. A mature PQNK farm is one of the few things a farmer can build that a distant war or a falling currency cannot easily reach, and across a nation the same change saves foreign exchange and strengthens food security.",
+    ],
+    keyTakeaways: [
+      "A war at sea reaches the farm through oil prices, interest rates and a falling local currency, all at once.",
+      "Food grown at home still gets dearer, because diesel drives the tractors, the pumps and the trucks.",
+      "Every bag of fertiliser, every spray and every litre of diesel ties the ACI farmer to the world price of oil and the value of the dollar.",
+      "PQNK takes most of that bill away: no ploughing after conversion, no purchased fertiliser or pesticide at maturity, and far less water to pump.",
+      "Mature PQNK Basmati has produced at least 20 percent more than conventional Basmati with 92 percent less water.",
+      "For a nation, every acre converted to PQNK saves foreign exchange and makes food supply less dependent on the price of oil.",
+      "A time of high input prices is the moment to convert: the farmer who builds living, covered soil now meets the next shock with a farm that needs very little from outside.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

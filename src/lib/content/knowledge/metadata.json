@@ -17935,6 +17935,107 @@
 "why":"how tree lines and mulched living soil cool a farm and protect a crop from heat"
 }
 ]
+},
+{
+"slug":"farming-beyond-the-dollar-pqnk-and-global-shocks",
+"primarySubject":"How a distant war, rising US interest rates and a falling local currency reach the farm through diesel, fertiliser, pesticide and pumping costs, read from Professor Jayati Ghosh's December 2026 interview, and why a PQNK farm that buys no fertiliser, no pesticide and little fuel stands largely outside that chain, for the farmer and for national food security",
+"questionsAnswered":[
+"How does a war far away raise the cost of farming?",
+"Why do oil prices and the dollar affect a farmer's costs?",
+"How does a falling currency make food dearer?",
+"Which farm inputs are tied to the price of oil?",
+"How can a farmer protect his farm from rising fuel and fertiliser prices?",
+"How does PQNK reduce a farm's dependence on imported inputs?",
+"How does PQNK save foreign exchange for a country?",
+"What did Professor Jayati Ghosh say about food and farmers in the 2026 crisis?"
+],
+"keywords":[
+"dollar",
+"currency",
+"rupee",
+"oil price",
+"diesel",
+"interest rates",
+"inflation",
+"war",
+"Strait of Hormuz",
+"Gulf",
+"foreign exchange",
+"imported inputs",
+"fertiliser price",
+"urea",
+"natural gas",
+"pesticides",
+"tube well",
+"pumping",
+"food prices",
+"food security",
+"subsidies",
+"IMF",
+"self-reliance",
+"small farmers",
+"informal economy",
+"remittances",
+"Jayati Ghosh",
+"Transition Protocol",
+"input cost"
+],
+"geography":"India and South Asia as the case; all developing countries that import fuel and farm inputs",
+"crops":[
+"Rice",
+"Sugarcane"
+],
+"fieldProblems":[
+"External Input Dependency",
+"High Input / Production Cost",
+"High Irrigation Cost / Dependency",
+"Farmer Income Instability / Debt",
+"Macro / Policy-Level Externalities",
+"Price Volatility / Market Glut",
+"Diet-Related Health / Food Security Concern",
+"Tillage Damage to Soil Biology / Structure"
+],
+"problemFamily":[
+"Cost, Profit & Markets",
+"Transition / Conversion"
+],
+"fieldPractices":[
+"Reduced/Eliminated Chemical Input",
+"Biological Nutrient Cycling",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Irrigation Reduction / Timing Restraint",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Soil",
+"Water",
+"Production Architecture",
+"Transition"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover",
+"No Inundation"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Economic Model/Projection",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how covered, living soil feeds the crop so that purchased fertiliser becomes unnecessary at maturity"
+},
+{
+"page":"/science/water",
+"why":"why covered, living soil needs far less pumped water"
+}
+]
 }
 
 ]
