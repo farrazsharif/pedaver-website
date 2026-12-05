@@ -1139,6 +1139,20 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "KeNaRaMbiGw",
     tags: ["rapeseed", "sarson", "mustard", "canola", "oilseed", "farmer testimony", "field evidence", "permanent raised beds", "54-inch beds", "furrows", "one watering", "even crop", "flowering", "India", "Grewal", "winter"],
   },
+  {
+    feNumber: 73,
+    title: "A Ten-Row VIPP for Large Conventional No-Till Farms",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "Ten-row VIPP (Vertical Insertion Precision Planter) with optional fertiliser side banding, sowing a flat no-till field through crop residue",
+    year: 2026,
+    date: "2026-12-05",
+    summary:
+      "A short video, without narration, of a ten-row VIPP (Vertical Insertion Precision Planter) built for large farmers who practise conventional no-till farming on flat land. Mounted behind a tractor, the machine sows straight into an unploughed field still covered with the residue of the last crop, without clearing, burning or tilling it first. A close view shows the row units at work: each presses the seed vertically down into the soil at one point and lifts out again, leaving the residue in place on the surface. The machine can also place fertiliser in a band beside the seed row, an option for conventional farmers who still apply it; on PQNK farms no fertiliser is used, so that box stays empty. The video ends in the same field after sowing, with an even no-till germination coming up in lines through the residue. It shows that the VIPP principle, sowing through cover without disturbing the soil, scales up from PQNK beds to wide conventional fields, giving large farmers a first step away from tillage.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/epzLm30jJhY",
+    videoId: "epzLm30jJhY",
+    tags: ["VIPP", "Vertical Insertion Precision Planter", "ten-row planter", "machinery", "no-till", "conventional farmers", "large farms", "sowing through residue", "residue cover", "fertiliser side banding", "germination", "planting"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
