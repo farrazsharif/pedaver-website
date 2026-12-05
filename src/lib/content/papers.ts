@@ -6333,6 +6333,31 @@ export const papers: Paper[] = [
       "A time of high input prices is the moment to convert: the farmer who builds living, covered soil now meets the next shock with a farm that needs very little from outside.",
     ],
   },
+  {
+    slug: "alternate-bearing-in-fruit-trees",
+    kpNumber: 236,
+    libraryDate: "2026-12-05",
+    category: "Crop-Specific Guides",
+    title: "Alternate Bearing: Why a Stressed Fruit Tree Rests, and How a Living Soil Brings a Full Crop Every Year",
+    summary:
+      "Heavy one year, little or nothing the next: the on-off cycle of fruit trees is not a law of nature. A tree fed only NPK in bare, compacted soil cannot fill a heavy crop and prepare next year's flowers at the same time. A living PQNK soil supplies the full range of minerals, and the tree no longer needs to rest.",
+    publishedDate: "2026-12-05",
+    pdfPath: "/papers/alternate-bearing-in-fruit-trees.pdf",
+    abstract: [
+      "Alternate bearing is the habit of a fruit tree to carry a very heavy crop one year and a small crop, or none at all, the next. Growers of apples, pears, peaches, citrus, mangoes and olives know it well, and conventional horticulture treats it as a fixed trait of these trees, to be managed with fruit thinning, chemical growth regulators and hard pruning. Fruit trees in the wild do not behave this way: year after year they bear fruit of full taste, aroma and food value.",
+      "A heavy crop costs a tree a great deal of energy. A tree fed only nitrogen, phosphorus and potassium (NPK), standing in bare, compacted soil, cannot pay that cost and also prepare next year's flowers, so it rests. A tree in a living PQNK soil receives the full range of minerals it needs, in the forms and proportions its roots can take up, and has no reason to rest.",
+      "Four orchard steps end the cycle: break the hardpan once, between the rows; cover the soil under the canopy with organic mulch; water by furrow, never above a 4-inch head; and keep life under and between the trees. Trees that alternated for years settle into a full crop every year from their second or third PQNK season, with sweeter, more aromatic fruit that keeps longer.",
+    ],
+    keyTakeaways: [
+      "Alternate bearing is a sign of a tree short of what its soil should give it, not a law of nature.",
+      "A heavy crop and next year's flower buds compete for the same energy; a poorly fed tree gives the fruit what it has and shuts down the next crop.",
+      "NPK supplies three minerals; a shortage of any other mineral the tree needs limits both how much fruit it can fill and how good that fruit is.",
+      "Hardpan, bare soil above 70 °C and weakened soil life starve the root zone of the ACI orchard.",
+      "Wild fruit trees in never-ploughed, leaf-covered soil bear steady crops of full quality year after year.",
+      "PQNK breaks the hardpan once between the rows, mulches under the canopy (the mulch may touch the trunk), waters by furrow and keeps life under the trees.",
+      "From the second or third PQNK season the tree bears a full crop every year, with no fruit thinning and no chemical growth regulator.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

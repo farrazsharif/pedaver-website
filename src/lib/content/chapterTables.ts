@@ -1824,4 +1824,11 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Change %age", "100%", "62%", "89%", "67%", "42%", "50%", "67%", "100%"],
     ["Note:", "3x8 (3 rows 8” seed to seed), 3x6 (3 rows 6” seed to seed), and so on.", "", "", "", "", "", "", ""],
   ] },
+  "kp236-table-01.png": { headers: ["", "ACI (Ancient Conventional Industrial) orchard", "PQNK orchard"], rows: [
+    ["Crop pattern", "Heavy crop one year, small or none the next", "A full crop every year, from the second or third PQNK season"],
+    ["Mineral supply", "NPK only, in chemical form", "The full range, prepared by living soil"],
+    ["Root zone", "Hardpan, bare and hot soil, shallow roots", "Hardpan broken once, mulched and cool soil, deep roots"],
+    ["Fruit quality", "Low food value and weak taste in the heavy year", "Higher sweetness, aroma and keeping quality in every year"],
+    ["Response to the cycle", "Fruit thinning, growth regulators, hard pruning", "None needed: the soil corrects the cause"],
+  ] },
 };

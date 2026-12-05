@@ -18036,6 +18036,120 @@
 "why":"why covered, living soil needs far less pumped water"
 }
 ]
+},
+{
+"slug":"alternate-bearing-in-fruit-trees",
+"primarySubject":"Alternate (biennial) bearing in fruit trees: why a tree fed only NPK in bare, compacted soil cannot fill a heavy crop and prepare next year's flowers, why wild trees do not alternate, and how the four PQNK orchard steps (hardpan broken once between the rows, mulch under the canopy, furrow water, life under the trees) bring a full crop of better fruit every year",
+"questionsAnswered":[
+"What is alternate bearing in fruit trees?",
+"Why does my mango or citrus tree bear heavily one year and little the next?",
+"How do I stop alternate bearing without fruit thinning or growth regulators?",
+"Why do wild fruit trees not alternate?",
+"How does a living soil end the on-off cycle of fruit trees?",
+"Does alternate bearing affect fruit quality?",
+"What are the four PQNK orchard steps?",
+"How soon does a PQNK orchard bear a full crop every year?"
+],
+"keywords":[
+"alternate bearing",
+"biennial bearing",
+"on-off years",
+"on year",
+"off year",
+"fruit trees",
+"orchard",
+"mango",
+"Chaunsa",
+"Langra",
+"citrus",
+"Kinnow",
+"olive",
+"apple",
+"pear",
+"peach",
+"fruit thinning",
+"growth regulators",
+"flower buds",
+"energy",
+"full range of minerals",
+"NPK",
+"hardpan",
+"subsoiler",
+"mulch under the canopy",
+"furrow irrigation",
+"soil life",
+"fruit quality",
+"bark bruising"
+],
+"geography":null,
+"crops":[
+"Mango",
+"Citrus (Kinnow)",
+"Olive",
+"Apple",
+"Peach",
+"Fruit Trees (crop group)"
+],
+"fieldProblems":[
+"Poor Flowering / Fruit Set",
+"Yield Stagnation / Decline",
+"Weak Flavor / Aroma / Quality Sensory Markers",
+"Declining Nutrient Density in Food",
+"Hardpan",
+"Bare / Exposed Soil",
+"Soil Temperature Extremes",
+"Nutrient Deficiency Symptoms (Plant-Visible)",
+"Excess Vegetative Growth (at expense of yield/flowering)",
+"Seasonal / Batch Quality Variability"
+],
+"problemFamily":[
+"Yield & Produce Quality",
+"Plant Growth & Nutrition",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Surface Mulching (General)",
+"Furrow Irrigation",
+"Soil Moisture Ball/Field Test",
+"Biodiversity Habitat Fostering",
+"Intercropping / Companion Planting",
+"Biological Nutrient Cycling",
+"Reduced/Eliminated Chemical Input"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[],
+"scientificDomains":[
+"Plants",
+"Soil",
+"Nutrition",
+"Food Quality"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover",
+"No Soil Disturbance",
+"Maximum Biodiversity",
+"No Inundation"
+],
+"productionStages":[
+"Reproductive/Flowering",
+"Harvest",
+"Transition/Conversion"
+],
+"evidenceType":"Field Observation",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/plants",
+"why":"how a heavy crop and next year's flower buds compete for the tree's energy"
+},
+{
+"page":"/science/soil",
+"why":"how living soil supplies the full range of minerals in forms the roots can take up"
+}
+]
 }
 
 ]
