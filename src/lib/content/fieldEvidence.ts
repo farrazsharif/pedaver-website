@@ -1168,6 +1168,20 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "ue0kW9Rfk9k",
     tags: ["alfalfa", "VIPP", "Vertical Insertion Precision Planter", "crop-in-crop", "reseeding", "gap filling", "no-till", "sowing through weeds", "mulcher", "precision planting", "plant spacing", "machine operation", "Haroonabad", "Maxim Farm"],
   },
+  {
+    feNumber: 75,
+    title: "The Hand-Pushed VIPP: No-Till Planting for Small Plots and Gardens",
+    evidenceTypes: ["Machinery Demonstration"],
+    cropOrTopic: "Single-row, hand-pushed VIPP (Vertical Insertion Precision Planter) for no-till planting through mulch and crop-in-crop",
+    year: 2026,
+    date: "2026-12-05",
+    summary:
+      "A short clip, without narration, of the smallest member of the VIPP (Vertical Insertion Precision Planter) family: a single-row planter on one wheel, pushed by hand. A man walks it along a plot, pressing down on the handle at each step so that the planting unit enters the ground vertically, places the seed and lifts out again, without turning the soil. It does by hand what the tractor-mounted VIPPs do in the field (KE-073, KE-074): planting no-till through mulch, and planting a new crop into a standing one (crop-in-crop). Needing no tractor and no fuel, it suits small farmers, kitchen gardens and gap filling in beds, bringing PQNK no-till planting within reach of anyone who can walk a row.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/hQCB-t48UNg",
+    videoId: "hQCB-t48UNg",
+    tags: ["VIPP", "Vertical Insertion Precision Planter", "hand-pushed planter", "manual planter", "machinery", "no-till", "planting through mulch", "crop-in-crop", "gap filling", "small farmers", "kitchen garden", "no fuel"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
