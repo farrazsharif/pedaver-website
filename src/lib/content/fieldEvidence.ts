@@ -1182,6 +1182,21 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "hQCB-t48UNg",
     tags: ["VIPP", "Vertical Insertion Precision Planter", "hand-pushed planter", "manual planter", "machinery", "no-till", "planting through mulch", "crop-in-crop", "gap filling", "small farmers", "kitchen garden", "no fuel"],
   },
+  {
+    feNumber: 76,
+    title: "Termites as Friends: Trees Planted in Termite Mounds Bear Fruit for Twenty Years",
+    evidenceTypes: ["Media Coverage", "Farmer Testimony"],
+    cropOrTopic: "Termites in natural farming: decomposers of dead wood, not enemies of living trees",
+    year: 2026,
+    date: "2026-12-05",
+    farmer: "Dr. Raja Ram Tripathi",
+    summary:
+      "An interview in Hindi, posted by the farm news page Khabarkisanki, with the organic farmer Dr. Raja Ram Tripathi on why he treats termites as friends rather than enemies. When he began farming without chemical fertiliser or pesticide, he was told that termites were the farmer's worst enemy and could only be stopped with the strongest poison. Instead he studied them. Termites, he explains, eat only dead cellulose: they are nature's engineers that turn dead wood, which would otherwise take ages to rot, into soil within three or four months of rain. On a living tree they eat only the dead outer bark, the way we wash off dead skin, and never enter the living wood. They are blamed only because they arrive to clear away a plant that has already died of some other cause, and are caught at the scene. To prove it he planted about 32 trees directly into termite mounds; all grew well, and twenty years later they still flower and fruit like any other tree, with countless termites living at their roots. He notes that about 6,000 crore rupees of the strongest poisons are applied against termites in India every year, and that this poison returns through water, soil and air to the farmer's plate. His conclusion: in natural farming there is no need to kill termites. The account matches the PQNK approach of farming without pesticide and letting the life in a covered soil turn dead plant matter back into soil.",
+    sourcePlatform: "Facebook",
+    sourceUrl: "https://www.facebook.com/reel/1390886732992822",
+    thumbnail: "/field-evidence/ke-076-thumbnail.jpg",
+    tags: ["termites", "dimak", "termite mound", "decomposition", "dead wood", "cellulose", "soil life", "natural farming", "organic farming", "no pesticide", "pesticide cost", "food safety", "fruit trees", "India", "media coverage"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
