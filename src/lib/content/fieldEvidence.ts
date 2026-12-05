@@ -1153,6 +1153,21 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "epzLm30jJhY",
     tags: ["VIPP", "Vertical Insertion Precision Planter", "ten-row planter", "machinery", "no-till", "conventional farmers", "large farms", "sowing through residue", "residue cover", "fertiliser side banding", "germination", "planting"],
   },
+  {
+    feNumber: 74,
+    title: "VIPP for Crop-in-Crop Planting: Refilling Alfalfa Through Weeds at 4-Inch Spacing",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "Tractor-mounted VIPP refilling a thin alfalfa stand with local seed, sowing through live and chopped weeds without tillage",
+    year: 2026,
+    date: "2026-12-05",
+    location: "Haroonabad (Maxim Farm)",
+    summary:
+      "Recorded at Maxim Farm, Haroonabad, on 17 October 2026, the same day as KE-042. Alfalfa had been planted here earlier, and the VIPP (Vertical Insertion Precision Planter) is now refilling the stand with local seed, sowing the new crop into the standing one. The operator, speaking in Punjabi, shows how smoothly the machine runs and how gently it places the seed, 4 inches (10 cm) apart in the row. Close views show the row units working through a cover of weeds, both live and dead; a mulcher was run over the field lightly beforehand, and nothing was ploughed. Even so, the units do not block. With this machine, he explains, seed can be placed with precision at whatever plant-to-plant spacing the farmer chooses. His main message is about the operator: the machine must be run with understanding and never forced. Learn the right way to operate it, he says, and you can run any machine in the world successfully.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/ue0kW9Rfk9k",
+    videoId: "ue0kW9Rfk9k",
+    tags: ["alfalfa", "VIPP", "Vertical Insertion Precision Planter", "crop-in-crop", "reseeding", "gap filling", "no-till", "sowing through weeds", "mulcher", "precision planting", "plant spacing", "machine operation", "Haroonabad", "Maxim Farm"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
