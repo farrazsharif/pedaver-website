@@ -1197,6 +1197,20 @@ export const fieldEvidence: FieldEvidence[] = [
     thumbnail: "/field-evidence/ke-076-thumbnail.jpg",
     tags: ["termites", "dimak", "termite mound", "decomposition", "dead wood", "cellulose", "soil life", "natural farming", "organic farming", "no pesticide", "pesticide cost", "food safety", "fruit trees", "India", "media coverage"],
   },
+  {
+    feNumber: 77,
+    title: "The Five-Row Hand-Pushed VIPP: No-Till Planting on PQNK Beds Without a Tractor",
+    evidenceTypes: ["Machinery Demonstration"],
+    cropOrTopic: "Five-row, hand-pushed VIPP (Vertical Insertion Precision Planter) on four wheels, sowing on PQNK permanent beds",
+    year: 2026,
+    date: "2026-12-06",
+    summary:
+      "A short video of a five-row VIPP (Vertical Insertion Precision Planter) on four wheels, pushed by hand along a PQNK bed. Asif Sharif, speaking in Urdu, explains that the aim was a machine that can place seed in any condition: through mulch or on bare ground, in hard soil or soft. It also had to work without a tractor, because about 90 percent of farmers are small farmers who can no longer afford one. Pushed by hand, the machine plants five rows on top of the bed at no running cost. In three to four hours it can sow at least half an acre and up to one acre (0.2 to 0.4 ha). For a small farmer converting to PQNK, the hired work is done only once: a subsoiler breaks the hardpan, and the permanent beds are made. After that, the farmer does all the sowing by hand with this machine, and a reaper or harvester can be hired at harvest. With this one machine, he says, the farmer is self-sufficient. It can sow every crop that grows from seed; only crops planted from tubers or cuttings, such as potato, ginger, garlic and turmeric, need another method. The machine is the five-row sibling of the single-row hand-pushed VIPP (KE-075). Vendor contact, as shown in the video: +92 301 0046333.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/SoyPaiNWoZs",
+    videoId: "SoyPaiNWoZs",
+    tags: ["VIPP", "Vertical Insertion Precision Planter", "hand-pushed planter", "five-row planter", "manual planter", "machinery", "no-till", "planting through mulch", "permanent raised beds", "small farmers", "no tractor", "no fuel", "subsoiler", "self-sufficiency"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
