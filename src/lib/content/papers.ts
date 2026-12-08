@@ -6358,6 +6358,30 @@ export const papers: Paper[] = [
       "From the second or third PQNK season the tree bears a full crop every year, with no fruit thinning and no chemical growth regulator.",
     ],
   },
+  {
+    slug: "commercial-production-of-ispaghol-psyllium",
+    kpNumber: 238,
+    libraryDate: "2026-12-08",
+    category: "Crop-Specific Guides",
+    title: "Commercial Production of Ispaghol (Psyllium) Under PQNK: A Factsheet",
+    summary:
+      "Ispaghol (Plantago ovata) is a short winter cash crop whose husk is sold worldwide for medicine, food and export. This factsheet shows how to grow it commercially on permanent PQNK beds: sown through the mulch in late October to mid-November, fed by soil biology, with no fertiliser, no spray and little water.",
+    publishedDate: "2026-12-08",
+    pdfPath: "/papers/commercial-production-of-ispaghol-psyllium.pdf",
+    abstract: [
+      "Ispaghol, also called isabgol or psyllium (Plantago ovata), is a short winter crop whose seed husk is sold worldwide as a natural laxative, dietary fibre, food thickener and ingredient of herbal medicines. The husk, roughly a quarter of the seed weight, is the main commercial product, and buyers pay for purity.",
+      "This factsheet sets out how to grow it commercially under PQNK: the climate and season, the eight PQNK steps that prepare the field, precision sowing through the mulch, closed-loop nutrition, water by the ball test, plant protection, weeds, harvest, milling and quality, and the yield perspective. No fertiliser, no pesticide, no herbicide and no purchased input is used.",
+    ],
+    keyTakeaways: [
+      "Ispaghol is a cool, dry-season winter crop of about 110 to 130 days, sown from the last week of October to mid-November and harvested in March to early April.",
+      "The husk is the main product: roughly a quarter of the seed weight, sold in purity grades from about 85 to 99 percent.",
+      "A field converting to PQNK follows the eight steps in order, from field design and the subsoiler to Jantar mulch and planting through it.",
+      "PQNK precision sowing: 9 rows on the 42 in. bed, 4 in. seed to seed, 2 seeds per hill, about 0.8 kg of graded seed per acre, sown very shallow at about 1/4 in.",
+      "No fertiliser, no spray and no hoeing: soil biology feeds the crop, the mulch holds back weeds, and pests stay below 2 percent where every step is followed.",
+      "Water only in the furrows and only when the ball test fails; give no water once the spikes begin to ripen.",
+      "Rain at ripening makes the spikes swell and shatter, so sow on time and harvest at once if rain is forecast.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

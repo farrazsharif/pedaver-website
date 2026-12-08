@@ -18150,6 +18150,126 @@
 "why":"how living soil supplies the full range of minerals in forms the roots can take up"
 }
 ]
+},
+{
+"slug":"commercial-production-of-ispaghol-psyllium",
+"primarySubject":"Commercial production of ispaghol (isabgol, psyllium, Plantago ovata) under PQNK: climate and season, the eight PQNK conversion steps, precision sowing through the mulch on permanent beds, closed-loop nutrition, water by the ball test, plant protection, weeds, harvest, husk milling and quality, and yield perspective",
+"questionsAnswered":[
+"How do I grow ispaghol (psyllium) commercially without fertiliser or pesticide?",
+"When should ispaghol be sown and harvested?",
+"What seed rate, row spacing and depth should I use for ispaghol on PQNK beds?",
+"How much water does ispaghol need under PQNK?",
+"How do I protect ispaghol from aphids and downy mildew without spraying?",
+"How do I harvest ispaghol without losing seed to shattering?",
+"What is psyllium husk and how much husk does the seed give?",
+"What yield can ispaghol give?"
+],
+"keywords":[
+"ispaghol",
+"isabgol",
+"isabgul",
+"psyllium",
+"psyllium husk",
+"Plantago ovata",
+"husk",
+"medicinal crop",
+"winter crop",
+"rabi",
+"seed rate",
+"small seed",
+"shallow sowing",
+"9 rows",
+"42-inch bed",
+"SIPP",
+"VIPP",
+"Jantar",
+"mulch",
+"ball test",
+"furrow irrigation",
+"aphids",
+"downy mildew",
+"shattering",
+"rain at harvest",
+"threshing",
+"husk milling",
+"purity grades",
+"GI-2",
+"GI-3",
+"export"
+],
+"geography":null,
+"crops":[],
+"fieldProblems":[
+"Weed Pressure",
+"General Pest Pressure",
+"Harvest Timing Problems (Premature or Delayed)",
+"Post-Harvest Loss / Spoilage",
+"Suboptimal Planting Density",
+"Regional Rainfall / Microclimate Variability"
+],
+"problemFamily":[
+"Yield & Produce Quality",
+"Harvest & Post-Harvest",
+"Pests, Diseases & Weeds",
+"Cost, Profit & Markets"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Jantar (Sesbania) Cover Cropping",
+"Surface Mulching (General)",
+"Controlled Traffic (Furrow-Confined)",
+"No-Till / Minimal-Disturbance Planting",
+"Precision Seed Placement (SIPP/VIPP-style)",
+"Variety / Seed Selection",
+"Soil Moisture Ball/Field Test",
+"Furrow Irrigation",
+"Irrigation Reduction / Timing Restraint",
+"Biological Pest Suppression",
+"Reduced/Eliminated Chemical Input",
+"Biological Nutrient Cycling",
+"Root Retention (Standing Roots After Harvest)",
+"Crop Residue Retention",
+"Harvest Timing / Selective Harvest"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Plants",
+"Soil",
+"Water",
+"Crop Protection",
+"Food Quality"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover",
+"No Soil Disturbance",
+"No Inundation",
+"Maximum Biodiversity"
+],
+"productionStages":[
+"Transition/Conversion",
+"Land Preparation",
+"Planting",
+"Vegetative Growth",
+"Harvest",
+"Post-Harvest"
+],
+"evidenceType":"Field Observation",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how soil biology on permanent, covered beds feeds the crop with no fertiliser"
+},
+{
+"page":"/science/plants",
+"why":"why a crop that is not forced by inputs stays sturdy and attracts fewer pests"
+}
+]
 }
 
 ]
