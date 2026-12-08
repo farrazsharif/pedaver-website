@@ -19820,6 +19820,8 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
   // BEGIN commercial-production-of-ispaghol-psyllium
   "commercial-production-of-ispaghol-psyllium": [
     { type: "pullParagraph", text: "Clean seed and clean husk for a demanding market, from a crop that leaves the bed richer for the next one." },
+    { type: "imageGroup", files: ["kp238-img-01.jpg"] },
+    { type: "caption", text: "Figure 1. One winter crop, two ways to grow it: ispaghol in an ACI field and on permanent PQNK beds, and the path from ripe spike to clean husk." },
     { type: "heading", text: "1. Crop Overview" },
     { type: "imageGroup", files: ["kp238-table-01.png"] },
     { type: "heading", text: "2. Why Ispaghol Suits PQNK" },

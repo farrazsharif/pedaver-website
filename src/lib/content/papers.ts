@@ -6367,7 +6367,7 @@ export const papers: Paper[] = [
     summary:
       "Ispaghol (Plantago ovata) is a short winter cash crop whose husk is sold worldwide for medicine, food and export. This factsheet shows how to grow it commercially on permanent PQNK beds: sown through the mulch in late October to mid-November, fed by soil biology, with no fertiliser, no spray and little water.",
     publishedDate: "2026-12-08",
-    pdfPath: "/papers/commercial-production-of-ispaghol-psyllium.pdf",
+    pdfPath: "/papers/commercial-production-of-ispaghol-psyllium.pdf?v=2",
     abstract: [
       "Ispaghol, also called isabgol or psyllium (Plantago ovata), is a short winter crop whose seed husk is sold worldwide as a natural laxative, dietary fibre, food thickener and ingredient of herbal medicines. The husk, roughly a quarter of the seed weight, is the main commercial product, and buyers pay for purity.",
       "This factsheet sets out how to grow it commercially under PQNK: the climate and season, the eight PQNK steps that prepare the field, precision sowing through the mulch, closed-loop nutrition, water by the ball test, plant protection, weeds, harvest, milling and quality, and the yield perspective. No fertiliser, no pesticide, no herbicide and no purchased input is used.",
