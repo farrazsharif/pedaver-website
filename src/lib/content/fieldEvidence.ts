@@ -1211,6 +1211,36 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "SoyPaiNWoZs",
     tags: ["VIPP", "Vertical Insertion Precision Planter", "hand-pushed planter", "five-row planter", "manual planter", "machinery", "no-till", "planting through mulch", "permanent raised beds", "small farmers", "no tractor", "no fuel", "subsoiler", "self-sufficiency"],
   },
+  {
+    feNumber: 78,
+    title: "Rats, Crabs and Rain: No Irrigation Since the Monsoon on a PQNK Banana and Papaya Farm",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Banana and papaya on mulched PQNK beds: burrowing rats and crabs, rainwater soaking in, and no irrigation into December",
+    year: 2026,
+    date: "2026-12-09",
+    farmer: "Harjinder Singh",
+    location: "India",
+    summary:
+      "Harjinder Singh, an Indian farmer who began PQNK in June 2024, growing banana and papaya with a little sugarcane for the home, describes his field in a WhatsApp voice note in Hindi. After mulching, rats multiplied in the beds and caused perhaps 10 to 15 percent damage. He treated them as part of the system, not an enemy. He collected the fine soil the rats threw up beside their burrows, by hand and without a spade, and used it to fill his nursery bags, which needed no further preparation. As he kept handling the soil beside the burrows, the rats moved away. Today there are none in the field and the damage has ended, with snakes and a cat keeping the balance. Their deep burrows had already helped water into the soil. In the past year crabs have also multiplied. He measured their hollow, pipe-like burrows at 3.5 feet (about 1 m) deep with a stick. With these channels, all of this season's rain soaked into the field. On 9 December he had still not needed to irrigate, not even the banana and papaya. He credits PQNK and the guidance he receives on WhatsApp.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/p2KK5a1_7j8",
+    videoId: "p2KK5a1_7j8",
+    tags: ["banana", "papaya", "sugarcane", "rats", "crabs", "burrows", "mulch", "co-existence", "nursery soil", "rainwater infiltration", "no irrigation", "soil life", "natural balance", "India", "farmer testimony"],
+  },
+  {
+    feNumber: 79,
+    title: "Kitchen Garden on PQNK: Cabbage, Broccoli and Lettuce on Mulched Beds in the Third Year",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "A home kitchen garden on PQNK mulched beds: cabbage, broccoli, lettuce and onions",
+    year: 2026,
+    date: "2026-12-09",
+    summary:
+      "A short clip from a farmer's PQNK kitchen garden, now in its third year. The mulched beds carry heads of cabbage, a large broccoli head, young lettuce and a thick bed of onions, with straw covering the paths between the beds. In the subtitled voice-over the farmer thanks Asif Sharif: \"With your blessings and your guidance, this is my third year in my PQNK kitchen garden.\" The farmer adds thanks for his service to humanity.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/e2sWvwKC9Xo",
+    videoId: "e2sWvwKC9Xo",
+    tags: ["kitchen garden", "home garden", "cabbage", "broccoli", "lettuce", "onion", "mulch", "permanent beds", "third year", "winter vegetables", "farmer testimony"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
