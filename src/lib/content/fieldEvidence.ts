@@ -1241,6 +1241,20 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "e2sWvwKC9Xo",
     tags: ["kitchen garden", "home garden", "cabbage", "broccoli", "lettuce", "onion", "mulch", "permanent beds", "third year", "winter vegetables", "farmer testimony"],
   },
+  {
+    feNumber: 80,
+    title: "Redblood Orange on PQNK: Fruit in Clusters After a Year Without Irrigation or Inputs",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "A Redblood orange orchard shifted to PQNK, with wheat between the tree rows: no irrigation and no sprays for about a year, trees carrying heavy clusters of fruit",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A walk through a Redblood orange orchard that its farmer shifted to PQNK (Pedaver Qudrati Nizam Kashatkari). Speaking in Urdu, the farmer says that in about a year on PQNK the orchard has had no irrigation, and no sprays or other inputs have been used on it. He points to the fruiting: the trees are loaded, with the fruit set in clusters (gucchay) along the branches. The video shows rows of trees heavy with ripening orange fruit, dry leaf litter and plant cover under the canopy, and young wheat growing between the tree rows.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/xW7FMow7Z2E",
+    videoId: "xW7FMow7Z2E",
+    tags: ["citrus", "orange", "Redblood orange", "blood orange", "orchard", "wheat", "wheat between tree rows", "fruit trees", "no irrigation", "no inputs", "no sprays", "fruit clusters", "heavy fruiting", "transition to PQNK", "farmer testimony"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
