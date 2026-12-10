@@ -1255,6 +1255,62 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "xW7FMow7Z2E",
     tags: ["citrus", "orange", "Redblood orange", "blood orange", "orchard", "wheat", "wheat between tree rows", "fruit trees", "no irrigation", "no inputs", "no sprays", "fruit clusters", "heavy fruiting", "transition to PQNK", "farmer testimony"],
   },
+  {
+    feNumber: 81,
+    title: "Bed Reaper Cutting the Jantar Cover Crop on PQNK Beds",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "A front-mounted reaper cuts a tall Jantar cover crop on PQNK permanent beds and lays it on the beds as mulch",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A tractor with a reaper mounted on its front works through a tall stand of Jantar (Sesbania), the first cover crop of the PQNK transition, grown on permanent raised beds. The cutter works ahead of the tractor, so the tractor never runs over standing Jantar, and its tyres travel in the furrows. The cut Jantar falls and lies on the bed as a thick green mulch, while its roots stay in the soil as food for the microbes. Harvesting is one of only two field operations on a PQNK farm, the other being sowing.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/KQjMnkCs-QE",
+    videoId: "KQjMnkCs-QE",
+    tags: ["Jantar", "Sesbania", "cover crop", "mulch", "cover crop termination", "bed reaper", "front-mounted reaper", "reaper", "harvesting", "machinery", "tractor", "controlled traffic", "tyres in furrows", "permanent raised beds", "no-till"],
+  },
+  {
+    feNumber: 82,
+    title: "Bed Reaper Cutting Moong Planted on PQNK Beds",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "A front-mounted reaper harvests moong (mung bean) on PQNK permanent raised beds, with the tractor tyres in the furrows",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A tractor with a reaper mounted on its front harvests a crop of moong (mung bean) grown on PQNK permanent raised beds. The cutter covers the bed ahead of the tractor, cuts the plants just above the soil and lays them aside for collection. The tractor straddles the bed with its tyres in the furrows, so the bed is not pressed at harvest and the roots stay in the soil. Harvesting is one of only two field operations on a PQNK farm, the other being sowing.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/2wPHO8LneZ8",
+    videoId: "2wPHO8LneZ8",
+    tags: ["moong", "mung bean", "pulses", "bed reaper", "front-mounted reaper", "reaper", "harvesting", "machinery", "tractor", "controlled traffic", "tyres in furrows", "permanent raised beds", "no-till"],
+  },
+  {
+    feNumber: 83,
+    title: "Bed Reaper Cutting Rice Planted on PQNK Beds",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "A front-mounted reaper harvests rice on PQNK permanent raised beds and lays the cut crop in a row beside the cut",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A close view of a front-mounted reaper harvesting ripe rice grown on PQNK permanent raised beds. The cutter works ahead of the tractor's wheels, cuts the rice just above the soil and lays it in a neat row beside the cut, ready for collection and threshing. The tyres follow the furrows, and the stubble and roots stay in the bed. Harvesting is one of only two field operations on a PQNK farm, the other being sowing.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/BxzBGtpSoeQ",
+    videoId: "BxzBGtpSoeQ",
+    tags: ["rice", "paddy", "windrow", "bed reaper", "front-mounted reaper", "reaper", "harvesting", "machinery", "tractor", "controlled traffic", "tyres in furrows", "permanent raised beds", "no-till"],
+  },
+  {
+    feNumber: 84,
+    title: "Bed Reaper Cutting Wheat Planted on PQNK Beds: Tyres in the Furrows",
+    evidenceTypes: ["Machinery Demonstration", "Field Evidence"],
+    cropOrTopic: "A front-mounted reaper harvests wheat bed by bed; the tractor tyres stay in the furrows and the stubble rows stand untouched on the bed",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A front-mounted reaper harvests wheat grown on PQNK permanent raised beds, one bed at a time. The video shows the reaper cutting the standing wheat ahead of the tractor and the cut crop laid beside it. Filmed from behind, it then shows the key point of PQNK harvesting: both rear tyres run in the furrows, and the rows of wheat stubble stand untouched on the bed between them. The bed is never pressed at harvest, and the roots stay in the soil. Harvesting is one of only two field operations on a PQNK farm, the other being sowing.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/HB2okrhnMJk",
+    videoId: "HB2okrhnMJk",
+    tags: ["wheat", "stubble", "narrow tyres", "bed reaper", "front-mounted reaper", "reaper", "harvesting", "machinery", "tractor", "controlled traffic", "tyres in furrows", "permanent raised beds", "no-till"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
