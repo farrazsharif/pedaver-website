@@ -35,6 +35,8 @@ export interface Machine {
   relatedConcepts: RelatedLink[];
   /** I. Related evidence / further reading. */
   furtherReading?: RelatedLink[];
+  /** Optional downloadable pamphlet (PDF in /public, served from R2 via mediaUrl). */
+  pamphlet?: { label: string; note: string; pdfPath: string };
 }
 
 export const machinePhilosophy: string[] = [
@@ -162,6 +164,11 @@ export const machines: Machine[] = [
       "Presses seed straight down through mulch and soil at a single point, rather than cutting along a line: a vertical alternative to SIPP's slit.",
     image: "/images/machines/vipp-hand-pushed.jpg",
     videoId: "dQBg5luBgEQ",
+    pamphlet: {
+      label: "Download the VIPP pamphlet (PDF)",
+      note: "All four VIPP machines, their features, benefits and savings, in English, Urdu and Hindi. Designed by Pedaver; produced and supplied by FarmMore Private Limited, Lahore. For supplies, message the vendor, Mr. Naseer Ahmed, on WhatsApp: +92 301 0046333.",
+      pdfPath: "/docs/vipp-pamphlet-english-urdu-hindi.pdf?v=1",
+    },
     whyNeeded: [
       "Like SIPP, VIPP exists because conventional planters assume bare, cultivated ground. Where field conditions or crop requirements favor a vertical opener over a slit, VIPP solves the same mulch-planting problem from a different angle.",
     ],

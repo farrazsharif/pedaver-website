@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { mediaUrl } from "@/lib/mediaUrl";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { machines, getMachineBySlug } from "@/lib/content/machines";
@@ -83,6 +84,19 @@ export default async function MachineDetailPage({
             </p>
           )}
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft">{machine.summary}</p>
+          {machine.pamphlet && (
+            <div className="mx-auto mt-6 max-w-2xl rounded-xl border border-border bg-white p-5 shadow-sm">
+              <p className="text-sm leading-relaxed text-ink-soft">{machine.pamphlet.note}</p>
+              <a
+                href={mediaUrl(machine.pamphlet.pdfPath)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-block rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-cream shadow-sm transition hover:bg-primary-dark"
+              >
+                {machine.pamphlet.label}
+              </a>
+            </div>
+          )}
         </div>
       </section>
 
