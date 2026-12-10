@@ -37,6 +37,22 @@ export interface Machine {
   furtherReading?: RelatedLink[];
   /** Optional downloadable pamphlet (PDF in /public, served from R2 via mediaUrl). */
   pamphlet?: { label: string; note: string; pdfPath: string };
+  /** Optional: the models in a machine family, each with its own picture. */
+  models?: MachineModel[];
+}
+
+export interface MachineModel {
+  name: string;
+  /** Short tag, e.g. "Tractor-mounted". */
+  tag: string;
+  /** Who the model is for. */
+  forWho: string;
+  points: string[];
+  image: string;
+  /** Text description of the picture (screen readers, Read Aloud). */
+  imageAlt: string;
+  /** Knowledge Exchange videos showing this model. */
+  evidence: RelatedLink[];
 }
 
 export const machinePhilosophy: string[] = [
@@ -181,10 +197,72 @@ export const machines: Machine[] = [
     ],
     engineeringCharacteristics: [
       "Vertical, cone-shaped insertion point: a narrow beak that presses straight down rather than dragging a horizontal slit.",
-      "Exists in two confirmed forms: a mechanized version, and a light, hand-pushed prototype built for smallholders who can't justify heavy no-till equipment. Whether mechanized or hand-operated, the underlying vertical-insertion principle is unchanged.",
+      "Cone-shaped opener: under half an inch at the tip and about 1 inch at the top, with a working depth of about 1.5 inches, set to the crop and the soil moisture.",
+      "Interchangeable horizontal metering rollers, chosen for the crop and seed size. The roller turns with the ground wheel, so seed spacing follows the ground travelled.",
+      "Works through mulch or on bare ground, in hard soil or soft.",
+      "Built as a family of four models: two tractor-mounted (10-row and 5-row bed) and two hand-pushed (5-row and single-row). Whether mechanized or hand-operated, the vertical-insertion principle is unchanged.",
+      "Designed by Pedaver. Produced and supplied by FarmMore Private Limited, Lahore, Pakistan. For supplies, message the vendor, Mr. Naseer Ahmed, on WhatsApp: +92 301 0046333.",
+    ],
+    models: [
+      {
+        name: "10-Row VIPP",
+        tag: "Tractor-mounted",
+        forWho: "Large farms on conventional no-till, and SRI farmers.",
+        points: [
+          "Sows flat fields straight through the last crop's residue: no ploughing, burning or clearing.",
+          "Places single seeds at an exact spacing.",
+          "Optional box bands fertiliser beside the row for farmers who still use it. On PQNK farms it stays empty.",
+        ],
+        image: "/images/machines/vipp-10-row.jpg",
+        imageAlt: "The 10-row VIPP: a wide tractor-mounted planter, painted green, with a long yellow hopper across the top, a row of clear seed boxes and ten planting units on a toolbar, carried on two wheels.",
+        evidence: [{ label: "KE-073", href: "/field-evidence/ke-073" }],
+      },
+      {
+        name: "5-Row Bed VIPP",
+        tag: "Tractor-mounted",
+        forWho: "PQNK permanent raised beds.",
+        points: [
+          "Sows five rows on top of the bed through cover, weeds and mulch, without blocking.",
+          "Crop-in-crop: sows a new crop into a standing one.",
+          "Seed spacing is the farmer's choice (4 inches for an alfalfa refill).",
+        ],
+        image: "/images/machines/vipp-5-row-bed.jpg",
+        imageAlt: "The 5-row bed VIPP: a green tractor-mounted planter with a three-point hitch, five clear seed boxes, chain drives and a ground wheel on each side.",
+        evidence: [
+          { label: "KE-042", href: "/field-evidence/ke-042" },
+          { label: "KE-074", href: "/field-evidence/ke-074" },
+        ],
+      },
+      {
+        name: "5-Row Hand-Pushed VIPP",
+        tag: "Four wheels, one person",
+        forWho: "Small farmers without a tractor.",
+        points: [
+          "Five rows on a bed: half an acre to one acre (0.2 to 0.4 ha) in 3 to 4 hours.",
+          "Sows every crop grown from seed.",
+          "No tractor, no fuel, no running cost.",
+        ],
+        image: "/images/machines/vipp-5-row-hand.jpg",
+        imageAlt: "The 5-row hand-pushed VIPP: a green four-wheeled frame with two push handles, five clear seed boxes and five spring-loaded vertical planting units.",
+        evidence: [{ label: "KE-077", href: "/field-evidence/ke-077" }],
+      },
+      {
+        name: "Single-Row Hand-Pushed VIPP",
+        tag: "One wheel",
+        forWho: "Small plots, kitchen gardens and gap filling.",
+        points: [
+          "Plants through mulch, one seed position at a time.",
+          "Refills gaps in beds and sows crop-in-crop.",
+          "No tractor, no fuel.",
+        ],
+        image: "/images/machines/vipp-1-row-hand.jpg",
+        imageAlt: "The single-row hand-pushed VIPP: an upright green frame on one wheel, with a clear seed box on top, a lever handle and a spring-loaded vertical planting unit.",
+        evidence: [{ label: "KE-075", href: "/field-evidence/ke-075" }],
+      },
     ],
     fieldOperation: [
       "Used at planting, every season, directly through the mulch layer on an already-established permanent bed: periodic, maintenance-stage machinery, like SIPP.",
+      "The 10-row model also sows flat conventional no-till fields through the last crop's residue. For a small farmer converting to PQNK, the hired tractor work is done only once (a subsoiler breaks the hardpan and the permanent beds are made); after that, all sowing can be done with a hand-pushed VIPP.",
     ],
     relatedConcepts: [
       { label: "SIPP: Slit Insertion Precision Planter", href: "/machines/sipp-planter" },

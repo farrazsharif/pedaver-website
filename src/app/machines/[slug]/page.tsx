@@ -181,6 +181,45 @@ export default async function MachineDetailPage({
             </div>
           )}
 
+          {machine.models && machine.models.length > 0 && (
+            <div>
+              <h2 className="text-2xl font-bold text-primary-dark">The {machine.shortName} Models</h2>
+              <div className="mt-4 grid gap-5 sm:grid-cols-2">
+                {machine.models.map((model) => (
+                  <div key={model.name} className="flex flex-col rounded-xl border border-border bg-white p-4 shadow-sm">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={model.image} alt={model.imageAlt} className="mx-auto h-44 w-full object-contain" loading="lazy" />
+                    <h3 className="mt-3 text-lg font-bold text-primary-dark">{model.name}</h3>
+                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-accent">{model.tag}</p>
+                    <p className="mt-2 text-sm text-ink-soft">
+                      <span className="font-semibold text-primary-dark">For: </span>
+                      {model.forWho}
+                    </p>
+                    <ul className="mt-2 flex flex-col gap-1.5">
+                      {model.points.map((pt, i) => (
+                        <li key={i} className="flex gap-2 text-sm leading-relaxed text-ink-soft">
+                          <span aria-hidden="true" className="text-accent">•</span>
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-auto pt-3 text-sm text-ink-soft">
+                      Watch:{" "}
+                      {model.evidence.map((ev, i) => (
+                        <span key={ev.href}>
+                          {i > 0 && ", "}
+                          <Link href={ev.href} className="font-semibold text-primary underline underline-offset-4">
+                            {ev.label}
+                          </Link>
+                        </span>
+                      ))}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div>
             <h2 className="text-2xl font-bold text-primary-dark">Field Operation</h2>
             <div className="mt-3 flex flex-col gap-4 text-ink-soft">
