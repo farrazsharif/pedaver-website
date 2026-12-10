@@ -1311,6 +1311,21 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "HB2okrhnMJk",
     tags: ["wheat", "stubble", "narrow tyres", "bed reaper", "front-mounted reaper", "reaper", "harvesting", "machinery", "tractor", "controlled traffic", "tyres in furrows", "permanent raised beds", "no-till"],
   },
+  {
+    feNumber: 85,
+    title: "Pruning of Wheat on PQNK: A Mulcher Trims the Young Crop for More Tillers",
+    evidenceTypes: ["Field Evidence"],
+    cropOrTopic: "Young wheat on PQNK permanent beds pruned with a tractor-mounted flail mulcher before the straw forms",
+    year: 2026,
+    date: "2026-12-10",
+    summary:
+      "A short field video, without narration, of wheat being pruned on a PQNK farm. A tractor carrying a red flail mulcher on its rear linkage drives along the field of young wheat growing in lines. The mulcher trims the tops of the young plants, and the cut leaves fall back onto the bed as mulch. A dog trots along beside the tractor, and the closing shots show the trimmed wheat standing in even lines across the field. In PQNK, wheat is pruned during early tillering, before the stem begins to lengthen: cutting back the leading shoot releases the buds at the crown, and the plant answers with more tillers (see KP-073 and KE-067).",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/KRp8mMpSRhg",
+    videoId: "KRp8mMpSRhg",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "pruning", "tillering", "leader tiller", "before straw formation", "flail mulcher", "mulcher", "tractor", "permanent raised beds", "crop management", "winter"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {

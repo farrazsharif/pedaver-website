@@ -302,6 +302,55 @@ export const machines: Machine[] = [
       { label: "SIPP: Slit Insertion Precision Planter", href: "/machines/sipp-planter" },
     ],
   },
+  {
+    slug: "bed-reaper",
+    title: "The Bed Reaper: Front-Mounted Reaper for Permanent Beds",
+    shortName: "Bed Reaper",
+    category: "periodic",
+    summary: "Cuts the crop on the bed while the tractor's tyres stay in the furrows: harvest without pressing the bed.",
+    overviewBlurb:
+      "A reaper mounted on the front of the tractor cuts one bed at a time and lays the crop beside the cut, while the tyres run in the furrows and the roots stay in the soil.",
+    image: "/images/machines/bed-reaper.jpg",
+    videoId: "HB2okrhnMJk",
+    pamphlet: {
+      label: "Download the Bed Reaper pamphlet (PDF)",
+      note: "How the bed reaper works, the crops it cuts, its features and benefits, and how to fit the tractor to the beds, in English, Urdu and Hindi. Designed by Pedaver; produced and supplied by FarmMore Private Limited, Lahore. For supplies, message the vendor, Mr. Naseer Ahmed, on WhatsApp: +92 301 0046333.",
+      pdfPath: "/docs/bed-reaper-pamphlet-english-urdu-hindi.pdf?v=1",
+    },
+    whyNeeded: [
+      "A mature PQNK farm needs only two field operations: sowing and harvesting. The VIPP sows straight through the mulch without disturbing the bed. Harvest must protect the bed in the same way.",
+      "A harvesting machine whose wheels run over the bed presses the soil that years of roots, mulch and soil life have opened, and its tyres crush standing crop. The bed reaper is built so that neither happens.",
+    ],
+    operatingPrinciple: [
+      "The reaper is mounted on the front of the tractor, and its cutter covers the bed. The tractor straddles the bed with its tyres in the furrows on both sides.",
+      "The crop is cut just above the soil and laid in a row beside the cut, ready to collect. Because the cutter works ahead of the tractor, the tyres never run over standing crop.",
+      "The stubble and roots stay in the bed as food for the soil life. A cover crop such as Jantar is cut and laid on the beds as mulch in the same pass.",
+    ],
+    pqnkRelationship: [
+      "The bed reaper applies PQNK's rule of controlled traffic at harvest: tractor tyres travel only in the permanent furrows, and the bed, the biological production zone, is never pressed. Nothing is burnt or ploughed in, so the roots and stubble left behind keep feeding the soil.",
+    ],
+    engineeringCharacteristics: [
+      "Front-mounted: the cutter works ahead of the tractor, in full view of the driver.",
+      "The cutter is matched to the bed, so one pass harvests one bed.",
+      "Fits the ordinary 45 to 65 HP tractors used on PQNK beds. For the regional standard (42-inch bed top, 18-inch furrow, 60-inch bed centres), rear tyres about 58 to 60 inches apart, centre to centre, and 9 to 11 inches wide (never more than 13 inches) keep the tyres inside the furrows.",
+      "Cuts grain crops, pulses and tall cover crops: wheat, rice, moong and Jantar are shown in the videos.",
+      "Designed by Pedaver. Produced and supplied by FarmMore Private Limited, Lahore, Pakistan. For supplies, message the vendor, Mr. Naseer Ahmed, on WhatsApp: +92 301 0046333.",
+    ],
+    fieldOperation: [
+      "Used at harvest, every season, on established permanent beds, and to cut the Jantar cover crop and lay it on the beds as mulch: periodic, maintenance-stage machinery, the harvesting partner of the VIPP planter.",
+    ],
+    relatedConcepts: [
+      { label: "VIPP: Vertical Insertion Precision Planter", href: "/machines/vipp-planter" },
+      { label: "Raised Bed Shaper", href: "/machines/raised-bed-shaper" },
+      { label: "Mulcher & Bed Renovator", href: "/machines/mulcher-bed-renovator" },
+    ],
+    furtherReading: [
+      { label: "KE-081: Bed reaper cutting the Jantar cover crop", href: "/field-evidence/ke-081" },
+      { label: "KE-082: Bed reaper cutting moong", href: "/field-evidence/ke-082" },
+      { label: "KE-083: Bed reaper cutting rice", href: "/field-evidence/ke-083" },
+      { label: "KE-084: Bed reaper cutting wheat, tyres in the furrows", href: "/field-evidence/ke-084" },
+    ],
+  },
 ];
 
 export const getMachineBySlug = (slug: string) => machines.find((m) => m.slug === slug);
