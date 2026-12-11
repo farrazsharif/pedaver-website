@@ -6430,6 +6430,30 @@ export const papers: Paper[] = [
       "Cut only with a mill slot, crush within 24 hours, never burn the cane, and keep whole stalks in shade; a PQNK cane field is never cleared for a following crop, so the farmer can wait for the mill.",
     ],
   },
+  {
+    slug: "andhra-pradesh-natural-farming-and-pqnk",
+    kpNumber: 241,
+    libraryDate: "2026-12-11",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "Andhra Pradesh Natural Farming and PQNK: Same Direction, Different Architecture",
+    summary:
+      "Andhra Pradesh Community Managed Natural Farming (APCNF) has carried chemical-free farming to well over a million farmers through women's self-help groups. This paper explains what the movement is, how it began from Zero Budget Natural Farming, the practices its farmers use, and how they compare with PQNK: the same direction, but a different starting point, a different field architecture, and a soil that no longer needs to be fed.",
+    publishedDate: "2026-12-11",
+    pdfPath: "/papers/andhra-pradesh-natural-farming-and-pqnk.pdf",
+    abstract: [
+      "Andhra Pradesh Community Managed Natural Farming (APCNF) is a state-funded programme in India, run by Rythu Sadhikara Samstha and led by T. Vijay Kumar. It grew out of the state's women's self-help groups, began as Zero Budget Natural Farming after Subhash Palekar's method, and reports about 1.77 million farmers. Its nine principles ask for year-round cover, many crops together, minimal tillage, farmers' own seed, animals on the farm, biological stimulants, botanical pest control and no synthetic chemicals; its main practices are Beejamrutham, Jeevamrutham, kashayams and Pre-Monsoon Dry Sowing.",
+      "PQNK shares that direction but treats the damage as a problem of field architecture as well as soil life. The hardpan is broken once with a subsoiler, the field is formed into permanent raised beds kept under mulch, and the conversion follows a fixed eight-step order. Once the beds mature, no brewed or purchased inputs are needed, pests stay below 2 percent without sprays, and beds need no irrigation at about 16 inches (400 mm) of rain or more. A comparison table sets APCNF beside ACI, SRI, CA, ZBNF, Fukuoka and PQNK.",
+    ],
+    keyTakeaways: [
+      "APCNF is the largest natural farming programme in the world: state-funded, women-led, and spread farmer to farmer by Community Resource Persons.",
+      "It began as Zero Budget Natural Farming after Subhash Palekar's method and later developed its own nine principles and practices.",
+      "Its inputs, Beejamrutham, Jeevamrutham and kashayams, are made at home every season and depend on cow dung and urine.",
+      "APCNF and PQNK agree on no chemicals, covered soil, no ploughing and a living, diverse farm.",
+      "APCNF works on the existing flat field and leaves the hardpan; PQNK breaks it once with a subsoiler and forms permanent mulched raised beds.",
+      "Independent assessment found APCNF yields about equal to chemical farming, with higher net returns because costs fell; PQNK aims for a soil that raises production with no inputs at all.",
+      "Most farmers practising PQNK in India came to it from ZBNF: they had already left chemicals behind and added the field architecture.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

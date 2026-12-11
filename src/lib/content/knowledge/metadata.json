@@ -18437,5 +18437,96 @@
 "why":"how a plant stores sugar and why a cut stalk, cut off from its roots, begins to use and lose it"
 }
 ]
+},
+{
+"slug":"andhra-pradesh-natural-farming-and-pqnk",
+"primarySubject":"What Andhra Pradesh Community Managed Natural Farming (APCNF) is, how it grew from women's self-help groups and Zero Budget Natural Farming, its nine principles and practices (Beejamrutham, Jeevamrutham, kashayams, Pre-Monsoon Dry Sowing), and how it compares with PQNK and with ACI, SRI, CA, ZBNF and Fukuoka farming: same direction, different field architecture",
+"questionsAnswered":[
+"What is APCNF, Andhra Pradesh Community Managed Natural Farming?",
+"How is APCNF different from PQNK?",
+"Is APCNF the same as Zero Budget Natural Farming?",
+"What are Jeevamrutham and Beejamrutham?",
+"Does natural farming need cow dung and urine?",
+"Why do ZBNF farmers move to PQNK?",
+"How does PQNK compare with SRI, Conservation Agriculture, ZBNF and Fukuoka farming?"
+],
+"keywords":[
+"APCNF",
+"Andhra Pradesh",
+"natural farming",
+"community managed natural farming",
+"Zero Budget Natural Farming",
+"ZBNF",
+"Subhash Palekar",
+"Vijay Kumar",
+"Rythu Sadhikara Samstha",
+"women's self-help groups",
+"SERP",
+"Jeevamrutham",
+"Beejamrutham",
+"kashayams",
+"Pre-Monsoon Dry Sowing",
+"desi cow",
+"hardpan",
+"permanent raised beds",
+"comparison of farming systems",
+"SRI",
+"Conservation Agriculture",
+"Fukuoka",
+"India"
+],
+"geography":"Universal; Andhra Pradesh, India as the case",
+"crops":[],
+"fieldProblems":[
+"External Input Dependency",
+"High Input / Production Cost",
+"Hardpan",
+"Tillage Damage to Soil Biology / Structure",
+"Terminology / Framework Confusion"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Compost / Vermiwash / Bio-Input Application",
+"Reduced/Eliminated Chemical Input",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"No Inundation",
+"Permanent Biological Cover",
+"Maximum Biodiversity"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the ordered steps that rebuild a field so the soil no longer needs inputs"
+},
+{
+"page":"/science/soil",
+"why":"why the hardpan and repeated tillage hold soil life back even without chemicals"
+}
+]
 }
 ]
