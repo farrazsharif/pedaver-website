@@ -6382,6 +6382,30 @@ export const papers: Paper[] = [
       "Rain at ripening makes the spikes swell and shatter, so sow on time and harvest at once if rain is forecast.",
     ],
   },
+  {
+    slug: "sugarcane-waiting-at-the-mill-gate",
+    kpNumber: 240,
+    libraryDate: "2026-12-11",
+    category: "Crop-Specific Guides",
+    title: "Cane Waiting at the Mill Gate: Who Really Loses When Cut Sugarcane Dries?",
+    summary:
+      "A television anchor said that when cut sugarcane dries in the queue at the sugar mill, the farmer loses through lost weight while the mill gains because it still recovers all the sugar. This paper follows a cut cane stalk day by day and shows the claim is true only for a short wait: after two to three days the sugar itself breaks down, and both the farmer and the mill lose.",
+    publishedDate: "2026-12-11",
+    pdfPath: "/papers/sugarcane-waiting-at-the-mill-gate.pdf",
+    abstract: [
+      "Every crushing season, long queues of tractor trolleys wait at the gates of sugar mills, sometimes for several days. A television anchor told viewers that while the cane waits and dries, the farmer loses money, because he is paid by weight, but the mill gains, because the sugar is still all there.",
+      "The science of cut sugarcane shows this is only half true. In the first 24 to 48 hours most of the loss is water, and the mill gets nearly the same sugar for a smaller payment. From the moment of cutting, however, the cane's own enzymes and bacteria entering the cut ends break sucrose down into glucose and fructose, which cannot be made into white sugar, and into dextran gum, which slows the factory. After two to three days, especially in warm weather or with burnt cane, the mill recovers less sugar and loses more into molasses. The answer for both sides is to cut only against a mill slot, never burn, and crush within a day.",
+    ],
+    keyTakeaways: [
+      "Cut cane loses about 1 to 2 percent of its weight in the first day, mostly water; after three days or more the loss can reach 6 to 10 percent or more.",
+      "For the first day or two the juice grows sweeter and the mill gets nearly the same sugar for less money, so the anchor is right only for a short wait.",
+      "From the moment of cutting, the cane's own enzymes split sucrose into glucose and fructose, which cannot be crystallised into white sugar.",
+      "Bacteria entering the cut ends, especially in burnt or chopped cane, turn sucrose into dextran gum, which slows the factory and lowers sugar quality.",
+      "After two to three days the mill loses too: less sucrose, more sugar lost to molasses, and harder milling of drier cane.",
+      "Cane is paid by weight but valued by sugar, so the farmer carries every kilogram of water lost in the queue; PQNK cane, with 12 to 14 percent sucrose, is paid nothing for its extra sugar.",
+      "Cut only with a mill slot, crush within 24 hours, never burn the cane, and keep whole stalks in shade; a PQNK cane field is never cleared for a following crop, so the farmer can wait for the mill.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

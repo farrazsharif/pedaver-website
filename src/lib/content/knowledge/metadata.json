@@ -18270,6 +18270,83 @@
 "why":"why a crop that is not forced by inputs stays sturdy and attracts fewer pests"
 }
 ]
+},
+{
+"slug":"sugarcane-waiting-at-the-mill-gate",
+"primarySubject":"What happens to cut sugarcane while it waits at the sugar mill gate: weight loss from water first, then sucrose breakdown by the cane's own enzymes, bacteria (Leuconostoc, dextran) and heat; who loses, farmer or mill, day by day; payment by weight versus value by sugar; and how to protect the crop by cutting to a mill slot, never burning and crushing within a day",
+"questionsAnswered":[
+"Does sugarcane lose weight while waiting at the sugar mill?",
+"Does the sugar mill gain when cut cane dries in the queue?",
+"How fast does cut sugarcane lose sugar?",
+"Why does stale or burnt cane give less sugar?",
+"What is dextran in sugarcane juice?",
+"How long can cut sugarcane wait before crushing?",
+"Why is sugarcane paid by weight and not by sugar content?",
+"How can a farmer protect his cane from losses at the mill gate?"
+],
+"keywords":[
+"sugarcane",
+"sugar mill",
+"mill gate",
+"weighbridge",
+"cane weight loss",
+"staling",
+"post-harvest deterioration",
+"sucrose",
+"sugar recovery",
+"invertase",
+"glucose",
+"fructose",
+"reducing sugars",
+"dextran",
+"Leuconostoc",
+"molasses",
+"burnt cane",
+"trash burning",
+"cutting permit",
+"crushing season",
+"queue",
+"payment by weight",
+"maunds",
+"ratoon"
+],
+"geography":"Universal; South Asian sugar mill queues as the case",
+"crops":[
+"Sugarcane"
+],
+"fieldProblems":[
+"Post-Harvest Loss / Spoilage",
+"Harvest Timing Problems (Premature or Delayed)",
+"Farmer Income Instability / Debt",
+"Price Volatility / Market Glut"
+],
+"problemFamily":[
+"Cost, Profit & Markets"
+],
+"fieldPractices":[
+"Surface Mulching (General)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Plants",
+"Production Architecture",
+"Economics"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Harvest",
+"Post-Harvest"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/plants",
+"why":"how a plant stores sugar and why a cut stalk, cut off from its roots, begins to use and lose it"
 }
-
+]
+}
 ]
