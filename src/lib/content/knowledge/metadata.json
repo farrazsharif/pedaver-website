@@ -18272,6 +18272,95 @@
 ]
 },
 {
+"slug":"napier-grass-for-fodder-under-pqnk",
+"primarySubject":"How to grow Napier (elephant) grass and Napier x bajra hybrids for green fodder on permanent PQNK beds: planting from cuttings or rooted slips, two zig-zag rows 24 in. apart on the 42 in. bed (about 8,700 stations per acre), closed-loop nutrition with no fertiliser or spray, water by the ball test, the cutting schedule, chopping, silage and the yield perspective",
+"questionsAnswered":[
+"How do I grow Napier grass for fodder under PQNK?",
+"What is the spacing for Napier grass on a 42-inch bed?",
+"How many Napier slips or cuttings are needed per acre?",
+"When should Napier grass be planted?",
+"When is the first cut of Napier, and how often can it be cut?",
+"At what height should Napier be cut?",
+"Does Napier grass need fertiliser or irrigation under PQNK?",
+"How should Napier be fed to animals or stored as silage?"
+],
+"keywords":[
+"Napier grass",
+"elephant grass",
+"Cenchrus purpureus",
+"Pennisetum purpureum",
+"Napier bajra hybrid",
+"Super Napier",
+"CO-4",
+"CO-5",
+"fodder",
+"green fodder",
+"silage",
+"chaff cutter",
+"cuttings",
+"slips",
+"zig-zag planting",
+"spacing",
+"cutting interval",
+"stubble height",
+"windbreak",
+"dairy",
+"buffalo",
+"cattle",
+"concentrate feed",
+"perennial fodder"
+],
+"geography":"Universal; South Asian dairy farms as the case",
+"crops":[
+"Napier Grass"
+],
+"fieldProblems":[
+"High Input / Production Cost",
+"Animal Health / Welfare / Product Quality",
+"Suboptimal Planting Density",
+"Weed Pressure",
+"Cold / Frost Damage"
+],
+"problemFamily":[
+"Cost, Profit & Markets"
+],
+"fieldPractices":[
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Biological Nutrient Cycling",
+"Reduced/Eliminated Chemical Input",
+"Irrigation Reduction / Timing Restraint",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Plants",
+"Soil",
+"Production Architecture"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover",
+"No Inundation"
+],
+"productionStages":[
+"Planting",
+"Establishment",
+"Harvest",
+"Post-Harvest"
+],
+"evidenceType":"Field Observation",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how covered, living soil feeds a perennial fodder crop cut after cut without fertiliser"
+}
+]
+},
+{
 "slug":"sugarcane-waiting-at-the-mill-gate",
 "primarySubject":"What happens to cut sugarcane while it waits at the sugar mill gate: weight loss from water first, then sucrose breakdown by the cane's own enzymes, bacteria (Leuconostoc, dextran) and heat; who loses, farmer or mill, day by day; payment by weight versus value by sugar; and how to protect the crop by cutting to a mill slot, never burning and crushing within a day",
 "questionsAnswered":[

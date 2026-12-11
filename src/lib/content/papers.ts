@@ -6383,6 +6383,30 @@ export const papers: Paper[] = [
     ],
   },
   {
+    slug: "napier-grass-for-fodder-under-pqnk",
+    kpNumber: 239,
+    libraryDate: "2026-12-11",
+    category: "Crop-Specific Guides",
+    title: "Napier Grass for Fodder Under PQNK: A Factsheet",
+    summary:
+      "Napier grass, or elephant grass, is a tall perennial fodder grass that gives cut after cut from one planting. This factsheet shows how to grow it on permanent PQNK beds: two rows on the 42 in. bed, plants 24 in. apart in a zig-zag, fed by soil biology with no fertiliser and no spray, cut every 35 to 45 days for rich green fodder.",
+    publishedDate: "2026-12-11",
+    pdfPath: "/papers/napier-grass-for-fodder-under-pqnk.pdf",
+    abstract: [
+      "Napier grass, also called elephant grass (Cenchrus purpureus, Pennisetum purpureum), with its Napier × bajra hybrids, is a tall perennial fodder grass that gives cut after cut from one planting, fed fresh or made into silage for cattle, buffalo, sheep and goats.",
+      "This factsheet sets out how to grow it for fodder under PQNK: the climate and season, the eight PQNK steps that prepare the field, planting and spacing on the 42 in. bed, closed-loop nutrition, water by the ball test, plant protection, weeds, cutting, feeding and storage, and the yield perspective. No fertiliser, no pesticide, no herbicide and no purchased input is used.",
+    ],
+    keyTakeaways: [
+      "Napier is perennial: the bed is planted once with cuttings or rooted slips and never disturbed again, giving cut after cut for several years.",
+      "Plant in spring after the last frost or with the monsoon, allowing at least 2 to 3 months of growth before winter.",
+      "Two rows on the 42 in. bed, 24 in. apart, plants 24 in. apart in a zig-zag: about 8,700 stations per acre, one slip or a 2 to 3 node cutting per station.",
+      "No fertiliser, no spray and no hoeing: soil biology feeds the crop, the mulch holds back weeds, and pests stay below 2 percent where every step is followed.",
+      "First cut about 75 to 80 days after planting, then every 35 to 45 days at 3 to 4 ft, leaving 4 to 6 in. of stubble to protect the crown.",
+      "Chop the fodder into 1 to 2 in. pieces, feed it with other green and dry fodder, and make the summer surplus into silage for winter.",
+      "In Pedaver's own work, Napier under PQNK gave more fodder and more cuts a year and cut feeding cost from over 70 percent of the milk value to under 20 percent (KP-126).",
+    ],
+  },
+  {
     slug: "sugarcane-waiting-at-the-mill-gate",
     kpNumber: 240,
     libraryDate: "2026-12-11",
