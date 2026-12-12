@@ -107,6 +107,16 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           </audio>
         </div>
       )}
+      {fe.translationPdf && (
+        <a
+          href={fe.translationPdf}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+        >
+          Read the English translation (PDF) →
+        </a>
+      )}
       {fe.sourceUrl && !isAudio && (
         <a
           href={fe.sourceUrl}

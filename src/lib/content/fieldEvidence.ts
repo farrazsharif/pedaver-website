@@ -108,6 +108,8 @@ export interface FieldEvidence {
   location?: string;
   /** Path under /public to a locally-hosted photo of a print clipping with no online original — see the exception note above. Not for general use. */
   clippingImage?: string;
+  /** Path under /public to an English translation PDF of a farmer's spoken message (e.g. KE-088 voice messages). */
+  translationPdf?: string;
   /** A saved copy of the video's own thumbnail, used instead of YouTube's when its CDN keeps serving a broken image (2026-10-18, KE-043). */
   thumbnail?: string;
   /** Capability only for now — not yet rendered as a cross-link anywhere (see project note, 2026-08-25). */
@@ -1369,6 +1371,7 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "Other",
     sourceUrl: "https://files.pedaver.com/field-evidence/fe-088-harjinder-singh-voice-messages.m4a",
     clippingImage: "/field-evidence/fe-088-harjinder-singh.jpg",
+    translationPdf: "/field-evidence/fe-088-harjinder-singh-english-translation.pdf",
     tags: ["farmer testimony", "half acre", "small farm", "papaya", "banana", "sugarcane", "leafy vegetables", "desi seed", "weeds", "parthenium", "kans grass", "living mulch", "mature soil", "no irrigation", "OAP", "One Acre Prosperity", "voice messages", "Harjinder Singh"],
   },
 ];
