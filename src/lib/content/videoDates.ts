@@ -17,6 +17,7 @@ export const VIDEO_DATES: Record<string, string> = {
   "GFszH3WVu5E": "2018-05-18",
   "J7xLiuhBRMo": "2021-12-25",
   "JD5QYn1xQXQ": "2023-09-19",
+  "JSvVmEFFh1k": "2026-12-11",
   "JfPLLSiMWeE": "2023-08-04",
   "KAUsZ8IN4H0": "2024-05-24",
   "O1WNhA2yogM": "2018-06-29",

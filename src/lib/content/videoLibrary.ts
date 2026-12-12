@@ -353,6 +353,12 @@ export const videoLibrary: VideoLibraryCategory[] = [
         sourceName: "Asif Sharif",
         sourceUrl: "https://www.youtube.com/@aasifsharif",
       },
+      {
+        videoId: "JSvVmEFFh1k",
+        title: "High Density Alley Cropping Model: Earn 10+ Lakh Per Acre",
+        sourceName: "Indus PQNK Farm",
+        sourceUrl: "https://www.youtube.com/@IndusPQNKFarm",
+      },
     ],
   },
   {
