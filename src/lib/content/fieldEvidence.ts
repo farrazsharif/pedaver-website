@@ -1356,6 +1356,19 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "citrus-kinnow",
     tags: ["citrus", "oranges", "orchard", "fruit load", "farmer testimony", "WhatsApp", "organic oranges", "farm brand", "winter"],
   },
+  {
+    feNumber: 88,
+    title: "Half an Acre on PQNK: Farmer Harjinder Singh on Weeds, Mature Soil and a Beautiful Farm",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "A half-acre PQNK farm since June 2024: papaya, banana, sugarcane and leafy vegetables; parthenium and deep-rooted grasses fading away",
+    year: 2026,
+    date: "2026-12-12",
+    farmer: "Harjinder Singh",
+    summary:
+      "In three voice messages, Harjinder Singh, who has farmed half an acre on PQNK since June 2024, describes what has changed. Since starting PQNK, he says, there is no hassle of irrigation and no hassle of cultivation: once the land has matured, the work is to harvest and to market well. Parthenium has almost disappeared from his field, and kans and other deep-rooted grasses have become light; roots that other farmers cannot dig out now come out by hand. He has come to see every wild plant as having a role, covering the earth, opening its pores and loosening compacted soil, and standing as a living mulch. This season his half acre carries sugarcane, papaya, banana and leafy vegetables of fine quality, all from desi seed, and in his words the whole farm “has become very beautiful”. His photographs show a papaya in flower and setting fruit, and the dense green growth of his farm.",
+    clippingImage: "/field-evidence/fe-088-harjinder-singh.jpg",
+    tags: ["farmer testimony", "half acre", "small farm", "papaya", "banana", "sugarcane", "leafy vegetables", "desi seed", "weeds", "parthenium", "kans grass", "living mulch", "mature soil", "no irrigation", "OAP", "One Acre Prosperity", "voice messages", "Harjinder Singh"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
