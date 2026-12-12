@@ -1340,6 +1340,22 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedKpSlug: "fruit-tree-alleys-and-filler-crops-on-pqnk",
     tags: ["alley cropping", "high density", "fruit trees", "dates", "citrus", "mango", "guava", "ginger", "vegetables", "wheat", "multi-layer canopy", "companion planting", "One Acre Prosperity", "OAP", "permanent raised beds", "year-round income", "Urdu lecture", "Asif Sharif"],
   },
+  {
+    feNumber: 87,
+    title: "Citrus on PQNK: Farmer Mirshad Ali's Orange Trees Loaded with Fruit",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Citrus (oranges) on PQNK: trees hanging with clusters of fruit, sold as organic oranges from the farm",
+    year: 2026,
+    date: "2026-12-12",
+    summary:
+      "A short video made from a farmer's message to a PQNK WhatsApp group. Beside the message, the farmer's own phone video walks through his citrus orchard under PQNK: the trees hang with heavy clusters of ripe and ripening oranges, close-ups show the fruit on the branch, and the farm's own packaging presents them as organic oranges fresh from its own farm. In his message, Mirshad Ali thanks Asif Sharif for his kindness and supervision, and wishes him a long life of peace and prosperity.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/ASSHH-5vbNw",
+    videoId: "ASSHH-5vbNw",
+    farmer: "Mirshad Ali",
+    relatedCropSlug: "citrus-kinnow",
+    tags: ["citrus", "oranges", "orchard", "fruit load", "farmer testimony", "WhatsApp", "organic oranges", "farm brand", "winter"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
