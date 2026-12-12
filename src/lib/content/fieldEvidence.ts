@@ -1325,6 +1325,20 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "KRp8mMpSRhg",
     relatedCropSlug: "wheat",
     tags: ["wheat", "pruning", "tillering", "leader tiller", "before straw formation", "flail mulcher", "mulcher", "tractor", "permanent raised beds", "crop management", "winter"],
+  },  {
+    feNumber: 86,
+    title: "High Density Alley Cropping on PQNK: Fruit Tree Alleys with Field Crops on One Acre",
+    evidenceTypes: ["Advisory"],
+    cropOrTopic: "Alley cropping: fruit tree rows with field crops on PQNK permanent beds, a one-acre, year-round income model",
+    year: 2026,
+    date: "2026-12-11",
+    summary:
+      "A lecture in Urdu from the Indus PQNK Farm channel on a high density alley cropping model under PQNK. As the channel describes it, the lecture shows how rows of fruit trees are set in 10-foot alleys beside the standard 42-inch PQNK raised beds, and how the canopy is arranged in layers, with dates, citrus, mango and guava above and ginger and creepers lower down, so that every plant gets its share of sunlight. Vegetables and wheat grow on the beds between the tree rows. The aim is income from the same acre all through the year, instead of from one or two crops, on permanent beds that are never ploughed and stay under mulch. The lecture ends with the farm's own estimate of yield and income per acre (see KP-017 and the One Acre Prosperity videos in the Video Library). This record is written from the channel's description of the video.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://www.youtube.com/watch?v=JSvVmEFFh1k",
+    videoId: "JSvVmEFFh1k",
+    relatedKpSlug: "fruit-tree-alleys-and-filler-crops-on-pqnk",
+    tags: ["alley cropping", "high density", "fruit trees", "dates", "citrus", "mango", "guava", "ginger", "vegetables", "wheat", "multi-layer canopy", "companion planting", "One Acre Prosperity", "OAP", "permanent raised beds", "year-round income", "Urdu lecture"],
   },
 ];
 
