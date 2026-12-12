@@ -59,9 +59,13 @@ function writeStateToURL(filters: Filters, sort: SortMode) {
 // online original to point to at all — see fieldEvidence.ts.
 // A record whose source is a document hosted here (sourceUrl ending in .pdf, e.g. FE-039)
 // links to it as "Read the full exchange (PDF)" instead of "Watch Video".
+// A record whose source is a farmer's voice messages hosted here (sourceUrl ending in .m4a, e.g. KE-088)
+// gets an audio player instead of the "Watch Video" link.
 
 export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; recordLink?: boolean }) {
   const thumbnail = youTubeThumbnail(fe);
+  const isPdf = fe.sourceUrl?.endsWith(".pdf") ?? false;
+  const isAudio = fe.sourceUrl?.endsWith(".m4a") ?? false;
   return (
     <div className="flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm">
       <p className="text-xs font-semibold uppercase tracking-wide text-accent">
@@ -73,7 +77,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={fe.clippingImage}
-          alt={`${fe.sourceUrl?.endsWith(".pdf") ? "Photo" : "Print clipping"}: ${fe.title}`}
+          alt={`${isPdf || isAudio ? "Photo" : "Print clipping"}: ${fe.title}`}
           className="mt-3 w-full rounded-lg border border-border object-cover"
         />
       )}
@@ -95,17 +99,25 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           {fe.location}
         </p>
       )}
-      {fe.sourceUrl && (
+      {isAudio && fe.sourceUrl && (
+        <div className="mt-3">
+          <p className="text-sm font-semibold text-accent">Listen to the voice messages (Punjabi)</p>
+          <audio controls preload="none" src={fe.sourceUrl} className="mt-2 w-full">
+            <a href={fe.sourceUrl}>Listen to the voice messages</a>
+          </audio>
+        </div>
+      )}
+      {fe.sourceUrl && !isAudio && (
         <a
           href={fe.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
         >
-          {fe.sourceUrl.endsWith(".pdf") ? "Read the full exchange (PDF) →" : "Watch Video →"}
+          {isPdf ? "Read the full exchange (PDF) →" : "Watch Video →"}
         </a>
       )}
-      {fe.sourceUrl?.endsWith(".pdf") && (
+      {isPdf && (
         <a
           href={fe.sourceUrl}
           download
