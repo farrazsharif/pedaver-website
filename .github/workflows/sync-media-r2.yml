@@ -20,6 +20,8 @@ on:
     branches: [main]
     paths:
       - "public/**/*.pdf"
+      - "public/**/*.m4a"
+      - ".github/workflows/sync-media-r2.yml"
   workflow_dispatch:
 
 permissions:
@@ -65,6 +67,18 @@ jobs:
             --content-type application/pdf \
             --no-progress
           echo "Synced all public/**/*.pdf to s3://${BUCKET}"
+
+      - name: Sync audio to R2
+        # Voice notes (e.g. KE-088) are served from R2 because Safari needs byte-range
+        # replies for audio, which Cloudflare Pages does not give (2026-12-13).
+        run: |
+          set -euo pipefail
+          aws s3 sync public "s3://${BUCKET}" \
+            --endpoint-url "$ENDPOINT" \
+            --exclude "*" --include "*.m4a" \
+            --content-type audio/mp4 \
+            --no-progress
+          echo "Synced all public/**/*.m4a to s3://${BUCKET}"
 
       - name: Report bucket size
         run: |
