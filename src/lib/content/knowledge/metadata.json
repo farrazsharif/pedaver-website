@@ -18528,5 +18528,95 @@
 "why":"why the hardpan and repeated tillage hold soil life back even without chemicals"
 }
 ]
+},
+{
+"slug":"saguna-regenerative-technique-and-pqnk",
+"primarySubject":"What the Saguna Regenerative Technique (SRT, Saguna Rice Technique) of Chandrashekhar Bhadsavle is, its permanent raised beds, direct sowing, herbicide weed control and fertiliser, and how it compares with PQNK: the same beds, but PQNK breaks the hardpan, uses permanent mulch instead of herbicide, needs no inputs once mature and is mechanised for every scale",
+"questionsAnswered":[
+"What is SRT, the Saguna Regenerative Technique or Saguna Rice Technique?",
+"How is SRT different from PQNK?",
+"Does SRT use herbicides and fertiliser?",
+"Can rice be grown on permanent raised beds without puddling?",
+"How does mulch replace herbicide in PQNK?",
+"Why is machinery important when farm labour is scarce?",
+"Can an SRT farmer move to PQNK?"
+],
+"keywords":[
+"SRT",
+"Saguna Regenerative Technique",
+"Saguna Rice Technique",
+"Chandrashekhar Bhadsavle",
+"Saguna Baug",
+"Saguna Foundation",
+"Maharashtra",
+"POCRA",
+"conservation agriculture",
+"permanent raised beds",
+"zero tillage",
+"no puddling",
+"direct seeded rice",
+"herbicide",
+"weedicide",
+"mulch",
+"hardpan",
+"subsoiler",
+"farm labour",
+"mechanisation",
+"smallholders",
+"India"
+],
+"geography":"Universal; Maharashtra, India as the case",
+"crops":[
+"Rice"
+],
+"fieldProblems":[
+"External Input Dependency",
+"Hardpan",
+"Weed Pressure",
+"Labor Scarcity / Cost",
+"Terminology / Framework Confusion"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"No Inundation",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the ordered steps that take a field from herbicide and fertiliser to a bed that clears and feeds itself"
+},
+{
+"page":"/science/soil",
+"why":"why breaking the hardpan and keeping the bed covered let the soil do the work of the plough and the spray"
+}
+]
 }
 ]

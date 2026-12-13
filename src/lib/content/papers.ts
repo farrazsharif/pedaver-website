@@ -6454,6 +6454,30 @@ export const papers: Paper[] = [
       "Most farmers practising PQNK in India came to it from ZBNF: they had already left chemicals behind and added the field architecture.",
     ],
   },
+  {
+    slug: "saguna-regenerative-technique-and-pqnk",
+    kpNumber: 242,
+    libraryDate: "2026-12-13",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "The Saguna Regenerative Technique and PQNK: The Same Beds, a Different Foundation",
+    summary:
+      "The Saguna Regenerative Technique (SRT) has taken the plough, the puddle and transplanting out of rice farming in Maharashtra and put farmers on permanent raised beds. This paper explains what SRT is, how it began, what its farmers do, and how it compares with PQNK: the same beds, but SRT holds them with herbicide and fertiliser on an unbroken hardpan and by hand, while PQNK breaks the hardpan once, covers the bed with permanent mulch and has machinery for every scale.",
+    publishedDate: "2026-12-13",
+    pdfPath: "/papers/saguna-regenerative-technique-and-pqnk.pdf",
+    abstract: [
+      "The Saguna Regenerative Technique (SRT), first known as the Saguna Rice Technique, was developed by Chandrashekhar Bhadsavle at Saguna Baug near Neral, Maharashtra, India, first with 30 rice farmers in 2013 and now, by the Saguna Foundation's count, with 4,000 to 5,000 farmers. Its farmers form permanent raised beds once, never plough or puddle again, sow directly through an iron frame, leave old roots in the soil and grow a pulse or oilseed after rice. Weeds are controlled with selective herbicides and a general-purpose spray on the old crop's regrowth, and fertiliser is applied to each crop.",
+      "PQNK agrees with almost all of SRT's field architecture and goes further: it breaks the hardpan once with a subsoiler, covers the bed permanently with organic mulch that keeps weeds down without herbicide, and uses a small corrective dose of fertiliser during conversion only. SRT has no machinery of its own and suits smallholders at a time when labour grows scarcer every year; PQNK is a comprehensive, strictly nature-based system for all crops and orchards, all soils and all topography, with machinery from small farms to broad acres.",
+    ],
+    keyTakeaways: [
+      "SRT has taken the plough, the puddle, the nursery and transplanting out of rice farming and put farmers on permanent raised beds.",
+      "SRT and PQNK agree on permanent beds, no ploughing or puddling, no standing water for rice, direct sowing and old roots left in the soil.",
+      "SRT builds its beds on an unbroken hardpan; PQNK breaks the hardpan once with a subsoiler before the beds are formed.",
+      "SRT keeps its beds clean with herbicides and feeds each crop with fertiliser; PQNK's permanent mulch keeps weeds down, and mature beds need no inputs.",
+      "SRT asks for a pulse or oilseed after rice; on mature PQNK soil the same crop can be grown season after season.",
+      "SRT has no machinery of its own and depends on hand labour, which grows scarcer every year; PQNK has machinery from hand-pushed planters to broad-acre tractors.",
+      "PQNK is a comprehensive system for all crops and orchards, on all soils and all topography.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
