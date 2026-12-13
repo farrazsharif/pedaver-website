@@ -1374,6 +1374,21 @@ export const fieldEvidence: FieldEvidence[] = [
     translationPdf: "/field-evidence/fe-088-harjinder-singh-english-translation.pdf",
     tags: ["farmer testimony", "half acre", "small farm", "papaya", "banana", "sugarcane", "leafy vegetables", "desi seed", "weeds", "parthenium", "kans grass", "living mulch", "mature soil", "no irrigation", "OAP", "One Acre Prosperity", "voice messages", "Harjinder Singh"],
   },
+  {
+    feNumber: 89,
+    title: "PQNK Biodiversity Farm: Harjinder Singh Walks Through His Half Acre in December",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "A half-acre PQNK biodiversity farm in Durg, Chhattisgarh, India: papaya as the main crop with turmeric, banana, sugarcane, fruit trees, herbs and leafy vegetables on the same beds; no irrigation since the rains",
+    year: 2026,
+    date: "2026-12-13",
+    summary:
+      "In this video, Harjinder Singh of District Durg, Chhattisgarh, India, walks through his half-acre PQNK farm in mid-December and explains how he has planned it. Papaya is his main crop, and around it on the same beds grow turmeric, lemongrass, sugarcane, banana, moringa, custard apple, jamun, phalsa, tulsi, aloe vera and many leafy vegetables, each in its own place, so that the soil is held by a dense root net. There is no root competition among them, he says, only for sunlight, so any crop that rises above the papaya is cut back. Turmeric reached 4.5 feet this year, one plant 7 feet, and he says he has never seen turmeric, tulsi or aloe vera this good. Most of his bananas are grown for chop-and-drop mulch rather than fruit, and their stems now measure 36 to 40 inches around. There has been no irrigation since the rains; morning dew stands on the leaves, and when he lifts the mulch the black cotton soil is moist from 2 inches down. He planted flowers first, so that birds and butterflies had their food, and says that after that, “our food comes by itself”. The walk ends with the first harvest from a desi guava tree, a fruit of about 250 g (about 9 oz).",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/tFwPyDiT974",
+    videoId: "tFwPyDiT974",
+    farmer: "Harjinder Singh",
+    tags: ["farmer testimony", "biodiversity", "half acre", "small farm", "papaya", "turmeric", "banana", "sugarcane", "moringa", "guava", "aloe vera", "tulsi", "lemongrass", "chop and drop", "mulch", "dew", "black cotton soil", "no irrigation", "flowers", "OAP", "One Acre Prosperity", "India", "Chhattisgarh", "Harjinder Singh"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
