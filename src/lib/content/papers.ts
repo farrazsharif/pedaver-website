@@ -6478,6 +6478,30 @@ export const papers: Paper[] = [
       "PQNK is a comprehensive system for all crops and orchards, on all soils and all topography.",
     ],
   },
+  {
+    slug: "many-names-one-nature-pqnk",
+    kpNumber: 244,
+    libraryDate: "2026-12-14",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "Many Names, One Nature: Why Organic, Regenerative and Natural Farming Repair the ACI System, and PQNK Restores the Natural One",
+    summary:
+      "Organic, regenerative, conservation, biodynamic, natural, zero budget, permaculture, agroecology, SRI and SRT: farmers are offered many systems as the way out of chemical farming. This paper tests each of them against the only production system that has never failed, the natural ecosystem: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field, not even seed. Each alternative repairs a damage done by Ancient Conventional Industrial (ACI) agriculture; PQNK is the natural system itself, translated for a farm of the present day.",
+    publishedDate: "2026-12-14",
+    pdfPath: "/papers/many-names-one-nature-pqnk.pdf",
+    abstract: [
+      "There is no agreed meaning for most of the names now given to \u201cbetter\u201d farming. A 2020 review of 229 journal articles and 25 practitioner websites found that regenerative agriculture is defined in many different ways, by practices, by outcomes or by both, and that it has no legal or regulatory definition. Organic, conservation, biodynamic and natural farming each have their own rules, and those rules differ on the very points that decide whether a soil lives or dies: whether it is ploughed, whether it is flooded, whether it is left bare, and whether it must be fed from outside. This paper sets out what each of the main systems is, in the words of its own founders and standards, and tests it against four conditions taken from the natural ecosystem: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field, not even seed.",
+      "Every system in use today was born to correct a harm done by ACI agriculture: erosion, chemical residues, water waste, debt, or the labour of transplanting. Each removes one or more harms and keeps the others, and most replace a purchased chemical input with another input. None of them was built from an understanding of how natural vegetation actually produces. PQNK was. After a one-time correction of the damage left by ACI, a PQNK field meets all four conditions, for all crops and orchards, on all soils and all topography, at every scale from a family plot to broad acres.",
+    ],
+    keyTakeaways: [
+      "Nature has one production system for all vegetation, and it has sustained itself for over 400 million years as a closed loop.",
+      "The test of any production system: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field, not even seed.",
+      "Organic, regenerative, conservation, biodynamic and natural farming, permaculture, agroecology, SRI and SRT each repair a damage done by ACI agriculture, and each still fails at least one of the four conditions.",
+      "Replacing a chemical input with an organic or home-made input does not close the loop; it moves the input from one source to another.",
+      "None of these systems breaks the hardpan that ACI has left, so all of them farm on a damaged foundation.",
+      "PQNK was built from natural ecosystem science: it repairs the ACI field once, then lets it run as a closed loop, with the farmer keeping the seed of the field's own best plants.",
+      "PQNK applies to all crops and orchards, on all soils and all topography, at every scale, with machinery for every scale.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

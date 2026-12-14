@@ -18618,5 +18618,89 @@
 "why":"why breaking the hardpan and keeping the bed covered let the soil do the work of the plough and the spray"
 }
 ]
+},
+{
+"slug":"many-names-one-nature-pqnk",
+"primarySubject":"Why organic, biodynamic, conservation, regenerative and natural farming, permaculture, agroecology, Korean Natural Farming, ZBNF and APCNF, SRI and SRT are repairs of the ACI system, tested against the four conditions of the natural ecosystem (no inundation, no tillage, never bare of organic mulch, no input from outside the field, not even seed), and why PQNK, built from natural ecosystem science, restores the natural system itself for all crops, soils and scales",
+"questionsAnswered":[
+"What is the difference between organic, regenerative and natural farming?",
+"Is regenerative agriculture the same as PQNK?",
+"How can any farming system be tested against nature?",
+"Why is replacing chemical inputs with organic inputs not enough?",
+"Which farming system needs nothing from outside the field?",
+"Why do the alternative systems still farm on a hardpan?",
+"How does PQNK differ from conservation agriculture, permaculture, SRI and SRT?"
+],
+"keywords":[
+"organic farming",
+"regenerative agriculture",
+"natural farming",
+"biodynamic",
+"conservation agriculture",
+"permaculture",
+"agroecology",
+"Fukuoka",
+"Korean Natural Farming",
+"ZBNF",
+"APCNF",
+"SRI",
+"SRT",
+"closed loop",
+"natural ecosystem",
+"no inundation",
+"no tillage",
+"organic mulch",
+"own seed",
+"outside inputs",
+"hardpan",
+"ACI"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"External Input Dependency",
+"Hardpan",
+"Terminology / Framework Confusion"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[],
+"scientificDomains":[
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"No Inundation",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the one-time repair that takes an ACI field to a closed loop that needs nothing from outside"
+},
+{
+"page":"/science/soil",
+"why":"why a soil that is never flooded, tilled or left bare feeds the crop from inside the field"
+}
+]
 }
 ]
