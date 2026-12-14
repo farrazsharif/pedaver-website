@@ -117,6 +117,25 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           Read the English translation (PDF) →
         </a>
       )}
+      {fe.transcriptPdfs && fe.transcriptPdfs.length > 0 && (
+        <p className="mt-3 text-sm font-semibold text-accent">
+          Read the transcript (PDF):{" "}
+          {fe.transcriptPdfs.map((t, i) => (
+            <span key={t.href}>
+              {i > 0 && <span className="text-ink-soft"> · </span>}
+              <a
+                href={t.href}
+                lang={t.lang}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-accent-light"
+              >
+                {t.label}
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
       {fe.sourceUrl && !isAudio && (
         <a
           href={fe.sourceUrl}

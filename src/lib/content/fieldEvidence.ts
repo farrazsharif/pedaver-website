@@ -110,6 +110,8 @@ export interface FieldEvidence {
   clippingImage?: string;
   /** Path under /public to an English translation PDF of a farmer's spoken message (e.g. KE-088 voice messages). */
   translationPdf?: string;
+  /** Transcript PDFs of a talk, one per language (KE-090: English, Urdu, Hindi). Paths under /public. */
+  transcriptPdfs?: { label: string; href: string; lang: string }[];
   /** A saved copy of the video's own thumbnail, used instead of YouTube's when its CDN keeps serving a broken image (2026-10-18, KE-043). */
   thumbnail?: string;
   /** Capability only for now — not yet rendered as a cross-link anywhere (see project note, 2026-08-25). */
@@ -1401,6 +1403,11 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "YouTube",
     sourceUrl: "https://youtu.be/E70YpI3OWbw",
     videoId: "E70YpI3OWbw",
+    transcriptPdfs: [
+      { label: "English", href: "/field-evidence/ke-090-transcript-english.pdf", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-090-transcript-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-090-transcript-hindi.pdf", lang: "hi" },
+    ],
     tags: ["training", "lecture", "Maxim Organics", "management team", "four governing rules", "eight conversion steps", "Chapter 23", "0.083% paradox", "living soil", "hardpan", "subsoiler", "permanent raised beds", "mulch", "planting accuracy", "germination", "rotavator", "machine settings", "seed grading", "citrus", "mango", "pruning", "high density", "wheat", "weeds", "fruit fly", "pests below 2 percent", "transplanting", "SOP", "Urdu", "Asif Sharif"],
   },
   {
