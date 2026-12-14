@@ -1942,7 +1942,7 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Same crop season after season", "No: rice after rice avoided", "Yes: on mature soil"],
     ["Controlled traffic", "No: manual work", "Yes: wheels in the furrows only"],
     ["Machinery", "Partly: a hand-held iron frame; beds by spade or a tractor BBF implement; sowing by hand", "Yes: subsoiler, bed-shaping implements, SIPP and VIPP planters"],
-    ["Scale", "Partly: smallholders with family labour", "Yes: small farms to broad acres"],
+    ["Scale", "Partly: small farms only; beds leave no pass for a tractor", "Yes: small farms to broad acres"],
     ["All crops and orchards, all soils and slopes", "Partly: rice and some 25 crops, mainly in Maharashtra", "Yes: all crops and orchards, all soils, all topography"],
     ["Irrigation", "Partly: rain-fed in high rainfall", "Yes: none on mature beds at 16 in. (400 mm) of rain or more"],
   ] },
