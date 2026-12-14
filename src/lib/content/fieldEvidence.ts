@@ -1403,6 +1403,20 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "E70YpI3OWbw",
     tags: ["training", "lecture", "Maxim Organics", "management team", "four governing rules", "eight conversion steps", "Chapter 23", "0.083% paradox", "living soil", "hardpan", "subsoiler", "permanent raised beds", "mulch", "planting accuracy", "germination", "rotavator", "machine settings", "seed grading", "citrus", "mango", "pruning", "high density", "wheat", "weeds", "fruit fly", "pests below 2 percent", "transplanting", "SOP", "Urdu", "Asif Sharif"],
   },
+  {
+    feNumber: 91,
+    title: "Training Session for Scientific Clarity on PQNK: Scenes from the Day",
+    evidenceTypes: ["Advisory"],
+    cropOrTopic: "A short film from the training session for the Maxim Organics management team on PQNK science and field problems",
+    year: 2026,
+    date: "2026-12-13",
+    summary:
+      "A short film of the training session for scientific clarity on PQNK held for the management team of Maxim Organics on 13 December 2026. It shows Asif Sharif seated with the team in a drawing room, taking them through the science of PQNK and the problems met in the field, and ends with the whole team gathered for a group photograph in the garden. The full session, with its chapters, is in KE-090.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/ZwhF0daGFU4",
+    videoId: "ZwhF0daGFU4",
+    tags: ["training", "Maxim Organics", "management team", "scientific clarity", "short film", "Asif Sharif"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
