@@ -1389,6 +1389,20 @@ export const fieldEvidence: FieldEvidence[] = [
     farmer: "Harjinder Singh",
     tags: ["farmer testimony", "biodiversity", "half acre", "small farm", "papaya", "turmeric", "banana", "sugarcane", "moringa", "guava", "aloe vera", "tulsi", "lemongrass", "chop and drop", "mulch", "dew", "black cotton soil", "no irrigation", "flowers", "OAP", "One Acre Prosperity", "India", "Chhattisgarh", "Harjinder Singh"],
   },
+  {
+    feNumber: 90,
+    title: "PQNK Training for the Maxim Organics Management Team: Scientific Clarity and Field Challenges",
+    evidenceTypes: ["Advisory"],
+    cropOrTopic: "A full training session on PQNK science and the practical problems of conversion and production: the four governing rules, the eight conversion steps, planting accuracy, machine settings, seed grading, orchards and insects",
+    year: 2026,
+    date: "2026-12-13",
+    summary:
+      "In this training session for the management team of Maxim Organics, filmed on 13 December 2026, Asif Sharif sets out PQNK in two parts. The first part is scientific clarity. He begins with the coming global food crisis and the system that keeps failing farmers, then returns to the anchors of PQNK: the soil is alive and soil life feeds the plant, so beds are permanent, never tilled and always under mulch; the plant builds itself from air, water and sunlight (the 0.083% paradox of Chapter 3); nitrogen comes from free-living fixers in living soil, with no legumes needed; 20 to 40 percent of a plant's carbon goes below ground; healthy plants defend themselves, so pests stay below 2 percent and are gone within days; and water is held in the soil rather than added. He explains the four governing rules, no inundation, no tillage, soil never bare of organic mulch and no input from outside, and how farming began and broke nature's loop. The second part is practical challenges in the field. For every problem he asks three questions: which of the eight conversion steps (Chapter 23) it belongs to, whether that step was done fully and on time, and what the correct method is and who will own it. He works through soil types, field design and breaking the hardpan with a subsoiler, crop spacing, planting accuracy and germination, what went wrong on particular fields, fruiting and pruning in citrus and mango, why high-density planting works, deficiency, health and taste, wheat, weeds and mulch, and how water soaks into a soil with a broken hardpan. He spends a long section on rotavator and machine settings, machine care and seed grading, then on fruit fly and other insects, and on transplanting orchard plants. His closing rule for managers is to find the fault before it happens: a written method for each operation and each main crop, owned by a named manager, machines set and checked before every operation, and, when in doubt, follow the book and ask before changing a step. The talk is in Urdu, with the slides in English.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/E70YpI3OWbw",
+    videoId: "E70YpI3OWbw",
+    tags: ["training", "lecture", "Maxim Organics", "management team", "four governing rules", "eight conversion steps", "Chapter 23", "0.083% paradox", "living soil", "hardpan", "subsoiler", "permanent raised beds", "mulch", "planting accuracy", "germination", "rotavator", "machine settings", "seed grading", "citrus", "mango", "pruning", "high density", "wheat", "weeds", "fruit fly", "pests below 2 percent", "transplanting", "SOP", "Urdu", "Asif Sharif"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
