@@ -1391,7 +1391,7 @@ export const fieldEvidence: FieldEvidence[] = [
   },
   {
     feNumber: 90,
-    title: "PQNK Training for the Maxim Organics Management Team: Scientific Clarity and Field Challenges",
+    title: "Training Session for Scientific Clarity and Identifying Field Application Problems and Their Solution",
     evidenceTypes: ["Advisory"],
     cropOrTopic: "A full training session on PQNK science and the practical problems of conversion and production: the four governing rules, the eight conversion steps, planting accuracy, machine settings, seed grading, orchards and insects",
     year: 2026,
