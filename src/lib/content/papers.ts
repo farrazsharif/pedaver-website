@@ -30,6 +30,8 @@ export interface Paper {
    * number, slug, or PDF URL — it updates this field only. */
   modifiedDate?: string;
   pdfPath?: string; // path under /public, e.g. "/papers/the-evolution-of-seed-placement.pdf"
+  /** Optional: translated PDFs of this paper, shown as extra buttons under the main PDF (KP-244: Urdu, Hindi). */
+  translationPdfs?: { label: string; href: string; lang: string }[];
   externalUrl?: string; // use instead of pdfPath when the paper is hosted elsewhere (e.g. a journal DOI) and the PDF itself isn't hosted on this site
   externalPublisher?: string; // e.g. "Paddy and Water Environment (Springer, 2011)" — shown next to the external link
   heroImage?: string;
@@ -6488,6 +6490,10 @@ export const papers: Paper[] = [
       "Organic, regenerative, conservation, biodynamic, natural, zero budget, permaculture, agroecology, SRI and SRT: farmers are offered many systems as the way out of chemical farming. This paper tests each of them against the only production system that has never failed, the natural ecosystem: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field, not even seed. Each alternative repairs a damage done by Ancient Conventional Industrial (ACI) agriculture; PQNK is the natural system itself, translated for a farm of the present day.",
     publishedDate: "2026-12-14",
     pdfPath: "/papers/many-names-one-nature-pqnk.pdf",
+    translationPdfs: [
+      { label: "Read in Urdu (PDF)", href: "/papers/many-names-one-nature-pqnk-urdu.pdf", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/many-names-one-nature-pqnk-hindi.pdf", lang: "hi" },
+    ],
     abstract: [
       "There is no agreed meaning for most of the names now given to \u201cbetter\u201d farming. A 2020 review of 229 journal articles and 25 practitioner websites found that regenerative agriculture is defined in many different ways, by practices, by outcomes or by both, and that it has no legal or regulatory definition. Organic, conservation, biodynamic and natural farming each have their own rules, and those rules differ on the very points that decide whether a soil lives or dies: whether it is ploughed, whether it is flooded, whether it is left bare, and whether it must be fed from outside. This paper sets out what each of the main systems is, in the words of its own founders and standards, and tests it against four conditions taken from the natural ecosystem: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field, not even seed.",
       "Every system in use today was born to correct a harm done by ACI agriculture: erosion, chemical residues, water waste, debt, or the labour of transplanting. Each removes one or more harms and keeps the others, and most replace a purchased chemical input with another input. None of them was built from an understanding of how natural vegetation actually produces. PQNK was. After a one-time correction of the damage left by ACI, a PQNK field meets all four conditions, for all crops and orchards, on all soils and all topography, at every scale from a family plot to broad acres.",

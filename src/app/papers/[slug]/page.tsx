@@ -233,6 +233,17 @@ export default async function PaperDetailPage({
                 )}
               </div>
             ) : null}
+            {paper.translationPdfs?.map((tr) => (
+              <TrackedPdfLink
+                key={tr.href}
+                href={tr.href}
+                contentId={`${slug}-${tr.lang}`}
+                contentTitle={`${paper.title} (${tr.lang})`}
+                className="-mt-3 inline-block rounded-full border border-primary px-6 py-3 text-center text-sm font-semibold text-primary transition hover:bg-primary/10"
+              >
+                {tr.label}
+              </TrackedPdfLink>
+            ))}
 
             {meta && (
               <div className="rounded-xl border border-border bg-card p-5">
