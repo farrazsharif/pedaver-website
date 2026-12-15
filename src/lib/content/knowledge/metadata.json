@@ -18702,5 +18702,87 @@
 "why":"why a soil that is never flooded, tilled or left bare feeds the crop from inside the field"
 }
 ]
+},
+{
+"slug":"caring-for-land-starts-in-the-soil-glo3-and-pqnk",
+"primarySubject":"The UN Global Land Outlook, Third Edition (GLO3, UNCCD, December 2026): its facts and figures on land degradation, food, water, carbon and cost, the Land Stewardship Framework and the practices it recommends, tested against the four conditions of the natural ecosystem, and how PQNK (hardpan broken once, no tillage, permanent mulch, no outside inputs) answers the report in the field",
+"questionsAnswered":[
+"What does the UN Global Land Outlook 3 say?",
+"How much of the world's land is degraded?",
+"How does land degradation affect food and water?",
+"Which farm practices does GLO3 blame for land degradation?",
+"Are the practices GLO3 recommends enough to restore land?",
+"Why is the soil the first water reservoir?",
+"How does PQNK answer GLO3?",
+"What can governments do about land degradation?"
+],
+"keywords":[
+"GLO3",
+"Global Land Outlook",
+"UNCCD",
+"land degradation",
+"desertification",
+"drought",
+"water storage",
+"food security",
+"subsidy reform",
+"land stewardship",
+"sustainable land management",
+"regenerative agriculture",
+"agroecology",
+"tillage",
+"hardpan",
+"infiltration",
+"mulch",
+"groundwater recharge",
+"ACI"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"General Soil Fertility / Land Degradation",
+"Drought / Water Scarcity",
+"Poor Water Infiltration",
+"Groundwater / Aquifer Depletion",
+"Hardpan",
+"External Input Dependency"
+],
+"problemFamily":[
+"Soil & Roots",
+"Water & Drainage"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[],
+"scientificDomains":[
+"Soil",
+"Water"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"No Inundation",
+"Permanent Biological Cover"
+],
+"productionStages":[],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/water",
+"why":"why a soil with its hardpan broken and its surface covered takes in the rain and recharges the water table"
+},
+{
+"page":"/science/soil",
+"why":"how a soil that is never ploughed, flooded or left bare reverses the degradation GLO3 describes"
+}
+]
 }
 ]

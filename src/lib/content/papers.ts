@@ -6508,6 +6508,30 @@ export const papers: Paper[] = [
       "PQNK applies to all crops and orchards, on all soils and all topography, at every scale, with machinery for every scale.",
     ],
   },
+  {
+    slug: "caring-for-land-starts-in-the-soil-glo3-and-pqnk",
+    kpNumber: 245,
+    libraryDate: "2026-12-15",
+    category: "Water & Climate",
+    title: "Caring for Land Starts in the Soil: What the UN Global Land Outlook 3 Reveals, and How PQNK Answers It",
+    summary:
+      "On 10 December 2026, at the UN Water Conference in Abu Dhabi, the UNCCD released the third Global Land Outlook (GLO3). About one quarter of the world\u2019s land is degraded, the damage spreads by about 247 million acres (100 million hectares) a year, more than half of the world\u2019s food is grown where water storage is falling or unreliable, and the cost is US$878 billion a year. This paper sets out the report\u2019s facts and figures, shows that its diagnosis is the one PQNK has made in the field for years, and explains why the practices it recommends repair Ancient Conventional Industrial (ACI) agriculture, while PQNK restores the soil that holds the land, the water and the food together.",
+    publishedDate: "2026-12-15",
+    pdfPath: "/papers/caring-for-land-starts-in-the-soil-glo3-and-pqnk.pdf",
+    abstract: [
+      "The Global Land Outlook, Third Edition (GLO3), Caring for Land, Securing Our Future, is the most complete account the United Nations has yet given of the state of the world\u2019s land. Human activity has significantly altered about three quarters of the Earth\u2019s land surface; between 15 and 40 percent of all land is degraded, with most recent estimates near one quarter; nearly one quarter of agricultural land, about 2.6 billion acres (1.04 billion hectares), is affected; up to 1.7 billion people live where crop yields have fallen because of it; and three quarters of the world\u2019s people live in countries that have lost significant freshwater supplies since 2002. The report names the farm practices behind the damage, frequent tillage, monoculture, residue burning and excessive fertiliser and agrochemicals, and calls on governments to reform the subsidies that pay for them.",
+      "This paper agrees with the diagnosis point by point, then tests the practices GLO3 recommends against the four conditions of the natural ecosystem: no inundation, no tillage, soil never bare of organic mulch, and no input from outside the field. Most of them reduce a harm while keeping the plough, the bought input or the irrigation that caused it, and none names the hardpan that ploughing leaves beneath the root zone. PQNK breaks that hardpan once, never tills again, keeps the soil covered, and lets the field receive the rain where it falls. On mature PQNK beds the crop needs no fertiliser, no pesticide and, where 16 inches (400 mm) or more of rain falls in a year, no irrigation.",
+    ],
+    keyTakeaways: [
+      "GLO3 confirms, with the authority of the United Nations, that the world\u2019s land, water and food systems are failing together, and faster than expected.",
+      "It names the causes on farmland: frequent and continuous tillage, monoculture, residue burning, and excessive fertiliser and agrochemicals, the practices of ACI agriculture.",
+      "Degraded land loses its ability to absorb and retain water, which links the drought, the flood, the falling aquifer and the salinised field to one cause.",
+      "The money harming nature is more than 30 times the money healing it; GLO3 asks governments to reform the subsidies that drive land degradation.",
+      "The practices GLO3 recommends mostly keep the plough in reduced form, the input in conservative form and the irrigation in efficient form, and none names the hardpan.",
+      "PQNK breaks the hardpan once, never tills again, keeps the soil covered with organic mulch and ends the need for inputs from outside the field.",
+      "PQNK applies to all crops and orchards, on all soils and all topography, at every scale: caring for land means caring for the soil of each field.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
