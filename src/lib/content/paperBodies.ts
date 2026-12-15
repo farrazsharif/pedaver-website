@@ -20276,7 +20276,7 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
   // BEGIN caring-for-land-starts-in-the-soil-glo3-and-pqnk
   "caring-for-land-starts-in-the-soil-glo3-and-pqnk": [
     { type: "pullParagraph", text: "Degraded land “loses its ability to absorb, retain and filter water” (UNCCD). The world’s water crisis and its food crisis are first a soil crisis, and they are solved first in the soil of each field." },
-    { type: "imageGroup", files: ["kp245-img-01.jpg"] },
+    { type: "imageGroup", files: ["kp245-img-01-v2.jpg"] },
     { type: "caption", text: "Figure 1. The same rain on two fields: on ACI land it runs off a bare, ploughed soil over a hardpan, carrying topsoil away; on PQNK beds it soaks into a covered, untilled soil whose hardpan has been broken once, and stays there for the crop." },
     { type: "heading", text: "1. The Report and Why It Matters" },
     { type: "paragraph", runs: [{ text: "The Global Land Outlook is the flagship publication of the UNCCD, the United Nations convention that deals with desertification, land degradation and drought. The first edition, in 2017, set out the scale of the problem and its drivers. The second, in 2022, turned to restoration as the path to recovery. The third edition, GLO3, was released on 10 December 2026 at the UN Water Conference in Abu Dhabi. Its authors write that since 2022 the science has grown sharper and the trends more sobering, with degradation, drought and water stress “advancing faster than anticipated.” {SDM preface}" }] },
