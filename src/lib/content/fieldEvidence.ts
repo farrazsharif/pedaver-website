@@ -112,6 +112,8 @@ export interface FieldEvidence {
   translationPdf?: string;
   /** Transcript PDFs of a talk, one per language (KE-090: English, Urdu, Hindi). Paths under /public. */
   transcriptPdfs?: { label: string; href: string; lang: string }[];
+  /** Lead-in for the transcriptPdfs links when they are not a transcript (e.g. KE-092's explanatory note); default "Read the transcript (PDF):". */
+  transcriptPdfsLabel?: string;
   /** A saved copy of the video's own thumbnail, used instead of YouTube's when its CDN keeps serving a broken image (2026-10-18, KE-043). */
   thumbnail?: string;
   /** Capability only for now — not yet rendered as a cross-link anywhere (see project note, 2026-08-25). */
@@ -1436,6 +1438,12 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "YouTube",
     sourceUrl: "https://youtu.be/tv6AR054kdU",
     videoId: "tv6AR054kdU",
+    transcriptPdfsLabel: "Read the explanatory note (PDF):",
+    transcriptPdfs: [
+      { label: "English", href: "/field-evidence/ke-092-pruning-note-english.pdf", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-092-pruning-note-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-092-pruning-note-hindi.pdf", lang: "hi" },
+    ],
     relatedKpSlug: "optimizing-mango-pruning-within-a-pqnk-ecosystem",
     relatedCropSlug: "mango",
     tags: ["mango", "pruning", "young plants", "high density", "formative pruning", "leaf whorl", "slanting cut", "tipping", "apical dominance", "open canopy", "December", "winter rest", "grafting", "scion wood", "nursery", "mulch", "permanent raised beds", "Urdu"],

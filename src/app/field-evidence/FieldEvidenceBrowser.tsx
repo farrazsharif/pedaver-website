@@ -119,7 +119,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
       )}
       {fe.transcriptPdfs && fe.transcriptPdfs.length > 0 && (
         <p className="mt-3 text-sm font-semibold text-accent">
-          Read the transcript (PDF):{" "}
+          {fe.transcriptPdfsLabel ?? "Read the transcript (PDF):"}{" "}
           {fe.transcriptPdfs.map((t, i) => (
             <span key={t.href}>
               {i > 0 && <span className="text-ink-soft"> · </span>}
