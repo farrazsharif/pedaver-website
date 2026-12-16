@@ -1440,9 +1440,9 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "tv6AR054kdU",
     transcriptPdfsLabel: "Read the explanatory note (PDF):",
     transcriptPdfs: [
-      { label: "English", href: "/field-evidence/ke-092-pruning-note-english.pdf", lang: "en" },
-      { label: "اردو", href: "/field-evidence/ke-092-pruning-note-urdu.pdf", lang: "ur" },
-      { label: "हिन्दी", href: "/field-evidence/ke-092-pruning-note-hindi.pdf", lang: "hi" },
+      { label: "English", href: "/field-evidence/ke-092-pruning-note-english.pdf?v=2", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-092-pruning-note-urdu.pdf?v=2", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-092-pruning-note-hindi.pdf?v=2", lang: "hi" },
     ],
     relatedKpSlug: "optimizing-mango-pruning-within-a-pqnk-ecosystem",
     relatedCropSlug: "mango",
