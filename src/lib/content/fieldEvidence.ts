@@ -1424,6 +1424,22 @@ export const fieldEvidence: FieldEvidence[] = [
     videoId: "ZwhF0daGFU4",
     tags: ["training", "Maxim Organics", "management team", "scientific clarity", "short film", "Asif Sharif"],
   },
+  {
+    feNumber: 92,
+    title: "Pruning Young Mango Plants on PQNK",
+    evidenceTypes: ["Field Evidence"],
+    cropOrTopic: "Formative pruning of young high-density mango plants on mulched PQNK beds in the December winter rest",
+    year: 2026,
+    date: "2026-12-16",
+    summary:
+      "In this video, a field team prunes young mango plants on mulched PQNK beds in mid-December, when the trees are in their winter rest. The lower part of the main stem is cleared of side shoots so that each tree has one clean trunk, and any shoot growing into the centre of the tree is cut out to keep the canopy open to light and air. The young trees have branched well, with 8 to 9 branches on a single main branch, and each branch is cut back just above a leaf whorl, where buds sit on all sides, so that several new branches grow from that point. Every cut is made at a slant, so that water does not stand on the wound. Branches that have not grown long enough are tipped, to break the hold of the growing tip and start side branches from below the cut. Healthy cut shoots are used as scion wood for mango grafting in the nursery, where each new graft is covered with polythene. The aim is a clean trunk, an open centre and many evenly spread branches. The PQNK timing and rules for mango pruning, with no irrigation, fertiliser or digging after the cut, are set out in KP-009. The talk is in Urdu.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/tv6AR054kdU",
+    videoId: "tv6AR054kdU",
+    relatedKpSlug: "optimizing-mango-pruning-within-a-pqnk-ecosystem",
+    relatedCropSlug: "mango",
+    tags: ["mango", "pruning", "young plants", "high density", "formative pruning", "leaf whorl", "slanting cut", "tipping", "apical dominance", "open canopy", "December", "winter rest", "grafting", "scion wood", "nursery", "mulch", "permanent raised beds", "Urdu"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
