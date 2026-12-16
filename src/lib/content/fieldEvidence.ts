@@ -1448,6 +1448,24 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "mango",
     tags: ["mango", "pruning", "young plants", "high density", "formative pruning", "leaf whorl", "slanting cut", "tipping", "apical dominance", "open canopy", "December", "winter rest", "grafting", "scion wood", "nursery", "mulch", "permanent raised beds", "Urdu"],
   },
+  {
+    feNumber: 93,
+    title: "First PQNK Wheat on 10 Acres: A Farmer in District Sheikhupura Shifts from Conventional Farming",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Wheat sown on 21 November on newly made PQNK raised beds, the farm's first crop after conventional farming; all 10 acres under straw mulch",
+    year: 2026,
+    date: "2026-12-16",
+    location: "District Sheikhupura",
+    summary:
+      "A farmer in District Sheikhupura sent a voice message and a photograph of his first wheat crop on PQNK. His 10 acres were under conventional farming until this season; he shifted them to PQNK and sowed wheat on the new raised beds on 21 November. The photograph, taken 25 days later, shows the young wheat standing in straight, even lines on the beds, with the bed surface and the furrows covered in straw mulch. He says the seed went in heavier than he meant, because at sowing the team could not judge the seed drill's plates and too much seed came out, but the results, in his words, are excellent, and the whole 10 acres are mulched. Setting and checking the drill before sowing is part of planting accuracy under PQNK.",
+    sourcePlatform: "Other",
+    sourceUrl: "https://files.pedaver.com/field-evidence/fe-093-sheikhupura-wheat-voice-message.m4a",
+    clippingImage: "/field-evidence/fe-093-sheikhupura-wheat.jpg",
+    translationPdf: "/field-evidence/fe-093-sheikhupura-wheat-english-translation.pdf",
+    relatedKpSlug: "transforming-wheat-production-through-pqnk",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "first crop", "conversion", "from conventional farming", "10 acres", "raised beds", "straw mulch", "rice straw", "seed rate", "seed drill", "planting accuracy", "sowing date", "November sowing", "farmer testimony", "voice message", "WhatsApp", "Sheikhupura", "Urdu"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
