@@ -6532,6 +6532,30 @@ export const papers: Paper[] = [
       "PQNK applies to all crops and orchards, on all soils and all topography, at every scale: caring for land means caring for the soil of each field.",
     ],
   },
+  {
+    slug: "linseed-and-kalonji-thinning-and-topping",
+    kpNumber: 246,
+    libraryDate: "2026-12-16",
+    category: "Crop-Specific Guides",
+    title: "Linseed and Kalonji under PQNK: Thinning to the Right Population and Topping the Leader",
+    summary:
+      "A field team sowing linseed (alsi) and kalonji (black seed) on PQNK beds asked whether these crops need thinning and whether they should be pruned. The answer to both is yes. This paper explains why a crowded row gives less seed than a well-spaced one, how to thin without disturbing the bed, and how topping the leader shoot at the right height makes each plant branch, flower and set more seed.",
+    publishedDate: "2026-12-16",
+    pdfPath: "/papers/linseed-and-kalonji-thinning-and-topping.pdf",
+    abstract: [
+      "Linseed and kalonji are small-seeded winter crops that are easily sown too thickly. When seed is dropped in a continuous line, the plants stand shoulder to shoulder and compete for light, water, minerals and root space. Each crowded plant grows a thin, tall stem, makes few side branches and carries few flowers and seed capsules, and the whole stand becomes weak and damp.",
+      "PQNK grows both crops as a designed plant population on the permanent 42-inch (107 cm) bed: kalonji in 5 lines with 8 inches (20 cm) from plant to plant, about 65,000 plants per acre, and linseed in 5 lines with 4 inches (10 cm) from plant to plant, about 130,000 plants per acre. A crop sown too thickly is thinned early, by cutting the extra plants at the soil surface and leaving them on the bed as mulch.",
+      "Both crops are then topped: the growing tip of the leader shoot is pinched off when kalonji is 6 to 8 inches (15 to 20 cm) tall and linseed is 6 inches (15 cm) tall. Removing the leader breaks its apical dominance, and the plant answers with more side branches, each carrying its own flowers and seed. The answer comes from the roots, so the bed must stay alive and covered with mulch throughout.",
+    ],
+    keyTakeaways: [
+      "A crop is a population of plants, not a weight of seed: a crowded line of many plants can give less seed than a well-spaced line of fewer plants.",
+      "Kalonji: 5 lines on a 42-inch (107 cm) bed, 8 inches (20 cm) from plant to plant, about 65,000 plants per acre.",
+      "Linseed: 5 lines on a 42-inch (107 cm) bed, 4 inches (10 cm) from plant to plant, about 130,000 plants per acre.",
+      "Thin early; cut the extra plants at the soil surface, never pull them, and leave them on the bed as mulch.",
+      "Top the leader: kalonji at 6 to 8 inches (15 to 20 cm), linseed at 6 inches (15 cm); remove only the growing tip, never more than 30 percent of the foliage at one time.",
+      "Thin first, then top, and keep the bed covered with mulch: the roots of a living soil carry the plant's answer through to harvest.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

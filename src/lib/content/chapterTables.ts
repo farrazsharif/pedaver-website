@@ -1984,4 +1984,12 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Intercropping and agroforestry", "Partly: depends on how the soil is managed", "Often on tilled or bare ground", "Crop after crop and crop in crop on permanent mulched beds"],
     ["Agroecology and regenerative agriculture", "Partly: frameworks, not a defined system", "Inputs reduced, not ended; tillage reduced, not ended", "A defined eight-step conversion that ends in a closed loop (Chapter 23)"],
   ] },
+  "kp246-table-01.png": { headers: ["Crop", "Lines on a 42-inch bed", "Plant to plant", "Plants per acre (approx.)"], rows: [
+    ["Kalonji (black seed)", "5", "8 inches (20 cm)", "65,000"],
+    ["Linseed (alsi)", "5", "4 inches (10 cm)", "130,000"],
+  ] },
+  "kp246-table-02.png": { headers: ["Crop", "Top the leader when the plants are", "What to remove"], rows: [
+    ["Kalonji", "6 to 8 inches (15 to 20 cm) tall", "The growing tip of the main shoot"],
+    ["Linseed", "6 inches (15 cm) tall", "The growing tip of the main shoot"],
+  ] },
 };

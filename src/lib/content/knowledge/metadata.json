@@ -18784,5 +18784,84 @@
 "why":"how a soil that is never ploughed, flooded or left bare reverses the degradation GLO3 describes"
 }
 ]
+},
+{
+"slug":"linseed-and-kalonji-thinning-and-topping",
+"primarySubject":"Thinning linseed (alsi) and kalonji (black seed) to the PQNK plant population on the permanent bed, and topping the leader shoot to break apical dominance so that each plant branches, flowers and sets more seed",
+"questionsAnswered":[
+"Do linseed and kalonji need thinning?",
+"What is the plant spacing for linseed (alsi) under PQNK?",
+"What is the plant spacing for kalonji under PQNK?",
+"How many linseed and kalonji plants per acre?",
+"How should a thick crop be thinned without disturbing the soil?",
+"Should linseed and kalonji be pruned or topped?",
+"At what height should the leader of linseed and kalonji be pinched?",
+"Why does topping the leader increase branching and seed?"
+],
+"keywords":[
+"linseed",
+"alsi",
+"flaxseed",
+"kalonji",
+"black seed",
+"Nigella sativa",
+"thinning",
+"topping",
+"pinching",
+"apical dominance",
+"plant population",
+"plant spacing",
+"seed rate",
+"branching",
+"mulch"
+],
+"geography":"Universal",
+"crops":[
+"Alsi (Flaxseed)",
+"Oilseeds (crop group)"
+],
+"fieldProblems":[
+"Suboptimal Planting Density",
+"Lodging / Weak Stem Structure",
+"Poor Flowering / Fruit Set",
+"Bare / Exposed Soil"
+],
+"problemFamily":[
+"Plant Growth & Nutrition",
+"Yield & Produce Quality"
+],
+"fieldPractices":[
+"Precision Seed Placement (SIPP/VIPP-style)",
+"Compensatory-Grazing-Style Pruning",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"Chop-and-Drop Mulching"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Plants",
+"Production Architecture"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover",
+"No Soil Disturbance"
+],
+"productionStages":[
+"Establishment",
+"Vegetative Growth"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/plants",
+"why":"how removing the leader releases the side buds, and why the plant answers with more branches, flowers and seed"
+},
+{
+"page":"/science/production-architecture",
+"why":"how the permanent 42-inch bed carries a designed plant population, with each plant at its own place"
+}
+]
 }
 ]
