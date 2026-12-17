@@ -301,7 +301,7 @@ export const papers: Paper[] = [
       "High-density Kinnow planting depends on getting two decisions right together: rootstock selection and soil environment. This paper argues that Flying Dragon Trifoliata's dwarfing trait is a deliberate design choice, not a compromise, and shows how it only delivers its full benefit inside a PQNK raised-bed root zone.",
     modifiedDate: "2026-10-16",
     publishedDate: "2026-07-25",
-    pdfPath: "/papers/achieving-high-density-kinnow-plantation-through-pqnk.pdf?v=nd1127",
+    pdfPath: "/papers/achieving-high-density-kinnow-plantation-through-pqnk.pdf?v=prune1217",
     heroImage: "/images/crops/kinnow-orchard-rows.jpg",
     abstract: [
       "High-density planting (HDP) is a critical lever for improving yield and land-use efficiency in Kinnow mandarin (Citrus reticulata x Citrus sinensis) orchards, but the paper argues its full potential is only realized when rootstock genetics and soil ecology are designed together. It opens by reframing grafting itself: because Kinnow was bred as a hybrid for fruit quality rather than root performance, its own root system is unselected and often lacks the vigor, efficiency, and disease resistance needed under cultivation. Grafting, then, is not a correction for a defective plant but a strategic selection process that lets the orchardist impose specific, desirable traits onto the tree's foundation.",
