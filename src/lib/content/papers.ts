@@ -6556,6 +6556,31 @@ export const papers: Paper[] = [
       "Thin first, then top, and keep the bed covered with mulch: the roots of a living soil carry the plant's answer through to harvest.",
     ],
   },
+  {
+    slug: "pruning-kinnow-and-orange-after-fruit-set",
+    kpNumber: 247,
+    libraryDate: "2026-12-17",
+    category: "Crop-Specific Guides",
+    title: "Pruning Kinnow and Orange under PQNK: Prune After Fruit Set, Keep the Bearing Wood and the New Shoots",
+    summary:
+      "Can a kinnow or orange branch that has already carried fruit bear again, and when should citrus be pruned? This paper answers both. PQNK prunes after the fruit has set and grown to about 1 inch, leaves every branch carrying fruit and every new shoot untouched, removes the rest, including the dry twigs that would scar the fruit in the wind, and prunes less on the western side, where exposed fruit is sunburnt by the afternoon sun.",
+    publishedDate: "2026-12-17",
+    pdfPath: "/papers/pruning-kinnow-and-orange-after-fruit-set.pdf",
+    abstract: [
+      "Kinnow mandarin and sweet orange flower in spring on the shoots grown in the previous season. A branch that has carried fruit is not spent: the small twig at its tip that held the fruit often dries out, but the branch behind it stays alive, puts out new shoots, and those shoots flower and fruit in a later season, so the same branch framework bears for many years.",
+      "Conventional ACI (Ancient Conventional Industrial) practice usually prunes citrus straight after harvest, before or during flowering, when the farmer cannot yet see which branches will carry the crop. PQNK prunes later, after the fruit has set and grown to about 1 inch (2.5 cm). Every branch carrying fruit and every new shoot is left untouched; the rest is removed: the dry twigs left after fruiting, dead and diseased wood, crossing and inward-growing branches, water shoots, rootstock suckers and old wood that carries neither fruit nor new growth.",
+      "Dry twigs are cut out because, moved by the wind, they scratch the growing fruit and leave scars that lower its market value. Pruning is kept light on the western side of the tree, where fruit exposed to the hot afternoon sun is easily sunburnt. The prunings go back under the tree as mulch, and no water or fertiliser is added to push the tree after the cut.",
+    ],
+    keyTakeaways: [
+      "A citrus branch that has carried fruit bears again: the dry tip twig is cut out, and the living branch behind it keeps sending out new shoots that flower and fruit.",
+      "Prune after the fruit has set and grown to about 1 inch (2.5 cm), usually late April to May in Punjab; the date follows the fruit, not the calendar.",
+      "Leave every branch carrying fruit and every new shoot untouched; the new shoots are next season's flowering wood.",
+      "Remove the dry twigs left after fruiting, dead, diseased and crossing wood, water shoots and rootstock suckers.",
+      "Dry twigs scratch and scar the fruit in the wind and lower its market value.",
+      "Prune less on the western side, where the leaves shade the fruit from the afternoon sun.",
+      "Leave the prunings under the tree as mulch; add no fertiliser, spray or extra water after the cut.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

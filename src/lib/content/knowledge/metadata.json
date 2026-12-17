@@ -18863,5 +18863,86 @@
 "why":"how the permanent 42-inch bed carries a designed plant population, with each plant at its own place"
 }
 ]
+},
+{
+"slug":"pruning-kinnow-and-orange-after-fruit-set",
+"primarySubject":"Pruning kinnow mandarin and sweet orange after fruit set: keeping the branches that carry fruit and the new shoots, removing the dry twigs left after fruiting and the non-bearing wood, and pruning less on the western side against sunburn",
+"questionsAnswered":[
+"Can a citrus branch that has already carried fruit bear again?",
+"When should kinnow and orange trees be pruned?",
+"Why does PQNK prune citrus after fruit set and not after harvest?",
+"Which citrus branches should be kept and which removed?",
+"Why should the dry twigs be removed from a kinnow tree?",
+"How do dry twigs scar citrus fruit in the wind?",
+"Why prune less on the western side of a citrus tree?",
+"How is a young or high-density citrus orchard pruned?"
+],
+"keywords":[
+"kinnow",
+"orange",
+"citrus",
+"mandarin",
+"pruning",
+"fruit set",
+"new shoots",
+"flush",
+"dry twigs",
+"wind scar",
+"fruit blemish",
+"sunburn",
+"western side",
+"water shoots",
+"rootstock suckers",
+"mulch"
+],
+"geography":"Universal",
+"crops":[
+"Citrus (Kinnow)",
+"Citrus",
+"Fruit Trees (crop group)"
+],
+"fieldProblems":[
+"Heat Stress on Crop",
+"Poor Flowering / Fruit Set",
+"Excess Vegetative Growth (at expense of yield/flowering)"
+],
+"problemFamily":[
+"Yield & Produce Quality",
+"Plant Growth & Nutrition",
+"Heat, Weather & Climate"
+],
+"fieldPractices":[
+"Pruning (General)",
+"Chop-and-Drop Mulching",
+"Surface Mulching (General)"
+],
+"machineryTools":[],
+"climateType":[
+"Heat / Heatwave-Prone"
+],
+"scientificDomains":[
+"Plants",
+"Food Quality"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover",
+"No Soil Disturbance"
+],
+"productionStages":[
+"Pruning/Dormancy",
+"Reproductive/Flowering"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/plants",
+"why":"how citrus flowers on the previous season's shoots, so a fruited branch keeps bearing on its new growth"
+},
+{
+"page":"/science/food-quality",
+"why":"why fruit scarred by dry twigs or sunburnt on the western side loses quality and market value"
+}
+]
 }
 ]
