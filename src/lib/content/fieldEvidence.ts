@@ -1484,6 +1484,23 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "wheat",
     tags: ["wheat", "raised beds", "beds without PQNK steps", "conversion steps", "collapsed soil", "soil cracks", "crusting", "no mulch", "Jantar", "cover crop", "organic matter", "infiltration", "soil air", "pruning", "topping", "November sowing", "advisory", "Q&A", "voice message", "WhatsApp", "Urdu"],
   },
+  {
+    feNumber: 95,
+    title: "Multi-Orchard on PQNK: Kinnow with Wheat and Papaya at Sadiqabad, and Five Fruits on One Acre at Rahim Yar Khan",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence", "Advisory"],
+    cropOrTopic: "Two multi-orchard fields on PQNK raised beds: a young kinnow orchard with wheat, papaya and a coming cotton crop between the rows, and an acre of grapes, figs, blackberry, papaya, dragon fruit and custard apple with the living mulch kept",
+    year: 2026,
+    date: "2026-12-18",
+    location: "Sadiqabad and Rahim Yar Khan",
+    summary:
+      "A farmer walks through two PQNK multi-orchard fields and explains how the space in each has been put to use. The first is a kinnow orchard at Sadiqabad, planted 15 by 15 feet and now in its third year. In the space between the tree rows he has made two raised beds and sown wheat in lines 9 inches apart; cotton will be sown into the standing wheat later. Down the middle runs a tunnel over 650 papaya plants of two varieties, one with yellow and one with red flesh, covered because the cold has begun. Asif Sharif responds that he is very happy to see the mixed cropping and the multi-orchard concept being realised, asks the farmer to keep sending updates, and advises him not to give much water: the pond was, in his view, not needed, but since it was made to be on the safe side, the water should be applied with control. The second field, at Rahim Yar Khan, had grapes in their fourth year on a flat surface. The farmer has now made raised beds and, unlike before, left the living mulch in place instead of clearing it. Following the multi-crop model, one acre now carries four to five different fruit plants: lines of blackberry, figs of several varieties, grapes and papaya (about 1,000 papaya plants on the acre), with pillars for dragon fruit and custard apple along the side. A small pond filled from the canal will store water to be lifted for light irrigation only when needed, and fish will be released into it.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/ZCXxHh2jqvQ",
+    videoId: "ZCXxHh2jqvQ",
+    relatedKpSlug: "achieving-high-density-kinnow-plantation-through-pqnk",
+    relatedCropSlug: "citrus-kinnow",
+    tags: ["multi-orchard", "multi-crop model", "mixed cropping", "kinnow", "citrus", "wheat", "cotton", "relay sowing", "papaya", "tunnel", "grapes", "fig", "blackberry", "dragon fruit", "custard apple", "living mulch", "raised beds", "pond", "water control", "fish", "farmer testimony", "Sadiqabad", "Rahim Yar Khan", "Urdu"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
