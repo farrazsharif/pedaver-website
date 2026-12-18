@@ -159,7 +159,7 @@ export const books: Book[] = [
     status: "complete",
     edition: "First Edition 2026",
     shareImage: "/books/natural-ecosystem-science/og-book.jpg?v=1",
-    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=6",
+    completeBookPdfPath: "/books/natural-ecosystem-science/pqnk-complete-book.pdf?v=7",
     // Editorial contents structure below is synced to the locked V60 manuscript's Table
     // of Contents (as of 2026-08-30): 8 Parts, 66 chapters. Chapter titles/subtitles here
     // reproduce V60's chapter names exactly; where V60's TOC gives a short bare title and
@@ -247,13 +247,15 @@ export const books: Book[] = [
         title: "A Note on the Evidence Base",
         status: "published",
         summary:
-          "Where the evidence behind the book comes from: operational PQNK farms, the open Knowledge Paper library and the 2011 peer-reviewed rice publication.",
+          "Where the evidence behind the book comes from: nature itself, the natural terrestrial ecosystem, adapted and documented on operational PQNK farms, with the open Knowledge Paper library and the 2011 peer-reviewed rice publication.",
         publishedDate: "2026-11-08",
-        version: "1.0",
-        pdfPath: "/books/natural-ecosystem-science/a-note-on-the-evidence-base.pdf",
+        modifiedDate: "2026-12-18",
+        version: "1.1",
+        pdfPath: "/books/natural-ecosystem-science/a-note-on-the-evidence-base.pdf?v=2",
         body: [
-  { type: "paragraph", runs: [{ text: "The PQNK knowledge library, more than two hundred Knowledge Papers, field guides, and crop protocols, is published openly at pedaver.com. The founding peer-reviewed rice publication is: Sharif, A. et al. (2011). “Moist Soil Raised Bed Rice Production in Pakistan.” International Rice Journal." }] },
-  { type: "paragraph", runs: [{ text: "All PQNK results come from operational farms under real production conditions, not from research-station small plots. The field record is open: farmers’ own results, with photographs and videos, are published in the Knowledge Exchange at pedaver.com/field-evidence." }] },
+  { type: "paragraph", runs: [{ text: "PQNK did not begin as a laboratory hypothesis tested on small plots. Its evidence base is nature itself: the natural terrestrial ecosystem, which has sustained plant production for hundreds of millions of years without tillage, synthetic fertiliser, pesticides or human management. PQNK identifies those biological principles and adapts them to production agriculture." }] },
+  { type: "paragraph", runs: [{ text: "The adaptation has been documented under real farming conditions: on operational farms, not on research-station small plots. The PQNK knowledge library of more than two hundred Knowledge Papers, field guides and crop protocols is published openly at pedaver.com. The founding peer-reviewed rice publication is: Sharif, A. et al. (2011). “Moist Soil Raised Bed Rice Production in Pakistan.” International Rice Journal." }] },
+  { type: "paragraph", runs: [{ text: "The field record is open: farmers’ own results, with photographs and videos, are published in the Knowledge Exchange at pedaver.com/field-evidence." }] },
         ],
       },
       {
