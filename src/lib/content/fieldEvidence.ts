@@ -1501,6 +1501,25 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "citrus-kinnow",
     tags: ["multi-orchard", "multi-crop model", "mixed cropping", "kinnow", "citrus", "wheat", "cotton", "relay sowing", "papaya", "tunnel", "grapes", "fig", "blackberry", "dragon fruit", "custard apple", "living mulch", "raised beds", "pond", "water control", "fish", "farmer testimony", "Sadiqabad", "Rahim Yar Khan", "Urdu"],
   },
+  {
+    feNumber: 96,
+    title: "Protecting Papaya from Frost under PQNK",
+    evidenceTypes: ["Q&A", "Advisory"],
+    cropOrTopic: "Papaya in winter: frost protection through mulch, no extra irrigation, a 1 to 2 percent ethanol spray before a forecast frost, covers for young plants, and a living soil",
+    year: 2026,
+    date: "2026-12-18",
+    summary:
+      "A farmer in a PQNK WhatsApp group asked how to protect a papaya crop from frost (kora). Papaya is a plant of warm regions, and in PQNK its protection is prepared before the frost comes, not after. The answer: keep a thick, complete mulch on the beds and in the furrows, which may touch the stem and keeps the soil's warmth in at night; never give extra water in frost, because a plant that is hardly transpiring cannot draw it up and the water only drives the air out of the soil (even warm tube-well water cools within minutes); when frost is forecast, spray beforehand with 1 to 2 percent food-grade ethanol, 10 to 20 ml per litre of clean water, in the cooler part of the day; cover newly planted young papaya with a tunnel or sheet on the coldest nights, opening it to the air by day; and above all rely on a living soil, because a plant with strong roots has denser sap and stronger cells, bears cold better and recovers faster. The photograph shows papaya under tunnels on mulched PQNK beds between kinnow rows at Sadiqabad (KE-095). The full answer is given in English, Urdu and Hindi, with links to KP-155 and KP-156.",
+    clippingImage: "/field-evidence/fe-096-papaya-frost.jpg",
+    transcriptPdfsLabel: "Read the answer (PDF):",
+    transcriptPdfs: [
+      { label: "English", href: "/field-evidence/ke-096-papaya-frost-answer-english.pdf", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-096-papaya-frost-answer-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-096-papaya-frost-answer-hindi.pdf", lang: "hi" },
+    ],
+    relatedKpSlug: "pqnk-advisory-frost-cold-weather-irrigation",
+    tags: ["papaya", "frost", "kora", "cold", "winter", "mulch", "no extra irrigation", "tube-well water", "ethanol spray", "tunnel", "young plants", "living soil", "plant immunity", "advisory", "Q&A", "WhatsApp", "Urdu", "Hindi"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
