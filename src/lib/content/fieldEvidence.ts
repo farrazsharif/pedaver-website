@@ -1467,6 +1467,23 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "wheat",
     tags: ["wheat", "first crop", "conversion", "from conventional farming", "10 acres", "raised beds", "straw mulch", "rice straw", "seed rate", "planter", "seed singulation wheel", "spools", "planting accuracy", "sowing date", "November sowing", "farmer testimony", "voice message", "WhatsApp", "Sheikhupura", "Yasir", "Urdu"],
   },
+  {
+    feNumber: 94,
+    title: "Raised Beds Are Not PQNK: A New Farmer's Wheat on Cracked, Unmulched Soil",
+    evidenceTypes: ["Q&A", "Advisory", "Field Evidence"],
+    cropOrTopic: "Wheat sown on 15 November on raised beds made without the PQNK conversion steps: no mulch, no Jantar cover crop, the soil crusted and cracked",
+    year: 2026,
+    date: "2026-12-18",
+    summary:
+      "A new farmer in the PQNK WhatsApp group posted a video of his wheat, sown on 15 November, and asked whether he could still prune it at this stage or whether it was too late. The video shows young wheat on raised beds, but the beds are bare, with no mulch, and the soil surface is crusted and split by deep cracks. Asif Sharif answered in a voice message: the beds were made and planted without following the PQNK steps. Soil in which such cracks appear is collapsed soil; it has lost its capacity to absorb water and to hold air, and it has no organic matter. Making beds alone is not PQNK, and doing so gives PQNK a bad name. At this stage nothing can be done for this crop. The farmer replied with an apology: he could not find mulch in his area and was short of time, otherwise he would have done the Jantar cover crop and the other steps, and he promised to be careful from now on. The record shows that raised beds are only one part of PQNK: the result depends on following every conversion step before sowing.",
+    sourcePlatform: "Other",
+    sourceUrl: "https://files.pedaver.com/field-evidence/fe-094-beds-without-pqnk-steps-voice-messages.m4a",
+    clippingImage: "/field-evidence/fe-094-beds-without-pqnk-steps.jpg",
+    translationPdf: "/field-evidence/fe-094-beds-without-pqnk-steps-english-translation.pdf",
+    relatedKpSlug: "transforming-wheat-production-through-pqnk",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "raised beds", "beds without PQNK steps", "conversion steps", "collapsed soil", "soil cracks", "crusting", "no mulch", "Jantar", "cover crop", "organic matter", "infiltration", "soil air", "pruning", "topping", "November sowing", "advisory", "Q&A", "voice message", "WhatsApp", "Urdu"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
