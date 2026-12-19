@@ -1520,6 +1520,21 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedKpSlug: "pqnk-advisory-frost-cold-weather-irrigation",
     tags: ["papaya", "frost", "kora", "cold", "winter", "mulch", "no extra irrigation", "tube-well water", "ethanol spray", "tunnel", "young plants", "living soil", "plant immunity", "advisory", "Q&A", "WhatsApp", "Urdu", "Hindi"],
   },
+  {
+    feNumber: 97,
+    title: "“If This One Lecture Were Understood”: A Farmer’s Response to the Lecture “Soil That Never Dies”",
+    evidenceTypes: ["Farmer Testimony"],
+    cropOrTopic: "A farmer's written response to the PQNK training lecture Concept of PQNK 3.6, Soil That Never Dies! The Science of Paradoxical Agriculture",
+    year: 2026,
+    date: "2026-12-19",
+    summary:
+      "After watching the training lecture “Concept of PQNK 3.6 | Soil That Never Dies! The Science of Paradoxical Agriculture” by Asif Sharif, a farmer wrote a response in Urdu. He opens with a couplet about a cloud that keeps raining on wastelands, and then lists what could happen if this one lecture were understood and acted upon: the farmer could prosper; the land could become the best it can be; vast quantities of water could be saved; the fertiliser and chemical industry that drains the farmer could be shut down; the middleman who exploits the farmer could fade away of his own accord; ordinary people could eat pure, nourishing food with its natural taste and free of poisons; land now lying barren could be brought into use and change the economy; and crops, fruit and vegetables of the highest quality, grown at the lowest cost, could be exported. He closes with regret that this has not yet been taken up, in the words of Allama Iqbal: the caravan has lost its treasure, and even the sense of loss. The farmer’s comment is given in the original Urdu with an English translation (PDF).",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://www.youtube.com/watch?v=ypJHD410eqo",
+    videoId: "ypJHD410eqo",
+    translationPdf: "/field-evidence/ke-097-farmer-response-urdu-and-english.pdf",
+    tags: ["farmer testimony", "farmer response", "training lecture", "Concept of PQNK", "soil that never dies", "living soil", "farmer prosperity", "water saving", "no fertiliser", "no chemicals", "middleman", "food quality", "barren land", "exports", "Iqbal", "poetry", "Urdu"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
