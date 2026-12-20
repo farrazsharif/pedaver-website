@@ -18944,5 +18944,86 @@
 "why":"why fruit scarred by dry twigs or sunburnt on the western side loses quality and market value"
 }
 ]
+},
+{
+"slug":"a-field-can-feed-you-outside-the-system",
+"primarySubject":"Food dependence and the fear that lab-grown or factory food will replace natural food, read from a widely shared AI-generated video: why ACI farming's dependence on fuel, fertiliser, pesticide, water, bought seed and credit makes the food supply fragile, how a PQNK farm removes each dependence at the soil, and what a family, a village and a country can do",
+"questionsAnswered":[
+"Will lab-grown or factory food replace natural food?",
+"Why is the food supply fragile?",
+"How does conventional farming depend on inputs from outside?",
+"Can a farm produce food without fuel, fertiliser, pesticide and bought seed?",
+"How does PQNK make a field independent?",
+"Is natural food becoming a luxury?",
+"What can a family do to protect its own food supply?",
+"What can a country do for food security instead of subsidising inputs?"
+],
+"keywords":[
+"food dependence",
+"lab-grown food",
+"factory food",
+"food security",
+"food freedom",
+"food sovereignty",
+"input dependence",
+"fertiliser",
+"pesticide",
+"diesel",
+"seed saving",
+"kitchen garden",
+"grain reserve",
+"local food",
+"debt",
+"living soil"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"External Input Dependency",
+"High Input / Production Cost",
+"Farmer Income Instability / Debt",
+"Diet-Related Health / Food Security Concern",
+"Macro / Policy-Level Externalities",
+"General Soil Fertility / Land Degradation"
+],
+"problemFamily":[
+"Cost, Profit & Markets",
+"Transition / Conversion"
+],
+"fieldPractices":[
+"PQNK Transition Protocol (Staged)",
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Jantar (Sesbania) Cover Cropping",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Soil",
+"Food Quality",
+"Transition"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how a living, covered soil feeds and protects the crop so that the farm needs nothing bought from outside"
+},
+{
+"page":"/science/food-quality",
+"why":"why food grown in living soil with nothing sprayed on it is the best food a family can eat"
+}
+]
 }
 ]

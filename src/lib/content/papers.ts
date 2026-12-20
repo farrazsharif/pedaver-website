@@ -6581,6 +6581,31 @@ export const papers: Paper[] = [
       "Leave the prunings under the tree as mulch; add no fertiliser, spray or extra water after the cut.",
     ],
   },
+  {
+    slug: "a-field-can-feed-you-outside-the-system",
+    kpNumber: 248,
+    libraryDate: "2026-12-20",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "A Field Can Feed You Outside the System: Food Dependence, Lab-Grown Food and the PQNK Answer",
+    summary:
+      "A widely shared AI-generated video warns that natural food will not be taken away by force but will become costly, scarce and unreliable, until factory food is accepted as a rescue. This paper takes up the real question behind it: most farming today cannot feed anyone without fuel, fertiliser, pesticide and seed bought from outside. It explains why that dependence is the true danger and how a PQNK farm removes it at the soil.",
+    publishedDate: "2026-12-20",
+    pdfPath: "/papers/a-field-can-feed-you-outside-the-system.pdf",
+    abstract: [
+      "In December 2026 a short AI-generated video, told in the voice of an alien observer, circulated widely on social media. Its message is that people will never be forced to eat laboratory-grown food; natural food will instead become steadily more expensive, scarce and unreliable, until factory food is accepted as an emergency help and then as the normal choice. The video is fiction, and this paper does not take up its claims about deliberate plans. But it asks a real question and gives a real answer: \u201cA field can feed you outside the system. A factory cannot.\u201d",
+      "A field can do that only if it does not itself depend on the system. Conventional ACI (Ancient Conventional Industrial) agriculture does: it cannot produce a crop without diesel, synthetic fertiliser, pesticide, bought seed and large volumes of water, and its soil grows weaker every season. That dependence is what makes the food supply fragile, and fragility is what makes any replacement look like a rescue.",
+      "PQNK removes the dependence at its source. On a mature PQNK farm the soil is never tilled, the beds stay permanently covered with mulch, the soil\u2019s own biology feeds and protects the crop, purchased fertiliser, herbicide and pesticide fall to zero, pests stay below 2 percent where every step is followed, and far less water is needed: about 93 percent less irrigation water per kilogram of rice. This paper sets out what makes a food system fragile, how PQNK answers each weakness, and what a family, a village and a country can do.",
+    ],
+    keyTakeaways: [
+      "Replacement food can only look like a rescue when natural food has become fragile; the real question is why the field is fragile.",
+      "ACI farming depends on fuel, fertiliser, pesticide, water, bought seed and credit, and its soil weakens every season.",
+      "PQNK makes the field independent: subsoiler once, permanent raised beds, a cover crop, permanent mulch and no tillage, ever.",
+      "On a mature PQNK farm purchased fertiliser, herbicide and pesticide fall to zero, and pests stay below 2 percent.",
+      "Grown this way, natural food is not a luxury: it is the lowest-cost food a farmer can produce and the best a family can eat.",
+      "A family, a village and a country can each act: save seed, grow a PQNK kitchen garden, keep a grain reserve and convert farms instead of subsidising inputs.",
+      "Food freedom begins in the soil: a field that needs nothing from outside cannot be made scarce from outside.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
