@@ -66,6 +66,25 @@ function CropPricesCard() {
   );
 }
 
+function YieldCalculatorCard() {
+  return (
+    <div className="flex flex-col items-start gap-3 rounded-2xl border border-border bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <h3 className="text-lg font-bold text-primary-dark">Crop Yield Calculator</h3>
+        <p className="mt-1 text-sm text-ink-soft">
+          Estimate the yield of wheat, rice, maize, cotton, potato, sugarcane or any crop from a simple count across the bed: per acre and for the whole field.
+        </p>
+      </div>
+      <Link
+        href="/yield-calculator"
+        className="inline-block flex-shrink-0 rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-cream shadow-sm transition hover:bg-primary-dark"
+      >
+        Estimate yield
+      </Link>
+    </div>
+  );
+}
+
 export default function ResourcesPage() {
   return (
     <div>
@@ -104,8 +123,9 @@ export default function ResourcesPage() {
       <Section>
         <div className="mx-auto max-w-3xl">
           <h2 className="text-2xl font-bold text-primary-dark">Farmer Tools</h2>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-col gap-4">
             <CropPricesCard />
+            <YieldCalculatorCard />
           </div>
         </div>
       </Section>

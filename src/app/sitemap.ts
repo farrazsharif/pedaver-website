@@ -44,6 +44,7 @@ const staticPages = [
   "/field-evidence",
   "/books",
   "/crop-prices",
+  "/yield-calculator",
   "/farmers-training",
   "/validation",
   "/videos",

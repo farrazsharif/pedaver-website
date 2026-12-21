@@ -58,6 +58,12 @@ export default function AskPage() {
               Crop Prices →
             </Link>
           </p>
+          <p className="mt-3 text-center text-sm text-ink-soft">
+            Want to estimate your yield before harvest?{" "}
+            <Link href="/yield-calculator" className="font-semibold text-primary underline underline-offset-4">
+              Crop Yield Calculator →
+            </Link>
+          </p>
         </div>
       </Section>
     </div>

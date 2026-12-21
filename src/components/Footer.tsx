@@ -17,6 +17,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
     { label: dict.nav.books, href: "/books" },
     { label: dict.nav.farmersTraining, href: "/farmers-training" }, // own section, not the header menu (2026-11-27)
     { label: dict.nav.cropPrices, href: "/crop-prices" }, // a tool, footer only (not the header menu), author 2026-11-25
+    { label: dict.nav.yieldCalculator, href: "/yield-calculator" }, // a tool, like Crop Prices (2026-12-21)
   ];
 
   // Farmer Voices and Video Library are no longer in main nav (folded under
