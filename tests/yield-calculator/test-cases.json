@@ -1,0 +1,1458 @@
+{
+ "note": "Field ids match prototype/crops.js: len, wid, acr, bed, fur, sam, til (units counted), gph (per unit), gkg (grains in 1 kg), mnd, bear, rec. Counts for crops other than wheat are made-up test numbers: never show them on the site. Allow for normal rounding in the last digit.",
+ "cases": [
+  {
+   "crop": "wheat",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 427,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 20000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 124.0,
+    "kgPerAcre": 4960,
+    "tonnesPerHectare": 12.26,
+    "maundsWholeField": 124.0,
+    "kgWholeField": 4960,
+    "unitsPerAcre": 1240008
+   }
+  },
+  {
+   "crop": "rice",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 300,
+     "unit": ""
+    },
+    "gph": {
+     "value": 90,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 40000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 49.0,
+    "kgPerAcre": 1960,
+    "tonnesPerHectare": 4.84,
+    "maundsWholeField": 49.0,
+    "kgWholeField": 1960,
+    "unitsPerAcre": 871200
+   }
+  },
+  {
+   "crop": "barley",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 320,
+     "unit": ""
+    },
+    "gph": {
+     "value": 40,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 22000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 42.2,
+    "kgPerAcre": 1690,
+    "tonnesPerHectare": 4.18,
+    "maundsWholeField": 42.2,
+    "kgWholeField": 1690,
+    "unitsPerAcre": 929280
+   }
+  },
+  {
+   "crop": "maize",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 9,
+     "unit": ""
+    },
+    "gph": {
+     "value": 420,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 3300,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 83.2,
+    "kgPerAcre": 3326,
+    "tonnesPerHectare": 8.22,
+    "maundsWholeField": 83.2,
+    "kgWholeField": 3326,
+    "unitsPerAcre": 26136
+   }
+  },
+  {
+   "crop": "sorghum",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 12,
+     "unit": ""
+    },
+    "gph": {
+     "value": 1400,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 35000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 34.8,
+    "kgPerAcre": 1394,
+    "tonnesPerHectare": 3.44,
+    "maundsWholeField": 34.8,
+    "kgWholeField": 1394,
+    "unitsPerAcre": 34848
+   }
+  },
+  {
+   "crop": "millet",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 16,
+     "unit": ""
+    },
+    "gph": {
+     "value": 2000,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 120000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 19.4,
+    "kgPerAcre": 774,
+    "tonnesPerHectare": 1.91,
+    "maundsWholeField": 19.4,
+    "kgWholeField": 774,
+    "unitsPerAcre": 46464
+   }
+  },
+  {
+   "crop": "mustard",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 12,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 1500,
+     "unit": ""
+    },
+    "gph": {
+     "value": 14,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 250000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 18.3,
+    "kgPerAcre": 732,
+    "tonnesPerHectare": 1.81,
+    "maundsWholeField": 18.3,
+    "kgWholeField": 732,
+    "unitsPerAcre": 13068000
+   }
+  },
+  {
+   "crop": "sesame",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 900,
+     "unit": ""
+    },
+    "gph": {
+     "value": 55,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 330000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 10.9,
+    "kgPerAcre": 436,
+    "tonnesPerHectare": 1.08,
+    "maundsWholeField": 10.9,
+    "kgWholeField": 436,
+    "unitsPerAcre": 2613600
+   }
+  },
+  {
+   "crop": "linseed",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 12,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 1300,
+     "unit": ""
+    },
+    "gph": {
+     "value": 8,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 180000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 12.6,
+    "kgPerAcre": 503,
+    "tonnesPerHectare": 1.24,
+    "maundsWholeField": 12.6,
+    "kgWholeField": 503,
+    "unitsPerAcre": 11325600
+   }
+  },
+  {
+   "crop": "sunflower",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 6,
+     "unit": ""
+    },
+    "gph": {
+     "value": 900,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 16000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 24.5,
+    "kgPerAcre": 980,
+    "tonnesPerHectare": 2.42,
+    "maundsWholeField": 24.5,
+    "kgWholeField": 980,
+    "unitsPerAcre": 17424
+   }
+  },
+  {
+   "crop": "moong",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 330,
+     "unit": ""
+    },
+    "gph": {
+     "value": 10,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 27000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 8.9,
+    "kgPerAcre": 355,
+    "tonnesPerHectare": 0.88,
+    "maundsWholeField": 8.9,
+    "kgWholeField": 355,
+    "unitsPerAcre": 958320
+   }
+  },
+  {
+   "crop": "chickpea",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 500,
+     "unit": ""
+    },
+    "gph": {
+     "value": 1.5,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 5500,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 9.9,
+    "kgPerAcre": 396,
+    "tonnesPerHectare": 0.98,
+    "maundsWholeField": 9.9,
+    "kgWholeField": 396,
+    "unitsPerAcre": 1452000
+   }
+  },
+  {
+   "crop": "cotton",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 130,
+     "unit": ""
+    },
+    "gph": {
+     "value": 3.2,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 30.2,
+    "kgPerAcre": 1208,
+    "tonnesPerHectare": 2.99,
+    "maundsWholeField": 30.2,
+    "kgWholeField": 1208,
+    "unitsPerAcre": 377520
+   }
+  },
+  {
+   "crop": "potato",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 8,
+     "unit": ""
+    },
+    "gph": {
+     "value": 450,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 261.4,
+    "kgPerAcre": 10454,
+    "tonnesPerHectare": 25.83,
+    "maundsWholeField": 261.4,
+    "kgWholeField": 10454,
+    "unitsPerAcre": 23232
+   }
+  },
+  {
+   "crop": "sugarcane",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 14,
+     "unit": ""
+    },
+    "gph": {
+     "value": 800,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 813.1,
+    "kgPerAcre": 32525,
+    "tonnesPerHectare": 80.37,
+    "maundsWholeField": 813.1,
+    "kgWholeField": 32525,
+    "unitsPerAcre": 40656
+   }
+  },
+  {
+   "crop": "onion",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 60,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 348.5,
+    "kgPerAcre": 13939,
+    "tonnesPerHectare": 34.44,
+    "maundsWholeField": 348.5,
+    "kgWholeField": 13939,
+    "unitsPerAcre": 174240
+   }
+  },
+  {
+   "crop": "fruit-veg",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 6,
+     "unit": ""
+    },
+    "gph": {
+     "value": 1500,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 653.4,
+    "kgPerAcre": 26136,
+    "tonnesPerHectare": 64.58,
+    "maundsWholeField": 653.4,
+    "kgWholeField": 26136,
+    "unitsPerAcre": 17424
+   }
+  },
+  {
+   "crop": "custom-grains",
+   "mode": "grains",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 200,
+     "unit": ""
+    },
+    "gph": {
+     "value": 40,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 20000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 29.0,
+    "kgPerAcre": 1162,
+    "tonnesPerHectare": 2.87,
+    "maundsWholeField": 29.0,
+    "kgWholeField": 1162,
+    "unitsPerAcre": 580800
+   }
+  },
+  {
+   "crop": "custom-weight",
+   "mode": "weight",
+   "case": "default units",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 8,
+     "unit": ""
+    },
+    "gph": {
+     "value": 500,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 290.4,
+    "kgPerAcre": 11616,
+    "tonnesPerHectare": 28.7,
+    "maundsWholeField": 290.4,
+    "kgWholeField": 11616,
+    "unitsPerAcre": 23232
+   }
+  },
+  {
+   "crop": "wheat",
+   "mode": "grains",
+   "case": "feet and metres mixed",
+   "input": {
+    "len": {
+     "value": 60,
+     "unit": "metres"
+    },
+    "wid": {
+     "value": 300,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 3.5,
+     "unit": "feet"
+    },
+    "fur": {
+     "value": 45,
+     "unit": "cm"
+    },
+    "sam": {
+     "value": 3,
+     "unit": "feet"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 427,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 20000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 59055,
+    "acres": 1.36,
+    "maundsPerAcre": 124.6,
+    "kgPerAcre": 4984,
+    "tonnesPerHectare": 12.31,
+    "maundsWholeField": 168.9,
+    "kgWholeField": 6756,
+    "unitsPerAcre": 1245894
+   }
+  },
+  {
+   "crop": "wheat",
+   "mode": "grains",
+   "case": "kanal",
+   "input": {
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 427,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 20000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    },
+    "acr": {
+     "value": 12,
+     "unit": "kanal"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 65340,
+    "acres": 1.5,
+    "maundsPerAcre": 124.0,
+    "kgPerAcre": 4960,
+    "tonnesPerHectare": 12.26,
+    "maundsWholeField": 186.0,
+    "kgWholeField": 7440,
+    "unitsPerAcre": 1240008
+   }
+  },
+  {
+   "crop": "wheat",
+   "mode": "grains",
+   "case": "marla",
+   "input": {
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 427,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 20000,
+     "unit": "grains / kg"
+    },
+    "bear": {
+     "value": 100,
+     "unit": "%"
+    },
+    "acr": {
+     "value": 240,
+     "unit": "marla"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 65340,
+    "acres": 1.5,
+    "maundsPerAcre": 124.0,
+    "kgPerAcre": 4960,
+    "tonnesPerHectare": 12.26,
+    "maundsWholeField": 186.0,
+    "kgWholeField": 7440,
+    "unitsPerAcre": 1240008
+   }
+  },
+  {
+   "crop": "wheat",
+   "mode": "grains",
+   "case": "1,000-grain weight, losses, old maund",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 37.3242,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 93,
+     "unit": "%"
+    },
+    "til": {
+     "value": 427,
+     "unit": ""
+    },
+    "gph": {
+     "value": 80,
+     "unit": "grains"
+    },
+    "gkg": {
+     "value": 45,
+     "unit": "g / 1,000 grains"
+    },
+    "bear": {
+     "value": 88,
+     "unit": "%"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 97.9,
+    "kgPerAcre": 3653,
+    "tonnesPerHectare": 9.03,
+    "maundsWholeField": 97.9,
+    "kgWholeField": 3653,
+    "unitsPerAcre": 1240008
+   }
+  },
+  {
+   "crop": "sugarcane",
+   "mode": "weight",
+   "case": "weight in kg",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 18,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 90,
+     "unit": "%"
+    },
+    "til": {
+     "value": 14,
+     "unit": ""
+    },
+    "gph": {
+     "value": 0.8,
+     "unit": "kg"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 731.8,
+    "kgPerAcre": 29272,
+    "tonnesPerHectare": 72.33,
+    "maundsWholeField": 731.8,
+    "kgWholeField": 29272,
+    "unitsPerAcre": 40656
+   }
+  },
+  {
+   "crop": "cotton",
+   "mode": "weight",
+   "case": "flat field, no furrow",
+   "input": {
+    "len": {
+     "value": 198,
+     "unit": "feet"
+    },
+    "wid": {
+     "value": 220,
+     "unit": "feet"
+    },
+    "bed": {
+     "value": 42,
+     "unit": "inches"
+    },
+    "fur": {
+     "value": 0,
+     "unit": "inches"
+    },
+    "sam": {
+     "value": 36,
+     "unit": "inches"
+    },
+    "mnd": {
+     "value": 40,
+     "unit": "kg"
+    },
+    "rec": {
+     "value": 100,
+     "unit": "%"
+    },
+    "til": {
+     "value": 130,
+     "unit": ""
+    },
+    "gph": {
+     "value": 3.2,
+     "unit": "grams"
+    }
+   },
+   "expected": {
+    "fieldSqFt": 43560,
+    "acres": 1.0,
+    "maundsPerAcre": 43.1,
+    "kgPerAcre": 1726,
+    "tonnesPerHectare": 4.26,
+    "maundsWholeField": 43.1,
+    "kgWholeField": 1726,
+    "unitsPerAcre": 539314
+   }
+  }
+ ]
+}
