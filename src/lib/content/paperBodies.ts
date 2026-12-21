@@ -20554,9 +20554,9 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
   // BEGIN tractor-traction-from-engine-to-soil
   "tractor-traction-from-engine-to-soil": [
     { type: "pullParagraph", text: "The engine decides how fast the tractor can work. The weight on the driving wheels decides how hard it can pull. The tyre decides where that weight lands, on the furrow floor or on the bed." },
-    { type: "imageGroup", files: ["kp250-img-01.jpg"] },
+    { type: "imageGroup", files: ["kp250-img-01-v2.jpg"] },
     { type: "caption", text: "Figure 1. Traction in one picture: pull comes from the weight on the wheels and the grip of the soil. Heavy pulling is done once, during conversion; after that a light row-crop tractor on narrow tyres sows and harvests from the furrows, and the bed is never pressed." },
-    { type: "imageGroup", files: ["kp250-img-02.jpg"] },
+    { type: "imageGroup", files: ["kp250-img-02-v2.jpg"] },
     { type: "caption", text: "Figure 2. A narrow row-crop tyre marked 230/95R44: 230 mm (about 9 in.) wide on a 44-inch rim. Fitted on the rear axle, a set like this turns an ordinary tractor into a row-crop tractor whose tyres run inside the furrows. (Video: Khalid Javed Tyre, Okara, Pakistan.)" },
     { type: "heading", text: "1. Where the Power Goes: From the Engine to the Soil" },
     { type: "paragraph", runs: [{ text: "A tractor engine makes its power by turning its crankshaft fast, about 1,800 to 2,200 revolutions per minute (rpm) at full working speed, with a moderate twisting force called torque. A rear wheel, at field speed, turns only about 15 to 35 times a minute. Everything between the engine and the wheel exists to change fast turning with little force into slow turning with great force. Power is the product of the two: when the speed is divided, the force is multiplied by the same number, less a small loss to friction." }] },
