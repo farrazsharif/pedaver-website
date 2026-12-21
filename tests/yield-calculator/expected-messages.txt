@@ -1,0 +1,91 @@
+=== 1. Wheat, starting values ===
+🌾 *WHEAT YIELD ESTIMATE*
+_PQNK Crop Calculator, Pedaver_
+
+📊 *Yield per acre*
+*124.0 maunds* of grain
+4,960 kg per acre
+12.26 tonnes per hectare
+
+🚜 *Whole field (1 acre)*
+*124.0 maunds*
+4,960 kg
+
+📏 *Field and beds*
+• Field: 198 feet × 220 feet
+• Bed top: 42 inches
+• Furrow: 18 inches
+
+🔎 *Sample count*
+• Sample length: 36 inches
+• Tillers counted: 427
+• Filled grains per head: 80
+• Grains in 1 kg: 20,000
+• Tillers per acre: 1,240,008
+
+⚖️ *Allowances*
+• Tillers that bear: 100%
+• Harvest recovery: 100%
+• 1 maund: 40 kg
+
+⚠️ _Theoretical yield with no losses. The real harvest is usually lower._
+
+=== 2. Wheat, bed width changed to 30 inches without a new count ===
+🌾 *WHEAT YIELD ESTIMATE*
+_PQNK Crop Calculator, Pedaver_
+
+📊 *Yield per acre*
+*155.0 maunds* of grain
+6,200 kg per acre
+15.32 tonnes per hectare
+
+🚜 *Whole field (1 acre)*
+*155.0 maunds*
+6,200 kg
+
+📏 *Field and beds*
+• Field: 198 feet × 220 feet
+• Bed top: 30 inches
+• Furrow: 18 inches
+
+🔎 *Sample count*
+• Sample length: 36 inches
+• Tillers counted: 427
+• Filled grains per head: 80
+• Grains in 1 kg: 20,000
+• Tillers per acre: 1,550,010
+
+⚖️ *Allowances*
+• Tillers that bear: 100%
+• Harvest recovery: 100%
+• 1 maund: 40 kg
+
+⚠️ _The sample size was changed after counting, so this figure may be wrong._
+
+=== 3. Cotton, 130 bolls, 3.2 grams, 90% recovered ===
+🌿 *COTTON YIELD ESTIMATE*
+_PQNK Crop Calculator, Pedaver_
+
+📊 *Yield per acre*
+*27.2 maunds* of seed cotton (phutti)
+1,087 kg per acre
+2.69 tonnes per hectare
+
+🚜 *Whole field (1 acre)*
+*27.2 maunds*
+1,087 kg
+
+📏 *Field and beds*
+• Field: 198 feet × 220 feet
+• Bed top: 42 inches
+• Furrow: 18 inches
+
+🔎 *Sample count*
+• Sample length: 36 inches
+• Open bolls counted: 130
+• Seed cotton per boll: 3.2 grams
+• Open bolls per acre: 377,520
+
+⚖️ *Allowances*
+• Harvest recovery: 90%
+• 1 maund: 40 kg

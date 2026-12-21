@@ -17,6 +17,7 @@ const en = {
     books: "PQNK Books",
     cropPrices: "Crop Prices",
     yieldCalculator: "Crop Yield Calculator",
+    cropCalculator: "Crop Calculator",
     farmersTraining: "Farmers Training",
     ask: "Ask PQNK",
     advisory: "Farmer Advisory",

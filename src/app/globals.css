@@ -72,3 +72,13 @@ body {
 /* Shown only on Google's translated copy of a page (html[data-translated] is set by the early script in layout.tsx). */
 .translated-only { display: none; }
 html[data-translated] .translated-only { display: block; }
+
+/* Crop Yield Calculator, 3D picture (src/components/yield/field3dEngine.ts): handles and labels are plain DOM
+   placed by the engine, so they stay sharp, touchable and keyboard friendly. */
+.yc-stage.grab { cursor: grabbing; }
+.yc-dims path { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; filter: drop-shadow(0 1px 1px #0007); }
+.yc-pill { position: absolute; left: 0; top: 0; white-space: nowrap; background: #faf7f0; color: #1e3722; font-weight: 700; font-size: 15px; line-height: 1; padding: 7px 11px; border-radius: 8px; box-shadow: 0 1px 4px #0004; font-variant-numeric: tabular-nums; }
+.yc-knob { position: absolute; left: 0; top: 0; z-index: 2; width: 44px; height: 44px; padding: 9px; border-radius: 50%; border: 3px solid #fff; background: #a1612d; color: #fff; box-shadow: 0 2px 8px #0006; pointer-events: auto; touch-action: none; cursor: grab; }
+.yc-knob:hover, .yc-knob.on { background: #7d4619; }
+.yc-knob svg { width: 100%; height: 100%; display: block; }
+.yc-knob:focus-visible { outline: 3px solid #e0a868; outline-offset: 2px; }

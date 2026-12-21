@@ -9,7 +9,8 @@ export const metadata = buildMetadata({
   path: "/yield-calculator",
 });
 
-// A tool, like Crop Prices (author 2026-11-25 rule): homepage button, footer, Resources and Ask PQNK, never the header menu.
+// A tool linked from the homepage button, footer, Resources and Ask PQNK, and (author's handoff, 2026-12-21) the
+// main menu as "Crop Calculator".
 // Built 2026-12-21 from the author's wheat sheet (PQNK_Wheat_Yield_Calculator.xlsx), widened to all crops.
 export default function YieldCalculatorPage() {
   return (
