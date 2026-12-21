@@ -19114,5 +19114,92 @@
 "why":"how tyre pressure and axle weight press the soil, and why the bed must never be driven on"
 }
 ]
+},
+{
+"slug":"taro-arvi-satoimo-under-pqnk",
+"primarySubject":"Taro (Colocasia esculenta; arvi, satoimo, dasheen, eddoe): its food value compared with potato, a growers' factsheet, and how to grow it on permanent mulched PQNK beds without tillage, earthing up, fertiliser or spray, lifting the corms from under the mulch",
+"questionsAnswered":[
+"What is the nutritional value of taro (arvi)?",
+"Is taro healthier than potato?",
+"Can taro leaves be eaten?",
+"Why must taro never be eaten raw?",
+"How do I grow taro without ploughing or earthing up?",
+"What spacing and seed rate should I use for taro on a 42-inch bed?",
+"Does taro need fertiliser or spraying under PQNK?",
+"How do I harvest taro from under the mulch?",
+"Can taro grow in shade or in orchard alleys?"
+],
+"keywords":[
+"taro",
+"arvi",
+"satoimo",
+"colocasia",
+"dasheen",
+"eddoe",
+"cormels",
+"arvi ke patte",
+"patra",
+"resistant starch",
+"potassium",
+"calcium oxalate",
+"mulch planting",
+"no earthing up",
+"orchard alley crop",
+"kitchen garden"
+],
+"geography":"Universal",
+"crops":[
+"Taro"
+],
+"fieldProblems":[
+"High Input / Production Cost",
+"Tillage Damage to Soil Biology / Structure",
+"Bare / Exposed Soil",
+"Declining Nutrient Density in Food"
+],
+"problemFamily":[
+"Yield & Produce Quality",
+"Plant Growth & Nutrition",
+"Harvest & Post-Harvest"
+],
+"fieldPractices":[
+"Surface Mulching (General)",
+"Permanent Raised Bed Formation",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input",
+"Harvest Timing / Selective Harvest",
+"Agroforestry / Windbreaks"
+],
+"machineryTools":[],
+"climateType":[
+"Tropical",
+"Monsoon / High Rainfall"
+],
+"scientificDomains":[
+"Plants",
+"Nutrition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Planting",
+"Vegetative Growth",
+"Harvest"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/nutrition",
+"why":"what taro corms and leaves give at the table, and why food grown in living soil keeps its full value"
+},
+{
+"page":"/science/soil",
+"why":"how a soft, mulched, never-tilled bed lets corms form at the surface without earthing up"
+}
+]
 }
 ]

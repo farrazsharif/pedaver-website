@@ -6636,6 +6636,32 @@ export const papers: Paper[] = [
       "After conversion a PQNK field needs only two passes a crop, each under 35 HP, by a light row-crop tractor whose tyres stay in the furrows.",
     ],
   },
+  {
+    slug: "taro-arvi-satoimo-under-pqnk",
+    kpNumber: 249,
+    libraryDate: "2026-12-21",
+    category: "Crop-Specific Guides",
+    title: "Taro (Arvi, Satoimo) under PQNK: Nutrition, Factsheet and Growing It on Permanent Mulched Beds",
+    summary:
+      "Taro, arvi in South Asia and satoimo in Japan, is one of the oldest food crops in the world, with more fibre and potassium than potato and leaves rich in vitamins. This paper gives its food value, a factsheet for growers, and the PQNK way to grow it: cormels placed on the bed top under thick mulch, more mulch instead of earthing up, no fertiliser and no spray, and the crop lifted from under the mulch.",
+    publishedDate: "2026-12-21",
+    pdfPath: "/papers/taro-arvi-satoimo-under-pqnk.pdf",
+    abstract: [
+      "Taro (Colocasia esculenta) is a starchy corm grown across Asia, Africa, the Pacific and the Caribbean, and eaten daily in Japan as satoimo and across Pakistan and India as arvi. Its corm gives about twice the fibre and more potassium than potato, with almost no fat, and its leaves, once cooked, are rich in vitamin C, vitamin A and folate.",
+      "In conventional ACI (Ancient Conventional Industrial) farming it is a heavy crop to grow: the field is ploughed, the corms are planted deep, soil is pulled up around the plants two or three times, fertiliser is added, and the crop is watered often because bare soil dries quickly. Taro’s natural home is the moist, shaded, leaf-covered floor of a tropical forest edge, and a permanent PQNK bed recreates that home.",
+      "Under PQNK the seed corms are placed on the bed top and covered with thick mulch; more mulch is added instead of earthing up; the soil is never tilled; no fertiliser, herbicide or pesticide is used on a mature farm; and at harvest the corms are lifted from under the mulch. Taro also tolerates shade, so it fits the alleys between orchard trees. This paper gives its food value, a growers’ factsheet and a PQNK growing protocol.",
+    ],
+    keyTakeaways: [
+      "Taro is arvi in Pakistan and North India, satoimo in Japan and kalo in Hawaii: one of the oldest food crops in the world.",
+      "Per 100 g, the taro corm has about twice the fibre of potato and about 590 mg of potassium; cooked leaves are rich in vitamins A and C and folate.",
+      "Never eat taro raw: calcium oxalate needles in all parts are made safe only by thorough cooking.",
+      "Taro evolved on the moist, shaded, leaf-covered forest floor, and a permanent mulched PQNK bed recreates that home.",
+      "Plant small cormels on the bed top under 4 to 6 in. of mulch, 3 lines 12 in. apart on the 42-inch bed.",
+      "Add mulch instead of earthing up; no fertiliser, no herbicide and no spray on a mature PQNK farm.",
+      "Lift the crop from under the mulch, a little at a time if needed; leaves and stalks go back on the bed as mulch.",
+      "Taro tolerates shade, so it suits orchard alleys and the PQNK kitchen garden.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
