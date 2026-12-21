@@ -6615,10 +6615,10 @@ export const papers: Paper[] = [
     summary:
       "A tractor does not pull with its engine but with the grip of its tyres on the soil, and that grip comes from the weight on the driving wheels. This paper follows the power from the engine through the gearbox to the tyre and the soil, in plain numbers, and shows why heavy pulling is done once during conversion while a mature PQNK farm needs only a light row-crop tractor on narrow tyres that stay inside the furrows.",
     publishedDate: "2026-12-21",
-    pdfPath: "/papers/tractor-traction-from-engine-to-soil.pdf",
+    pdfPath: "/papers/tractor-traction-from-engine-to-soil.pdf?v=2",
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-urdu.pdf", lang: "ur" },
-      { label: "Read in Hindi (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-hindi.pdf", lang: "hi" },
+      { label: "Read in Urdu (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-urdu.pdf?v=2", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-hindi.pdf?v=2", lang: "hi" },
     ],
     abstract: [
       "Farmers often judge a tractor by its horsepower. But horsepower only decides how much work can be done in an hour. The pull a tractor can give is set by the weight carried on its driving wheels and the grip between the tyre and the soil. The gearbox, the differential and the final drive turn the engine’s fast, light turning into slow, forceful wheel turns; where that force is more than the soil can hold, the wheels slip and the power is lost.",
