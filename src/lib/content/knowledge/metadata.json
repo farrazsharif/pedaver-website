@@ -19025,5 +19025,94 @@
 "why":"why food grown in living soil with nothing sprayed on it is the best food a family can eat"
 }
 ]
+},
+{
+"slug":"tractor-traction-from-engine-to-soil",
+"primarySubject":"Tractor traction explained for farmers: how power passes from the engine through the gearbox, differential and final drive to the tyre and the soil; gear ratios, engine rpm and forward speed; weight and grip; tyre size, footprint and weight per square inch; wheel slip; ballast and water-filled tyres; front weights for heavy rear implements; and why a mature PQNK farm needs only a light row-crop tractor on narrow tyres for two passes a crop",
+"questionsAnswered":[
+"How is power transferred from a tractor engine to the wheels and the soil?",
+"Why does my tractor's wheel slip when the engine still has power?",
+"Does a bigger horsepower tractor pull more?",
+"How do gear ratios and engine rpm set my forward speed?",
+"How much weight does a tractor tyre put on each square inch of soil?",
+"Which tyre width keeps my tractor inside the furrows without pressing the beds?",
+"What does ballast mean and how do I fill tractor tyres with water?",
+"Why does the front of my tractor lift with the SIPP and mulcher, and how much front weight do I need?",
+"How should I set engine speed and gear when the SIPP works with the mulcher?",
+"What tractor do I need after converting to PQNK?"
+],
+"keywords":[
+"tractor traction",
+"wheel slip",
+"gear ratio",
+"engine rpm",
+"torque",
+"forward speed",
+"tyre size",
+"tyre footprint",
+"ground pressure",
+"ballast",
+"water ballast",
+"front weights",
+"row-crop tractor",
+"pull tractor",
+"narrow tyres",
+"wheel track",
+"PTO speed",
+"controlled traffic"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"Soil Compaction (General)",
+"Hardpan",
+"Poor Water Infiltration",
+"High Input / Production Cost"
+],
+"problemFamily":[
+"Machinery & Field Operations",
+"Soil & Roots",
+"Transition / Conversion"
+],
+"fieldPractices":[
+"Controlled Traffic (Furrow-Confined)",
+"Precision Seed Placement (SIPP/VIPP-style)",
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"No-Till / Minimal-Disturbance Planting"
+],
+"machineryTools":[
+"Tractor (generic, by HP class)",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)",
+"Mulcher & Bed Renovator (PQNK machine)",
+"Subsoiler / Hardpan Breaker",
+"Raised Bed Shaper (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Production Architecture",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance"
+],
+"productionStages":[
+"Planting",
+"Harvest",
+"Transition/Conversion"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/production-architecture",
+"why":"permanent beds and furrows: the bed belongs to the roots, the furrow to the wheels"
+},
+{
+"page":"/science/soil",
+"why":"how tyre pressure and axle weight press the soil, and why the bed must never be driven on"
+}
+]
 }
 ]

@@ -6606,6 +6606,32 @@ export const papers: Paper[] = [
       "Food freedom begins in the soil: a field that needs nothing from outside cannot be made scarce from outside.",
     ],
   },
+  {
+    slug: "tractor-traction-from-engine-to-soil",
+    kpNumber: 250,
+    libraryDate: "2026-12-21",
+    category: "Plant Physiology & Production Systems",
+    title: "Tractor Traction in the Field: From the Engine to the Soil, and Why a PQNK Farm Needs Only a Light Row-Crop Tractor",
+    summary:
+      "A tractor does not pull with its engine but with the grip of its tyres on the soil, and that grip comes from the weight on the driving wheels. This paper follows the power from the engine through the gearbox to the tyre and the soil, in plain numbers, and shows why heavy pulling is done once during conversion while a mature PQNK farm needs only a light row-crop tractor on narrow tyres that stay inside the furrows.",
+    publishedDate: "2026-12-21",
+    pdfPath: "/papers/tractor-traction-from-engine-to-soil.pdf",
+    abstract: [
+      "Farmers often judge a tractor by its horsepower. But horsepower only decides how much work can be done in an hour. The pull a tractor can give is set by the weight carried on its driving wheels and the grip between the tyre and the soil. The gearbox, the differential and the final drive turn the engine’s fast, light turning into slow, forceful wheel turns; where that force is more than the soil can hold, the wheels slip and the power is lost.",
+      "This paper follows that chain with worked numbers: gear ratios, engine speed and forward speed, the grip of the soil, how to read a tyre size, how to estimate a tyre’s footprint and the weight it puts on each square inch, how far each tyre width presses up the side of a PQNK bed, how to check wheel slip, what ballast means and how to fill a tyre with water no more than two thirds full, and why a heavy rear implement such as the SIPP with the mulcher needs front weights for steering.",
+      "Heavy pulling, with the subsoiler and the bed shaper, is done once, during conversion from ACI (Ancient Conventional Industrial) farming, with a ballasted pull tractor. After conversion a PQNK field needs only two passes a crop, sowing with SIPP or VIPP and harvesting with the bed reaper, each under 35 HP: work for a light row-crop tractor on narrow tyres, about 9 to 11 in. wide and about 60 in. apart, that run on the furrow floor and never press the bed.",
+    ],
+    keyTakeaways: [
+      "A tractor pulls with the grip of its tyres on the soil, and that grip comes from the weight on the driving wheels, not from horsepower.",
+      "The gearbox, differential and final drive divide the engine’s speed and multiply its torque; extra force beyond the soil’s grip becomes wheel slip.",
+      "A taller, narrow row-crop tyre makes every gear about one fifth faster; choose one gear lower to keep the same field speed.",
+      "A narrow tyre presses harder on each square inch, but only on the furrow floor; a wide tyre presses the sides of the bed, where water and roots enter.",
+      "Ballast means adding weight for grip: iron weights or water in the rear tyres, never more than two thirds full.",
+      "The SIPP with the mulcher lifts the front of the tractor; about 220 to 440 lb (100 to 200 kg) of front weights restore steering.",
+      "With the SIPP and mulcher, hold the engine at the PTO mark and set forward speed by gear, never by throttle.",
+      "After conversion a PQNK field needs only two passes a crop, each under 35 HP, by a light row-crop tractor whose tyres stay in the furrows.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
