@@ -176,7 +176,7 @@ export function fieldGroups(c: CropPreset): FieldGroup[] {
     ] },
     { title: "Allowances", wide: true, f: [
       ...(G ? [{ id: "bear" as const, label: `${cap(plainUnit(c))} that bear ${c.produce === "paddy" ? "grain" : c.produce}`, unit: "%", v: 100, min: ">=0" as const, pct: true, hint: "100% means every one bears" }] : []),
-      { id: "rec", label: "Crop recovered at harvest", unit: "%", v: 100, min: ">=0", pct: true, hint: "100% means no harvest loss" },
+      { id: "rec", label: "Crop recovered at harvest", unit: "%", v: 70, min: ">=0", pct: true, hint: "100% means no harvest loss" },
     ] },
   ];
 }
