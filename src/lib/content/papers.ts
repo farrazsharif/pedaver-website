@@ -6616,6 +6616,10 @@ export const papers: Paper[] = [
       "A tractor does not pull with its engine but with the grip of its tyres on the soil, and that grip comes from the weight on the driving wheels. This paper follows the power from the engine through the gearbox to the tyre and the soil, in plain numbers, and shows why heavy pulling is done once during conversion while a mature PQNK farm needs only a light row-crop tractor on narrow tyres that stay inside the furrows.",
     publishedDate: "2026-12-21",
     pdfPath: "/papers/tractor-traction-from-engine-to-soil.pdf",
+    translationPdfs: [
+      { label: "Read in Urdu (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-urdu.pdf", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-hindi.pdf", lang: "hi" },
+    ],
     abstract: [
       "Farmers often judge a tractor by its horsepower. But horsepower only decides how much work can be done in an hour. The pull a tractor can give is set by the weight carried on its driving wheels and the grip between the tyre and the soil. The gearbox, the differential and the final drive turn the engine’s fast, light turning into slow, forceful wheel turns; where that force is more than the soil can hold, the wheels slip and the power is lost.",
       "This paper follows that chain with worked numbers: gear ratios, engine speed and forward speed, the grip of the soil, how to read a tyre size, how to estimate a tyre’s footprint and the weight it puts on each square inch, how far each tyre width presses up the side of a PQNK bed, how to check wheel slip, what ballast means and how to fill a tyre with water no more than two thirds full, and why a heavy rear implement such as the SIPP with the mulcher needs front weights for steering.",
