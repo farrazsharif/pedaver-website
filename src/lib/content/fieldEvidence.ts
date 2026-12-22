@@ -1535,6 +1535,25 @@ export const fieldEvidence: FieldEvidence[] = [
     translationPdf: "/field-evidence/ke-097-farmer-response-urdu-and-english.pdf",
     tags: ["farmer testimony", "farmer response", "training lecture", "Concept of PQNK", "soil that never dies", "living soil", "farmer prosperity", "water saving", "no fertiliser", "no chemicals", "middleman", "food quality", "barren land", "exports", "Iqbal", "poetry", "Urdu"],
   },
+  {
+    feNumber: 98,
+    title: "Why the Area under Wheat Is Falling: A Crop Grown on Too Much Water and Too Many Inputs",
+    evidenceTypes: ["Q&A", "Advisory"],
+    cropOrTopic: "The fall in India's wheat area in December 2026, and how PQNK lowers what the wheat crop demands",
+    year: 2026,
+    date: "2026-12-22",
+    summary:
+      "A writer preparing an article remarked that every day brings news of a drop in the area under one crop or another. The latest is wheat in India. Reuters reported on 22 December 2026 that wheat had been sown on 69.7 million acres (28.2 million hectares) by 18 December, 6.7 percent less than a year earlier, and that the season is heading for the steepest fall in 26 years. The report gives the reasons as poor soil moisture after a weak monsoon, low reservoirs and fear of a warm winter, with farmers moving to rapeseed and potatoes; rapeseed has reached a record area. Asif Sharif's answer: the area is falling under crops that demand the most inputs, because the cost of those inputs keeps rising. As conventionally grown, wheat needs water, fertiliser, pesticide, diesel and repeated ploughing every season. Water is the first of these inputs, and when it is short or costly the farmer moves to a crop that needs less. The farmer is leaving the way wheat is grown, not wheat itself. In PQNK the demand itself is lowered. The hardpan is broken once with a subsoiler, so rain goes deep into the soil; the raised beds are permanent and never ploughed again; and crop residue stays on top as mulch, so moisture stays in. In PQNK field comparisons wheat used 81 percent less irrigation water than under flood irrigation, and as the soil comes back to life the farmer stops buying fertiliser and pesticide. The farmer can then choose a crop by its market price, and a dry year no longer decides it. The photograph shows wheat on PQNK raised beds.",
+    clippingImage: "/images/wheat-field.jpg",
+    transcriptPdfsLabel: "Read more:",
+    transcriptPdfs: [
+      { label: "KP-192, The Purchased-Input Treadmill", href: "/papers/the-purchased-input-treadmill/", lang: "en" },
+      { label: "KP-193, The Global Wheat Crisis Is a Warning", href: "/papers/the-global-wheat-crisis-is-a-warning/", lang: "en" },
+    ],
+    relatedKpSlug: "the-purchased-input-treadmill",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "wheat area", "India", "input cost", "cost of production", "water shortage", "soil moisture", "El Niño", "rapeseed", "oilseeds", "irrigation water", "hardpan", "raised beds", "mulch", "food security", "advisory", "Q&A"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
