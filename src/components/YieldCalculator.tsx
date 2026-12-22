@@ -404,7 +404,7 @@ export default function YieldCalculator() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-5 px-4 pb-6 pt-8 sm:px-6">
           <div className="min-w-0 flex-[1_1_380px]">
             <h1 className="text-[clamp(32px,4.4vw,42px)] font-extrabold leading-tight text-primary-dark">Crop Yield Calculator</h1>
-            <p className="mt-2 max-w-[44em] text-lg text-ink-soft">Count the {plain} in one small sample, or plan by rows and plant spacing, and estimate the yield for every acre.</p>
+            <p className="mt-2 max-w-[44em] text-lg text-ink-soft">Count the {plain} in one small sample to estimate your yield, or find how many plants fit in one acre.</p>
           </div>
           <div className="w-full min-w-0 md:w-auto md:flex-[0_1_372px]">
             <label htmlFor="yc-crop" className="mb-1.5 block text-[15px] font-semibold text-primary-dark">Choose your crop</label>
@@ -456,11 +456,21 @@ export default function YieldCalculator() {
             <p className="mx-0.5 mt-2 text-sm text-ink-soft">{note}</p>
 
             {/* how to start: a count from the field, or the author's plants-per-acre sheet (2026-12-22) */}
-            <div className="mt-5 flex gap-1 rounded-xl bg-[#e9ebe1] p-1" role="group" aria-label="How to estimate the yield">
-              {[{ v: false, l: "Count a sample", s: "crop standing in the field" }, { v: true, l: "Plan by plant spacing", s: "plants per acre and potential yield" }].map((o) => (
+            <h2 id="yc-which" className="mt-7 text-xl font-bold text-primary-dark">Which calculator do you need?</h2>
+            <div className="mt-2.5 grid gap-3 sm:grid-cols-2" role="group" aria-labelledby="yc-which">
+              {[
+                { v: false, l: "Yield calculator", s: "My crop is growing. How much will I harvest?" },
+                { v: true, l: "Plants per acre calculator", s: "How many plants fit in one acre, and what can they yield?" },
+              ].map((o) => (
                 <button key={o.l} type="button" aria-pressed={plan === o.v} onClick={() => choosePlan(o.v)}
-                  className={`min-h-14 flex-1 rounded-lg px-2 py-1.5 text-base font-semibold leading-tight ${plan === o.v ? "bg-card text-primary-dark shadow" : "text-ink-soft"}`}>
-                  {o.l}<small className="mt-0.5 block text-[13.5px] font-medium text-ink-soft">{o.s}</small>
+                  className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left transition ${plan === o.v ? "border-primary bg-primary text-white" : "border-primary bg-card text-primary-dark hover:bg-[#e9ebe1]"}`}>
+                  <span aria-hidden="true" className={`mt-1 grid h-5 w-5 flex-none place-items-center rounded-full border-2 ${plan === o.v ? "border-white" : "border-primary"}`}>
+                    {plan === o.v && <span className="h-2.5 w-2.5 rounded-full bg-white" />}
+                  </span>
+                  <span>
+                    <span className="block text-lg font-bold leading-snug">{o.l}</span>
+                    <span className={`mt-0.5 block text-[15px] leading-snug ${plan === o.v ? "text-white/90" : "text-ink-soft"}`}>{o.s}</span>
+                  </span>
                 </button>
               ))}
             </div>
