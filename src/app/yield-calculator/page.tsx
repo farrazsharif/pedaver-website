@@ -3,9 +3,9 @@ import YieldCalculator from "@/components/YieldCalculator";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Crop Yield Calculator: Estimate Your Yield Before Harvest",
+  title: "Crop Yield and Plants per Acre Calculator",
   description:
-    "Estimate the yield of wheat, rice, maize, cotton, potato, sugarcane and any other crop from a simple count across the bed: per acre, for the whole field, in kg, maunds and tonnes per hectare.",
+    "Estimate the yield of wheat, rice, maize, cotton, potato, sugarcane and any other crop from a simple count across the bed: per acre, for the whole field, in kg, maunds and tonnes per hectare. Or find how many plants fit in one acre from the rows on the bed and the plant to plant distance.",
   path: "/yield-calculator",
 });
 

@@ -401,12 +401,29 @@ export default function YieldCalculator() {
     <div>
       {/* page head with the crop choice */}
       <section className="border-b border-border bg-[#e9ebe1]">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-5 px-4 pb-6 pt-8 sm:px-6">
-          <div className="min-w-0 flex-[1_1_380px]">
-            <h1 className="text-[clamp(32px,4.4vw,42px)] font-extrabold leading-tight text-primary-dark">Crop Yield Calculator</h1>
-            <p className="mt-2 max-w-[44em] text-lg text-ink-soft">Count the {plain} in one small sample to estimate your yield, or find how many plants fit in one acre.</p>
-          </div>
-          <div className="w-full min-w-0 md:w-auto md:flex-[0_1_372px]">
+        <div className="mx-auto max-w-6xl px-4 pb-6 pt-8 sm:px-6">
+          <h1 className="text-[clamp(30px,4.2vw,42px)] font-extrabold leading-tight text-primary-dark">Crop Yield and Plants per Acre Calculator</h1>
+          <p id="yc-which" className="mt-2 text-lg text-ink-soft">Choose what you want to find out:</p>
+          {/* the two calculators: a count from the field, or the author's plants-per-acre sheet (2026-12-22) */}
+          <div className="mt-3.5 grid items-end gap-x-7 gap-y-5 min-[941px]:grid-cols-[minmax(0,1fr)_372px]">
+            <div className="grid min-w-0 gap-3 sm:grid-cols-2" role="group" aria-labelledby="yc-which">
+              {[
+                { v: false, l: "Yield calculator", s: "My crop is growing. How much will I harvest?" },
+                { v: true, l: "Plants per acre calculator", s: "How many plants fit in one acre, and what can they yield?" },
+              ].map((o) => (
+                <button key={o.l} type="button" aria-pressed={plan === o.v} onClick={() => choosePlan(o.v)}
+                  className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left transition ${plan === o.v ? "border-primary bg-primary text-white" : "border-primary bg-card text-primary-dark hover:bg-[#e9ebe1]"}`}>
+                  <span aria-hidden="true" className={`mt-1 grid h-5 w-5 flex-none place-items-center rounded-full border-2 ${plan === o.v ? "border-white" : "border-primary"}`}>
+                    {plan === o.v && <span className="h-2.5 w-2.5 rounded-full bg-white" />}
+                  </span>
+                  <span>
+                    <span className="block text-lg font-bold leading-snug">{o.l}</span>
+                    <span className={`mt-0.5 block text-[15px] leading-snug ${plan === o.v ? "text-white/90" : "text-ink-soft"}`}>{o.s}</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          <div className="w-full min-w-0">
             <label htmlFor="yc-crop" className="mb-1.5 block text-[15px] font-semibold text-primary-dark">Choose your crop</label>
             <div className="relative">
               <select id="yc-crop" value={cropKey} onChange={(e) => chooseCrop(e.target.value)}
@@ -419,6 +436,7 @@ export default function YieldCalculator() {
               </select>
               <svg className="pointer-events-none absolute right-4 top-[17px] w-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7" /></svg>
             </div>
+          </div>
           </div>
         </div>
       </section>
@@ -454,26 +472,6 @@ export default function YieldCalculator() {
               <span>Total field area:</span> {sqLine} <span>({fmtNum(sqft / 43560, 2)} {fmtNum(sqft / 43560, 2) === "1.00" ? "acre" : "acres"})</span>
             </p>
             <p className="mx-0.5 mt-2 text-sm text-ink-soft">{note}</p>
-
-            {/* how to start: a count from the field, or the author's plants-per-acre sheet (2026-12-22) */}
-            <h2 id="yc-which" className="mt-7 text-xl font-bold text-primary-dark">Which calculator do you need?</h2>
-            <div className="mt-2.5 grid gap-3 sm:grid-cols-2" role="group" aria-labelledby="yc-which">
-              {[
-                { v: false, l: "Yield calculator", s: "My crop is growing. How much will I harvest?" },
-                { v: true, l: "Plants per acre calculator", s: "How many plants fit in one acre, and what can they yield?" },
-              ].map((o) => (
-                <button key={o.l} type="button" aria-pressed={plan === o.v} onClick={() => choosePlan(o.v)}
-                  className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left transition ${plan === o.v ? "border-primary bg-primary text-white" : "border-primary bg-card text-primary-dark hover:bg-[#e9ebe1]"}`}>
-                  <span aria-hidden="true" className={`mt-1 grid h-5 w-5 flex-none place-items-center rounded-full border-2 ${plan === o.v ? "border-white" : "border-primary"}`}>
-                    {plan === o.v && <span className="h-2.5 w-2.5 rounded-full bg-white" />}
-                  </span>
-                  <span>
-                    <span className="block text-lg font-bold leading-snug">{o.l}</span>
-                    <span className={`mt-0.5 block text-[15px] leading-snug ${plan === o.v ? "text-white/90" : "text-ink-soft"}`}>{o.s}</span>
-                  </span>
-                </button>
-              ))}
-            </div>
 
             {/* the boxes */}
             <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2"
