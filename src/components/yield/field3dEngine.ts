@@ -20,6 +20,8 @@ export type EngineApi = {
   acres: boolean;
   /** The count box is empty: the close-up shows an example. */
   blank: boolean;
+  /** Plan by plant spacing: plants stand in rows at this distance (inches). */
+  plan?: { rows: number; gap: number; plants: number };
   /** A base value in the unit chosen beside its box, short form. */
   show: (id: FieldId, n: number) => string;
   /** One drag or arrow-key step, in base units, for the unit chosen (0 = use the line's own). */
@@ -243,8 +245,40 @@ export function createEngine(
           }
         }
       };
-      sow(x1, z0, b, s, plants, true);
-      out.forEach((r) => sow(r[0], r[1], r[2], r[3], Math.round((plants / area) * r[2] * r[3] * sc), false));
+      // plan by plant spacing: every plant at its place in the row, the rows spread evenly over the bed top
+      const P = api.plan;
+      const plant = (x: number, z: number, h: number, inside: boolean) => {
+        const at: [number, number][] = [];
+        const j0 = Math.ceil((z - z0) / P!.gap - 0.5 - 1e-9);
+        for (let j = j0; z0 + (j + 0.5) * P!.gap < z + h - 1e-9 && at.length < 800; j++) for (let i = 0; i < P!.rows; i++) at.push([x + ((i + 0.5) / P!.rows) * b, z0 + (j + 0.5) * P!.gap]);
+        const per = v.til / Math.max(0.01, P!.plants), tint = inside ? 0xffffff : M.out, clump = Math.min(2.6, P!.gap / 3, b / P!.rows / 3);
+        // stems or pods drawn on each plant; fewer when the picture would grow too heavy
+        const n = Math.max(per > 0 ? 1 : 0, Math.min(Math.round(per), Math.floor(6000 / Math.max(1, (P!.rows * 2 * L) / P!.gap))));
+        for (const [px0, pz0] of at) {
+          for (let i = 0; i < (many ? 1 : Math.max(1, n)); i++) {
+            const q = rnd(c + 0.4), t = 0.9 + rnd(c) * 0.2, a = M.face ? -0.35 + (q - 0.5) * 0.6 : q * 6.3, an = i * 2.399, rr = n > 1 && !many ? clump * Math.sqrt((i + 0.5) / n) : 0;
+            const px = px0 + Math.cos(an) * rr, pz = pz0 + Math.sin(an) * rr;
+            c++;
+            body.put(px, H, pz, t, t, t, a, tint);
+            if (!unit) continue;
+            if (!many) {
+              if (rnd(c + 0.9) * 100 < (G ? v.bear : 100)) unit.put(px, H + (M.at === "top" ? M.h * t - 0.5 : M.at === "side" ? M.y! * t : 0), pz, us, us, us, a, inside || M.out === OUT ? tint : 0xb9dc96);
+              continue;
+            }
+            for (let j = 0; j < n; j++) {
+              const y = M.lo! + (M.hi! - M.lo!) * rnd(c * 31 + j), ab = j * 2.399 + q * 6;
+              const rb = M.r! * (M.shell ? 1 : (0.45 + 0.6 * rnd(c * 17 + j * 0.7)) * Math.sin(Math.PI * (0.3 + 0.5 * y)));
+              if (G && rnd(c * 7 + j * 1.3) * 100 >= v.bear) continue;
+              unit.put(px + Math.cos(ab) * rb * t, H + M.h * y * t, pz + Math.sin(ab) * rb * t, us, us, us, -ab, tint);
+            }
+          }
+        }
+      };
+      if (P) { plant(x1, z0, s, true); out.forEach((r) => plant(r[0], r[1], r[3], false)); }
+      else {
+        sow(x1, z0, b, s, plants, true);
+        out.forEach((r) => sow(r[0], r[1], r[2], r[3], Math.round((plants / area) * r[2] * r[3] * sc), false));
+      }
       body.done(); if (unit) unit.done();
       const top = H + M.h + (M.at === "top" ? 6 : 2), y = H + Math.min(M.h + 4, 40), fr = k.inst("frame", k.geo.cube, 8), w = 1.3;
       [[x1 + b / 2, z0, b + w, w], [x1 + b / 2, z0 + s, b + w, w], [x1, z0 + s / 2, w, s], [x1 + b, z0 + s / 2, w, s]].forEach((p) => fr.put(p[0], y, p[1], p[2], w, p[3], 0, 0xffffff));
@@ -254,12 +288,14 @@ export function createEngine(
       return {
         box: [-6, -6, 0, X + 6, top + (M.h > 50 ? 10 : 0), zf + 15], fog: 260,
         lines: [
-          { id: "sam", lab: "left", a: [x1 - 7, y, z0], b: [x1 - 7, y, z0 + s], text: `Sample ${api.show("sam", s)}`, min: 6, max: 240, step: 1, axis: [0, 0, 1], name: "Sample length, inches" },
+          { id: "sam", lab: "left", a: [x1 - 7, y, z0], b: [x1 - 7, y, z0 + s], text: `${P ? "Length" : "Sample"} ${api.show("sam", s)}`, min: 6, max: 240, step: 1, axis: [0, 0, 1], name: P ? "Measured length of bed, inches" : "Sample length, inches" },
           { id: "bed", a: [x1, 1, zf], b: [x1 + b, 1, zf], text: `Bed ${api.show("bed", b)}`, min: 10, max: 120, step: 1, axis: [1, 0, 0], name: "Bed top width, inches" },
           { id: "fur", lab: "right", a: [x1 + b, 1, zf + 15], b: [x2, 1, zf + 15], text: `Furrow ${api.show("fur", f)}`, min: 4, max: 96, step: 1, axis: [1, 0, 0], name: "Furrow width, inches" },
         ],
-        tags: [{ p: [x1 + b * 0.5, top + (M.h > 50 ? 9 : 4), z0 + s * 0.3], text: api.blank ? "Your sample" : `${fmt(v.til)} ${crop.tag}` }],
-        note: api.blank
+        tags: [{ p: [x1 + b * 0.5, top + (M.h > 50 ? 9 : 4), z0 + s * 0.3], text: P ? `${fmt(+P.plants.toFixed(1))} plants` : api.blank ? "Your sample" : `${fmt(v.til)} ${crop.tag}` }],
+        note: P
+          ? `Plants stand in ${P.rows === 1 ? "1 row" : `${P.rows} rows`} on the bed, ${api.show("gap", P.gap)} apart in the row. The white frame is the measured length of bed.${api.blank ? ` The ${crop.tag} drawn are only an example until you enter how many each plant carries.` : ""}`
+          : api.blank
           ? `Example picture only. Enter how many ${crop.unit.replace(/ \(.*\)/, "")} you counted and the plants will match your sample.`
           : `The ${M.out === OUT ? "brighter plants" : "gold stems"} inside the white frame are your sample${one ? `: ${fmt(v.til)} ${crop.tag}, each one drawn` : ""}. Drag the handles to change the sample, bed and furrow.`,
       };

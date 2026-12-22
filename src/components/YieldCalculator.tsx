@@ -4,8 +4,8 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import TopView from "@/components/yield/TopView";
 import type { Engine, EngineApi, ViewId } from "@/components/yield/field3dEngine";
 import {
-  CROP_GROUPS, CROP_PRESETS, HA_PER_ACRE_INV, UNITS, bedsAcross, bedsText, cap, cropByKey, cropLabel, fieldGroups, fmtNum, isTheoretical, widthFromAcres,
-  plainUnit, richMessage, shareMessage, showIn, unitFromBase, unitToBase, work, workingSteps,
+  CROP_GROUPS, CROP_PRESETS, HA_PER_ACRE_INV, UNITS, bedsAcross, bedsText, cap, cropByKey, cropLabel, countsPlants, fieldGroups, fmtNum, isTheoretical, widthFromAcres,
+  plainUnit, plantsInLength, plantsMessage, plantsPerAcre, richMessage, shareMessage, showIn, unitFromBase, unitToBase, work, workingSteps,
   type BaseValues, type CropPreset, type FieldDef, type FieldId, type Unit,
 } from "@/lib/content/yieldCalculator";
 
@@ -19,19 +19,23 @@ type UnitIdx = Partial<Record<FieldId, number>>;
 type Flags = Partial<Record<FieldId, boolean>>;
 type View = ViewId | "top";
 
-const ALL_IDS: FieldId[] = ["len", "wid", "acr", "bed", "fur", "sam", "til", "gph", "gkg", "mnd", "bear", "rec"];
+const ALL_IDS: FieldId[] = ["len", "wid", "acr", "bed", "fur", "sam", "til", "gph", "gkg", "mnd", "bear", "rec", "row", "gap", "ppp"];
 const tidy = (n: number) => String(+n.toPrecision(6));
 /** Which picture explains a box: clicking into it opens that view. */
-const VIEW_OF: Partial<Record<FieldId, ViewId>> = { len: "field", wid: "field", acr: "field", bed: "bed", fur: "bed", sam: "bed", til: "bed", gph: "bed", bear: "bed" };
+const VIEW_OF: Partial<Record<FieldId, ViewId>> = { len: "field", wid: "field", acr: "field", bed: "bed", fur: "bed", sam: "bed", til: "bed", gph: "bed", bear: "bed", row: "bed", gap: "bed", ppp: "bed" };
+/** Usual plant to plant distances (inches) offered in the comparison, around the one entered. */
+const GAPS = [1, 2, 3, 4, 6, 8, 9, 10, 12, 15, 18, 24, 30, 36, 48, 60, 72, 96, 120];
 
+/** Every box a crop can have, in both ways of working (count a sample, or plan by plant spacing). */
 function defsOf(c: CropPreset) {
-  return fieldGroups(c).flatMap((g) => g.f);
+  const a = fieldGroups(c).flatMap((g) => g.f);
+  return [...a, ...fieldGroups(c, true).flatMap((g) => g.f).filter((f) => !a.some((b) => b.id === f.id))];
 }
 /** Starting boxes for a crop, keeping the field and bed sizes already entered. */
 function startVals(c: CropPreset, keep?: Vals): Vals {
   const v: Vals = {};
   for (const f of defsOf(c)) {
-    const reset = f.id === "til" || f.id === "gph" || f.id === "gkg";
+    const reset = f.id === "til" || f.id === "gph" || f.id === "gkg" || f.id === "ppp";
     v[f.id] = keep && keep[f.id] !== undefined && !reset ? keep[f.id] : String(f.v);
   }
   // boxes this crop does not use (bear for weighed crops, gkg) are kept for the next crop
@@ -43,6 +47,7 @@ function check(f: FieldDef, raw: string) {
   if (raw === "") return "Enter a value";
   const n = Number(raw);
   if (!Number.isFinite(n)) return "Enter a number";
+  if (f.whole && n > 0 && !Number.isInteger(n)) return "Enter a whole number";
   if (f.pct) return n < 0 || n > 100 ? "Enter 0 to 100" : "";
   return f.min === ">0" ? (n <= 0 ? "Must be more than 0" : "") : n < 0 ? "Cannot be below 0" : "";
 }
@@ -73,6 +78,7 @@ export default function YieldCalculator() {
   const [typed, setTyped] = useState<Flags>({});
   const [touched, setTouched] = useState<Flags>({});
   const [acres, setAcres] = useState(false);
+  const [plan, setPlan] = useState(false);
   const [counted, setCounted] = useState<{ bed: number; sam: number } | null>({ bed: 42, sam: 36 });
   const [view, setView] = useState<View>("top");
   const [has3d, setHas3d] = useState<boolean | null>(null);
@@ -80,8 +86,9 @@ export default function YieldCalculator() {
   const [copied, setCopied] = useState<"" | "Copied" | "Could not copy">("");
   const [barOff, setBarOff] = useState(false);
 
-  const defs = defsOf(crop);
-  const defOf = (id: FieldId) => defs.find((f) => f.id === id);
+  const groups = fieldGroups(crop, plan);
+  const defs = groups.flatMap((g) => g.f);
+  const defOf = (id: FieldId) => defs.find((f) => f.id === id) ?? defsOf(crop).find((f) => f.id === id);
   const uOf = (id: FieldId): Unit | null => {
     const f = defOf(id);
     return f?.u ? UNITS[f.u][unit[id] ?? 0] : null;
@@ -101,18 +108,23 @@ export default function YieldCalculator() {
     if (e) { if (raw === "") missing.push(f.id); else bad++; errs[f.id] = e; }
     else x[f.id] = toBase(f.id, Number(raw));
   }
+  // plan by plant spacing: plants in the measured length × the count per plant is the sample count
+  const perPlant = countsPlants(crop) ? 1 : x.ppp;
+  if (plan && x.row && x.gap && x.sam && perPlant !== undefined) x.til = plantsInLength(x.row, x.gap, x.sam) * perPlant;
   const w = work(crop, x);
   const ok = !missing.length && !bad;
-  const fresh = missing.length > 0 && missing.every((i) => i === "til" || i === "gph");
-  const stale = ok && !!counted && (Math.abs(counted.bed - (x.bed ?? 0)) > 0.02 || Math.abs(counted.sam - (x.sam ?? 0)) > 0.02);
-  const blank = missing.includes("til");
+  const fresh = missing.length > 0 && missing.every((i) => i === "til" || i === "gph" || i === "ppp");
+  const stale = !plan && ok && !!counted && (Math.abs(counted.bed - (x.bed ?? 0)) > 0.02 || Math.abs(counted.sam - (x.sam ?? 0)) > 0.02);
+  const blank = plan ? x.til === undefined : missing.includes("til");
   const plain = plainUnit(crop);
   const G = crop.mode === "grains";
 
   const basis = bad
     ? "One value is not valid. Correct the marked box to see the estimate."
     : fresh
-      ? `Enter the ${plain} you counted and the ${crop.per} to see the estimate.`
+      ? plan
+        ? `Enter ${[missing.includes("ppp") ? `the ${plain} per plant` : "", missing.includes("gph") ? `the ${crop.per}` : ""].filter(Boolean).join(" and ")} to see the potential yield.`
+        : `Enter the ${plain} you counted and the ${crop.per} to see the estimate.`
       : missing.length
         ? "A measurement is missing. Fill in the empty box to see the estimate."
         : stale
@@ -126,8 +138,10 @@ export default function YieldCalculator() {
               : `Assumes ${+(x.rec ?? 0).toFixed(1)}% of the crop is recovered at harvest.`;
 
   const message = ok
-    ? shareMessage(crop, x, w, { stale, show: (id, n) => show(id, n, true), gramsPer1000: (unit.gkg ?? 0) > 0 })
-    : "PQNK Crop Calculator";
+    ? shareMessage(crop, x, w, { stale, plan, show: (id, n) => show(id, n, true), gramsPer1000: (unit.gkg ?? 0) > 0 })
+    : plan && Number.isFinite(w.plantsA) && Number.isFinite(w.plantsS)
+      ? plantsMessage(crop, x, w, (id, n) => show(id, n, true))
+      : "PQNK Crop Calculator";
 
   // ---------- what the pictures draw: last good values, an example where the count is empty ----------
   const pic: Record<string, number> = {};
@@ -136,7 +150,8 @@ export default function YieldCalculator() {
     const fallback = id === "til" ? crop.trial[0] : id === "gph" ? crop.trial[1] : f && f.v !== "" ? Number(f.v) : 1;
     pic[id] = x[id] !== undefined ? x[id]! : fallback;
   }
-  if (x.til === undefined) pic.til = crop.trial[0];
+  const picPlants = plantsInLength(pic.row, pic.gap, pic.sam);
+  if (x.til === undefined) pic.til = !plan ? crop.trial[0] : picPlants * Math.max(1, Math.min(30, Math.round(crop.trial[0] / picPlants)));
   if (x.gph === undefined) pic.gph = crop.trial[1];
   if (acres) { pic.wid = widthFromAcres(pic.acr); pic.len = pic.wid * 0.9; }
   const sqft = acres ? pic.acr * 43560 : pic.len * pic.wid;
@@ -178,6 +193,12 @@ export default function YieldCalculator() {
     engineRef.current?.cropChanged();
     if (!keepView && view !== "top") setView("bed");
   }
+  function choosePlan(to: boolean) {
+    if (to === plan) return;
+    setPlan(to);
+    setTouched({});
+    if (view === "field") setView("bed");
+  }
   function reset() {
     const c = crop;
     setVals(startVals(c));
@@ -195,6 +216,7 @@ export default function YieldCalculator() {
 
   // ---------- prefilled from the address (always feet, acres, inches, grams, grains per kg) ----------
   // ?crop=wheat&count=427&per=80&sample=36&bed=42&furrow=18&length=198&width=220 (or &acres=2) &gpk=20000
+  // or, by plant spacing: ?crop=potato&rows=2&spacing=9&per=450 (&perplant= for crops not counted in plants)
   // &bearing=100 &recovery=100 &maund=40. Unknown or non-numeric values are ignored.
   /* eslint-disable react-hooks/set-state-in-effect -- the address is read once after load (static page: reading it
      during render would not match the server HTML) */
@@ -206,6 +228,7 @@ export default function YieldCalculator() {
     const map: Record<string, FieldId> = {
       count: "til", per: "gph", sample: "sam", bed: "bed", furrow: "fur", length: "len", width: "wid",
       acres: "acr", gpk: "gkg", bearing: "bear", recovery: "rec", maund: "mnd",
+      rows: "row", spacing: "gap", perplant: "ppp",
     };
     for (const [k, id] of Object.entries(map)) {
       const s = q.get(k);
@@ -213,6 +236,7 @@ export default function YieldCalculator() {
     }
     setCropKey(c.key);
     setVals(v);
+    if (q.get("rows") !== null || q.get("spacing") !== null) setPlan(true);
     if (q.get("acres") !== null && v.acr) setAcres(true);
     setCounted(v.til ? { bed: Number(v.bed), sam: Number(v.sam) } : null);
     if (c.key !== "wheat") setView((p) => (p === "top" ? p : "bed"));
@@ -263,7 +287,7 @@ export default function YieldCalculator() {
   // every render: hand the engine the current values, and redraw
   useEffect(() => {
     apiRef.current = {
-      good: pic, crop, acres, blank,
+      good: pic, crop, acres, blank, plan: plan ? { rows: pic.row, gap: pic.gap, plants: picPlants } : undefined,
       show: (id, n) => show(id, n),
       step: (id) => { const u = uOf(id); return u && !u.inverse ? u.step * u.factor : 0; },
       set: (id, n) => setRef.current(id, n),
@@ -351,14 +375,26 @@ export default function YieldCalculator() {
   const views: { id: View; label: string }[] = [
     { id: "field", label: "Whole field in 3D" }, { id: "bed", label: "Crop close-up in 3D" }, { id: "top", label: "Top view" },
   ];
-  const steps = workingSteps(crop, acres);
+  const steps = workingSteps(crop, acres, plan);
+  // the working is shown as far as the boxes allow: steps with a missing number print a dash
+  const early = new Set<string>(["area", "acres", "hectares", "share", "bedA", "samA", "sec", ...(plan ? ["pitch", "rowIn", "plants", "plantsA", "plantsS"] : [])]);
+  const acresNot1 = fmtNum(w.acres, 2) !== "1.00";
+  const plantsOk = plan && Number.isFinite(w.plantsA);
+  // comparison: the rows and distances around the ones entered
+  const cmpRows = plantsOk ? [0, 1, 2].map((i) => Math.max(1, x.row! - 1) + i) : [];
+  const cmpGaps = plantsOk
+    ? [...GAPS.filter((g) => g < x.gap! - 0.01).slice(-2), x.gap!, ...GAPS.filter((g) => g > x.gap! + 0.01).slice(0, 2)] : [];
   const tips = [
-    "The sample must cover the full width of the bed top.",
-    "Count in several places and use the average, not the best patch.",
+    ...(plan
+      ? [
+          "Plants per acre assume every planting place has a living plant. Lower the count per plant if there are gaps.",
+          "Plants do not yield the same at every distance: closer plants usually carry less each, and wider plants more. Use a figure from plants grown at a similar distance.",
+        ]
+      : ["The sample must cover the full width of the bed top.", "Count in several places and use the average, not the best patch."]),
     "The field size is the gross area, furrows included; headlands and uneven edges are not taken off.",
     "100% in the allowances gives the full, theoretical yield.",
     ...(G ? ["For grain crops, weighing 1,000 of your own grains is better than the typical figure."] : []),
-    ...(crop.key === "wheat" ? ["The starting values are Asif Sharif’s wheat example. Replace them with your own count."] : []),
+    ...(crop.key === "wheat" && !plan ? ["The starting values are Asif Sharif’s wheat example. Replace them with your own count."] : []),
   ];
 
   return (
@@ -368,7 +404,7 @@ export default function YieldCalculator() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-5 px-4 pb-6 pt-8 sm:px-6">
           <div className="min-w-0 flex-[1_1_380px]">
             <h1 className="text-[clamp(32px,4.4vw,42px)] font-extrabold leading-tight text-primary-dark">Crop Yield Calculator</h1>
-            <p className="mt-2 max-w-[44em] text-lg text-ink-soft">Count the {plain} in one small sample and estimate the yield for every acre.</p>
+            <p className="mt-2 max-w-[44em] text-lg text-ink-soft">Count the {plain} in one small sample, or plan by rows and plant spacing, and estimate the yield for every acre.</p>
           </div>
           <div className="w-full min-w-0 md:w-auto md:flex-[0_1_372px]">
             <label htmlFor="yc-crop" className="mb-1.5 block text-[15px] font-semibold text-primary-dark">Choose your crop</label>
@@ -411,6 +447,7 @@ export default function YieldCalculator() {
             </div>
             {view === "top" && (
               <TopView cropKey={crop.key} bed={pic.bed} fur={pic.fur} sam={pic.sam} til={pic.til} tag={crop.tag} blank={blank}
+                plan={plan ? { rows: pic.row, gap: pic.gap, plants: +picPlants.toFixed(1) } : undefined}
                 show={(id, n) => show(id, n)} onCaption={onNote} />
             )}
             <p className="mx-0.5 mt-3 flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 font-semibold text-primary-dark">
@@ -418,14 +455,24 @@ export default function YieldCalculator() {
             </p>
             <p className="mx-0.5 mt-2 text-sm text-ink-soft">{note}</p>
 
+            {/* how to start: a count from the field, or the author's plants-per-acre sheet (2026-12-22) */}
+            <div className="mt-5 flex gap-1 rounded-xl bg-[#e9ebe1] p-1" role="group" aria-label="How to estimate the yield">
+              {[{ v: false, l: "Count a sample", s: "crop standing in the field" }, { v: true, l: "Plan by plant spacing", s: "plants per acre and potential yield" }].map((o) => (
+                <button key={o.l} type="button" aria-pressed={plan === o.v} onClick={() => choosePlan(o.v)}
+                  className={`min-h-14 flex-1 rounded-lg px-2 py-1.5 text-base font-semibold leading-tight ${plan === o.v ? "bg-card text-primary-dark shadow" : "text-ink-soft"}`}>
+                  {o.l}<small className="mt-0.5 block text-[13.5px] font-medium text-ink-soft">{o.s}</small>
+                </button>
+              ))}
+            </div>
+
             {/* the boxes */}
-            <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2"
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2"
               onFocus={(e) => {
                 const id = (e.target as HTMLElement).id?.replace(/^yc-/, "") as FieldId;
                 const want = VIEW_OF[id];
                 if (want && view !== "top" && want !== view) setView(want);
               }}>
-              {fieldGroups(crop).map((g) => (
+              {groups.map((g) => (
                 <Card key={g.title} title={g.title} wide={g.wide}>
                   {g.area && (
                     <div className="flex gap-1 rounded-[10px] bg-[#e9ebe1] p-1" role="group" aria-label="How to enter the field size">
@@ -441,15 +488,21 @@ export default function YieldCalculator() {
                       <span>Total area</span> {sqLine}
                     </p>
                   )}
+                  {plan && g.f.some((f) => f.id === "gap") && (
+                    <dl aria-live="polite" className="grid gap-1.5 border-t border-border pt-3 text-primary-dark [&>div]:flex [&>div]:flex-wrap [&>div]:items-baseline [&>div]:justify-between [&>div]:gap-x-2.5 [&_dd]:font-heading [&_dd]:text-2xl [&_dd]:font-extrabold [&_dd]:tabular-nums [&_dt]:font-semibold">
+                      <div><dt>Plants per acre</dt><dd>{plantsOk ? fmtNum(w.plantsA, 0) : "–"}</dd></div>
+                      <div><dt>Plants in {x.sam ? show("sam", x.sam, true) : "the measured length"} of bed</dt><dd>{Number.isFinite(w.plantsS) ? fmtNum(w.plantsS, w.plantsS % 1 > 0.049 && w.plantsS % 1 < 0.951 ? 1 : 0) : "–"}</dd></div>
+                    </dl>
+                  )}
                 </Card>
               ))}
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2.5 text-sm text-ink-soft">
               <button type="button" onClick={reset}
                 className="rounded-full border-[1.5px] border-primary px-[18px] py-3 text-base font-semibold text-primary hover:bg-[#e9ebe1]">
-                {crop.key === "wheat" ? "Reset to example" : "Clear and start again"}
+                {crop.key === "wheat" && !plan ? "Reset to example" : "Clear and start again"}
               </button>
-              <span>{crop.key === "wheat" ? "Starting values are Asif Sharif’s wheat example." : "Field and bed sizes stay as you set them when you change crop."}</span>
+              <span>{crop.key === "wheat" && !plan ? "Starting values are Asif Sharif’s wheat example." : "Field and bed sizes stay as you set them when you change crop."}</span>
             </div>
           </div>
 
@@ -460,7 +513,7 @@ export default function YieldCalculator() {
               className="absolute inset-x-0 top-0 -z-10 h-[330px] bg-cover bg-center transition-[background-image] duration-300 after:absolute after:inset-0 after:bg-[linear-gradient(180deg,rgba(18,37,22,.12),rgba(18,37,22,.5)_40%,rgba(30,55,34,.88)_78%,#1e3722)]"
               style={{ backgroundImage: `url(${crop.image})` }} />
             <div className="px-[22px] pb-[22px] pt-24">
-              <h2 className="text-[19px] font-bold text-cream [text-shadow:0_1px_10px_#000a]">{crop.low ? `Estimated ${crop.low} yield` : "Estimated yield"}</h2>
+              <h2 className="text-[19px] font-bold text-cream [text-shadow:0_1px_10px_#000a]">{plan ? (crop.low ? `Potential ${crop.low} yield` : "Potential yield") : crop.low ? `Estimated ${crop.low} yield` : "Estimated yield"}</h2>
               <p className="mt-3 font-heading text-[clamp(56px,6vw,68px)] font-extrabold leading-none tabular-nums [overflow-wrap:anywhere] [text-shadow:0_1px_10px_#000a]">{ok ? fmtNum(w.mpa, 1) : "–"}</p>
               <p className="mt-1 text-lg font-semibold [text-shadow:0_1px_10px_#000a]">maunds of {crop.produce} per acre</p>
               <p className={`mt-4 rounded-[10px] px-3 py-2.5 text-[14.5px] leading-snug ${stale ? "bg-[#e0a868] font-semibold text-[#2a1a08]" : "bg-[rgba(18,37,22,0.72)]"}`}>{basis}</p>
@@ -483,10 +536,12 @@ export default function YieldCalculator() {
               <dl className="mt-1 [&>div]:flex [&>div]:items-baseline [&>div]:justify-between [&>div]:gap-3 [&>div]:border-t [&>div]:border-white/15 [&>div]:py-2.5">
                 <div><dt className="text-[15px] text-[#dcdccf]">Whole field ({ok ? `${fmtNum(w.acres, 2)} acres, ${fmtNum(w.hectares, 2)} ha` : "–"})</dt><dd className="text-right text-lg font-bold">{ok ? fmtNum(w.m1, 1) : "–"} <small className="text-[13.5px] font-medium text-[#dcdccf]">maunds</small></dd></div>
                 <div><dt className="text-[15px] text-[#dcdccf]">Whole field weight</dt><dd className="text-right text-lg font-bold">{ok ? `${fmtNum(w.kg1, 0)}` : "–"} <small className="text-[13.5px] font-medium text-[#dcdccf]">kg{ok ? ` (${fmtNum(w.kg1 / 1000, 2)} t)` : ""}</small></dd></div>
-                <div><dt className="text-[15px] text-[#dcdccf]">{cap(plain)} per acre</dt><dd className="text-right text-lg font-bold">{ok ? fmtNum(w.tpa, 0) : "–"}</dd></div>
+                {plan && <div><dt className="text-[15px] text-[#dcdccf]">Plants per acre</dt><dd className="text-right text-lg font-bold">{plantsOk ? fmtNum(w.plantsA, 0) : "–"}</dd></div>}
+                {plan && acresNot1 && <div><dt className="text-[15px] text-[#dcdccf]">Plants in the field</dt><dd className="text-right text-lg font-bold">{plantsOk ? fmtNum(w.plants, 0) : "–"}</dd></div>}
+                {!(plan && countsPlants(crop)) && <div><dt className="text-[15px] text-[#dcdccf]">{cap(plain)} per acre</dt><dd className="text-right text-lg font-bold">{ok ? fmtNum(w.tpa, 0) : "–"}</dd></div>}
               </dl>
               <div className="mt-3.5 flex gap-2.5">
-                <button type="button" onClick={copy} disabled={!ok}
+                <button type="button" onClick={copy} disabled={!ok && !(plantsOk && x.sam)}
                   className="flex-1 rounded-full border-[1.5px] border-cream bg-cream px-2 py-3 text-[15px] font-semibold text-primary-dark transition hover:bg-white disabled:opacity-50">
                   {copied || "Copy result"}
                 </button>
@@ -503,9 +558,46 @@ export default function YieldCalculator() {
       {/* phones: the result is below the boxes, so a bar at the foot of the screen shows the estimate while typing */}
       <a href="#yc-result" onClick={(e) => { e.preventDefault(); resRef.current?.scrollIntoView({ block: "center" }); }}
         className={`fixed inset-x-0 bottom-0 z-40 items-center justify-between gap-3 bg-primary-dark px-4 pb-[calc(10px+env(safe-area-inset-bottom,0px))] pt-2.5 text-[15px] text-cream no-underline min-[941px]:hidden ${barOff ? "hidden" : "flex"}`}>
-        <span>Estimated yield</span>
-        <span><b className="font-heading text-2xl font-extrabold">{ok ? fmtNum(w.mpa, 1) : "–"}</b> maunds / acre</span>
+        <span>{plan ? (ok ? "Potential yield" : "Plants per acre") : "Estimated yield"}</span>
+        {plan && !ok ? <b className="font-heading text-2xl font-extrabold">{plantsOk ? fmtNum(w.plantsA, 0) : "–"}</b> : <span><b className="font-heading text-2xl font-extrabold">{ok ? fmtNum(w.mpa, 1) : "–"}</b> maunds / acre</span>}
       </a>
+
+      {plantsOk && (
+        <section className="border-t border-border bg-[#e9ebe1]">
+          <div className="mx-auto max-w-6xl px-4 py-11 sm:px-6">
+            <h2 className="text-[28px] font-extrabold text-primary-dark">Compare rows and plant spacing</h2>
+            <p className="mt-2 max-w-[52em] text-ink-soft">
+              Plants per acre on beds {+w.pitch.toFixed(1)} inches from furrow centre to furrow centre{ok ? `, with the potential yield in maunds per acre if every plant carries the same crop as you entered` : `. Fill in the empty boxes above to see the potential yield too`}. Your own choice is marked. Closer plants usually carry less each, so check the count per plant before trusting the closest spacings.
+            </p>
+            <div className="mt-5 overflow-x-auto rounded-2xl border border-border bg-card">
+              <table className="w-full min-w-[340px] text-right tabular-nums">
+                <thead>
+                  <tr className="bg-primary text-white">
+                    <th scope="col" className="px-3 py-3 text-left font-semibold sm:px-5">Plant to plant</th>
+                    {cmpRows.map((r) => <th key={r} scope="col" className="px-3 py-3 font-semibold sm:px-5">{r === 1 ? "1 row" : `${r} rows`}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {cmpGaps.map((g) => (
+                    <tr key={g} className="border-t border-border">
+                      <th scope="row" className="whitespace-nowrap px-3 py-3 text-left font-semibold text-primary-dark sm:px-5">{show("gap", g)}</th>
+                      {cmpRows.map((r) => {
+                        const p = plantsPerAcre(r, g, w.pitch), mine = r === x.row && g === x.gap;
+                        return (
+                          <td key={r} className={`px-3 py-3 sm:px-5 ${mine ? "bg-[#f3dfc2]" : ""}`}>
+                            <b className="text-lg font-bold text-ink">{fmtNum(p, 0)}</b>{mine && <span className="sr-only"> (your choice)</span>}
+                            {ok && <small className="block text-[14px] text-ink-soft">{fmtNum((w.mpa * p) / w.plantsA, 1)} maunds</small>}
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="border-y border-border bg-card">
         <div className="mx-auto max-w-6xl px-4 py-11 sm:px-6">
@@ -517,7 +609,7 @@ export default function YieldCalculator() {
                 <ol>
                   {g.s.map((s) => {
                     const v = w[s.id];
-                    const shown = !ok && !(s.id === "area" || s.id === "acres" || s.id === "hectares" || s.id === "share" || s.id === "bedA" || s.id === "samA" || s.id === "sec")
+                    const shown = !ok && !early.has(s.id)
                       ? "–" : s.d === "%" ? (Number.isFinite(v) ? `${(v * 100).toFixed(1)}%` : "–") : fmtNum(v, s.d);
                     return (
                       <li key={s.id} className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-0.5 border-b border-border py-2.5">

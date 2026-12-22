@@ -4,11 +4,14 @@
 // produce weight. Presets only change the words and the typical seed size; the counts are always the farmer's own.
 // 2026-12-21 (evening): upgraded to the author's approved prototype (crop-calculator-handoff.zip): field ids, a unit
 // list for every measurement, grouped crops, the WhatsApp message and the working are taken from its crops.js.
+// 2026-12-22: "Plan by plant spacing" added from the author's plants-per-acre sheet: rows on the bed and plant to plant
+// distance give the plants per acre and in a measured length of bed; times the count per plant, that is the sample count,
+// so the yield steps stay the same.
 
 export type YieldMode = "grains" | "weight";
 
 /** Field ids, the same as the prototype and test-cases.json. */
-export type FieldId = "len" | "wid" | "acr" | "bed" | "fur" | "sam" | "til" | "gph" | "gkg" | "mnd" | "bear" | "rec";
+export type FieldId = "len" | "wid" | "acr" | "bed" | "fur" | "sam" | "til" | "gph" | "gkg" | "mnd" | "bear" | "rec" | "row" | "gap" | "ppp";
 
 export const SQ_FT_PER_ACRE = 43560;
 /** Acres in 1 hectare. */
@@ -146,11 +149,16 @@ export type FieldDef = {
   pct?: boolean;
   /** Only shown when the field is given as length and width ("size") or as a total area ("acres"). */
   only?: "size" | "acres";
+  whole?: boolean;
   hint?: string;
 };
 export type FieldGroup = { title: string; area?: boolean; wide?: boolean; f: FieldDef[] };
 
-export function fieldGroups(c: CropPreset): FieldGroup[] {
+/** The crop is counted in plants already (potato, vegetables), so nothing more is counted on each plant. */
+export const countsPlants = (c: CropPreset) => plainUnit(c) === "plants";
+
+/** plan = the visitor gives rows and plant to plant distance instead of a count from the field. */
+export function fieldGroups(c: CropPreset, plan = false): FieldGroup[] {
   const G = c.mode === "grains";
   const U = cap(c.unit);
   const wheat = c.key === "wheat";
@@ -164,7 +172,12 @@ export function fieldGroups(c: CropPreset): FieldGroup[] {
       { id: "bed", label: "Bed top width", u: "bed", v: 42, min: ">0" },
       { id: "fur", label: "Furrow width", u: "bed", v: 18, min: ">=0", hint: "Flat field with no beds? Enter the width of the strip you counted as the bed, and 0 here." },
     ] },
-    { title: "Your count", f: [
+    plan ? { title: "Plants on the bed", f: [
+      { id: "row", label: "Rows on the bed", unit: "rows", v: 2, min: ">0", whole: true },
+      { id: "gap", label: "Plant to plant distance in the row", u: "bed", v: 30, min: ">0" },
+      { id: "sam", label: "Measured length of bed", u: "bed", v: 36, min: ">0", hint: "Plants are worked out for this length of one bed" },
+      ...(countsPlants(c) ? [] : [{ id: "ppp" as const, label: `${U} per plant`, unit: c.tag, v: "" as const, min: ">=0" as const, hint: "Average of several plants" }]),
+    ] } : { title: "Your count", f: [
       { id: "sam", label: "Length of the counted sample", u: "bed", v: 36, min: ">0", hint: "How much of the bed, along its length, you counted" },
       { id: "til", label: `${U} counted in the sample`, unit: c.tag, v: wheat ? c.trial[0] : "", min: ">=0", hint: "Count across the full width of the bed top" },
     ] },
@@ -190,7 +203,14 @@ export type Worked = {
   samA: number; sec: number; tot: number; tpa: number;
   heads: number; grains: number; kg0: number; kg1: number;
   m1: number; mpa: number; kpa: number; kph: number; tpaT: number; tha: number;
+  /** Plan by plant spacing only (NaN otherwise). Row length in inches; plants in the field, per acre, in the measured length. */
+  pitch: number; rowIn: number; plants: number; plantsA: number; plantsS: number;
 };
+
+/** Plants in a measured length (inches) of one bed. */
+export const plantsInLength = (rows: number, gapIn: number, lengthIn: number) => (rows * lengthIn) / gapIn;
+/** Plants per acre, as the author's sheet: 43,560 sq ft ÷ bed to bed distance × rows ÷ plant to plant distance. */
+export const plantsPerAcre = (rows: number, gapIn: number, bedToBedIn: number) => (SQ_FT_PER_ACRE * 144 * rows) / (bedToBedIn * gapIn);
 
 /** Same steps as the author's sheet (Wheat calculator, column H). Weighed crops ignore "bear". */
 export function work(c: CropPreset, x: BaseValues): Worked {
@@ -202,6 +222,9 @@ export function work(c: CropPreset, x: BaseValues): Worked {
   const bedA = area * share;
   const samA = (n("bed") / 12) * (n("sam") / 12);
   const sec = bedA / samA;
+  const pitch = n("bed") + n("fur");
+  const rowIn = (area * 144 * n("row")) / pitch;
+  const plants = rowIn / n("gap");
   const tot = sec * n("til");
   const heads = G ? (tot * n("bear")) / 100 : tot;
   const grains = heads * n("gph");
@@ -213,12 +236,13 @@ export function work(c: CropPreset, x: BaseValues): Worked {
     area, acres, hectares: acres / HA_PER_ACRE_INV, share, bedA, samA, sec, tot, tpa: tot / acres,
     heads, grains, kg0, kg1, m1, mpa: m1 / acres, kpa, kph: kpa * HA_PER_ACRE_INV, tpaT: kpa / 1000,
     tha: (kpa * HA_PER_ACRE_INV) / 1000,
+    pitch, rowIn, plants, plantsA: plants / acres, plantsS: plantsInLength(n("row"), n("gap"), n("sam")),
   };
 }
 
 /** The working shown under the calculator: [id, label, how, unit, decimals ('%' = percent)]. */
 export type Step = { id: keyof Worked; label: string; how: string; unit: string; d: number | "%" };
-export function workingSteps(c: CropPreset, useAcres: boolean): { title: string; s: Step[] }[] {
+export function workingSteps(c: CropPreset, useAcres: boolean, plan = false): { title: string; s: Step[] }[] {
   const G = c.mode === "grains";
   const p = plainUnit(c);
   const P = cap(c.produce);
@@ -230,7 +254,17 @@ export function workingSteps(c: CropPreset, useAcres: boolean): { title: string;
       { id: "share", label: "Share under bed tops", how: "Bed width ÷ (bed width + furrow width)", unit: "of field area", d: "%" },
       { id: "bedA", label: "Bed top area", how: "Total field area × bed share", unit: "sq ft", d: 0 },
     ] },
-    { title: cap(p), s: [
+    plan ? { title: countsPlants(c) ? "Plants" : `Plants and ${p}`, s: [
+      { id: "pitch", label: "Bed to bed distance", how: "Bed width + furrow width (furrow centre to furrow centre)", unit: "inches", d: 0 },
+      { id: "rowIn", label: "Length of all rows", how: "Field area in sq inches ÷ bed to bed distance × rows on the bed", unit: "inches", d: 0 },
+      { id: "plants", label: "Plants in the field", how: "Length of all rows ÷ plant to plant distance", unit: "plants", d: 0 },
+      { id: "plantsA", label: "Plants per acre", how: "Plants in the field ÷ acres", unit: "plants / acre", d: 0 },
+      { id: "plantsS", label: "Plants in the measured length of bed", how: "Measured length ÷ plant to plant distance × rows", unit: "plants", d: 1 },
+      ...(countsPlants(c) ? [] : [
+        { id: "tot" as const, label: `${cap(p)} in the field`, how: `Plants in the field × ${p} per plant`, unit: c.tag, d: 0 },
+        { id: "tpa" as const, label: `${cap(p)} per acre`, how: `${cap(p)} in the field ÷ acres`, unit: `${c.tag} / acre`, d: 0 },
+      ]),
+    ] } : { title: cap(p), s: [
       { id: "samA", label: "Counted sample area", how: "Bed width × sample length, in feet", unit: "sq ft", d: 2 },
       { id: "sec", label: "Samples that fit on the bed area", how: "Bed top area ÷ sample area", unit: "samples", d: 1 },
       { id: "tot", label: `${cap(p)} in the field`, how: `Samples × ${p} counted`, unit: c.tag, d: 0 },
@@ -293,14 +327,14 @@ export const isTheoretical = (c: CropPreset, x: BaseValues) =>
  *  show(id, base) gives a value in the unit chosen beside its box, with the long unit name. */
 export function shareMessage(
   c: CropPreset, x: BaseValues, w: Worked,
-  o: { stale: boolean; show: (id: FieldId, n: number) => string; gramsPer1000: boolean },
+  o: { stale: boolean; plan?: boolean; show: (id: FieldId, n: number) => string; gramsPer1000: boolean },
 ) {
   const G = c.mode === "grains";
   const p = plainUnit(c);
   const n = (id: FieldId) => x[id] ?? NaN;
   const acresTxt = fmtNum(w.acres, 2);
   return [
-    `${ICON[c.key] ?? "🌱"} *${(c.low || "crop").toUpperCase()} YIELD ESTIMATE*`,
+    `${ICON[c.key] ?? "🌱"} *${o.plan ? "POTENTIAL " : ""}${(c.low || "crop").toUpperCase()} YIELD${o.plan ? "" : " ESTIMATE"}*`,
     "_PQNK Crop Calculator, Pedaver_",
     "",
     "📊 *Yield per acre*",
@@ -321,12 +355,23 @@ export function shareMessage(
       ? `• Beds in the field: about ${fmtNum(bedsAcross(widthFromAcres(n("acr")), n("bed"), n("fur")), 0)} (nearly square field)`
       : `• Beds in the field: ${fmtNum(bedsAcross(n("wid"), n("bed"), n("fur")), 0)}`] : []),
     "",
-    "🔎 *Sample count*",
-    `• Sample length: ${o.show("sam", n("sam"))}`,
-    `• ${cap(p)} counted: ${fmtAny(n("til"))}`,
+    ...(o.plan
+      ? [
+          "🌱 *Plants*",
+          `• Rows on the bed: ${fmtAny(n("row"))}`,
+          `• Plant to plant distance: ${o.show("gap", n("gap"))}`,
+          `• Plants per acre: ${fmtNum(w.plantsA, 0)}`,
+          `• Plants in ${o.show("sam", n("sam"))} of bed: ${fmtAny(+w.plantsS.toFixed(1))}`,
+          ...(countsPlants(c) ? [] : [`• ${cap(p)} per plant: ${fmtAny(n("ppp"))}`]),
+        ]
+      : [
+          "🔎 *Sample count*",
+          `• Sample length: ${o.show("sam", n("sam"))}`,
+          `• ${cap(p)} counted: ${fmtAny(n("til"))}`,
+        ]),
     `• ${cap(c.per)}: ${G ? fmtAny(n("gph")) : o.show("gph", n("gph"))}`,
     ...(G ? [o.gramsPer1000 ? `• Weight of 1,000 grains: ${String(+(1e6 / n("gkg")).toPrecision(6))} grams` : `• Grains in 1 kg: ${fmtNum(n("gkg"), 0)}`] : []),
-    `• ${cap(p)} per acre: ${fmtNum(w.tpa, 0)}`,
+    ...(o.plan && countsPlants(c) ? [] : [`• ${cap(p)} per acre: ${fmtNum(w.tpa, 0)}`]),
     "",
     "⚖️ *Allowances*",
     ...(G ? [`• ${cap(p)} that bear: ${fmtAny(n("bear"))}%`] : []),
@@ -339,6 +384,23 @@ export function shareMessage(
         ? ["⚠️ _Theoretical yield with no losses. The real harvest is usually lower._", ""]
         : []),
   ].join("\n").trim();
+}
+
+/** Plan by plant spacing, before the yield boxes are filled: the plant numbers alone. */
+export function plantsMessage(c: CropPreset, x: BaseValues, w: Worked, show: (id: FieldId, n: number) => string) {
+  const n = (id: FieldId) => x[id] ?? NaN;
+  return [
+    `🌱 *${c.low ? `${c.low.toUpperCase()} ` : ""}PLANTS PER ACRE*`,
+    "_PQNK Crop Calculator, Pedaver_",
+    "",
+    `*${fmtNum(w.plantsA, 0)} plants per acre*`,
+    `${fmtAny(+w.plantsS.toFixed(1))} plants in ${show("sam", n("sam"))} of bed`,
+    "",
+    `• Rows on the bed: ${fmtAny(n("row"))}`,
+    `• Plant to plant distance: ${show("gap", n("gap"))}`,
+    `• Bed top: ${show("bed", n("bed"))}`,
+    `• Furrow: ${show("fur", n("fur"))}`,
+  ].join("\n");
 }
 
 /** The same message as HTML, so headings stay bold when pasted into email or Word. */

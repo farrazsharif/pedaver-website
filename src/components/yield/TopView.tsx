@@ -16,9 +16,11 @@ const LOOK: Record<string, [string, string, boolean?]> = {
 };
 
 export default function TopView({
-  cropKey, bed, fur, sam, til, tag, blank, show, onCaption,
+  cropKey, bed, fur, sam, til, tag, blank, plan, show, onCaption,
 }: {
   cropKey: string; bed: number; fur: number; sam: number; til: number; tag: string; blank: boolean;
+  /** Plan by plant spacing: draw each plant in its row (inches). */
+  plan?: { rows: number; gap: number; plants: number };
   show: (id: "bed" | "fur" | "sam", n: number) => string; onCaption: (t: string) => void;
 }) {
   const ref = useRef<SVGSVGElement>(null);
@@ -41,6 +43,17 @@ export default function TopView({
     cut = sam * s > max + 0.5;
     const plants = (bx: number, skip?: boolean) => {
       let o = "";
+      if (plan) {
+        // one plant for each planting place, rows spread evenly over the bed top
+        const gy = plan.gap * s, gx = bw / plan.rows, k = Math.min(1, Math.max(0.35, Math.min(gx, gy) / 26));
+        if (gy < 2 || plan.rows > 60) return o;
+        const from = top + gy / 2;
+        for (let j = -Math.ceil(from / gy); from + j * gy < H + 12; j++) for (let i = 0; i < plan.rows; i++) {
+          const X = bx + gx * (i + 0.5), Y = from + j * gy, inS = !skip && Y > top && Y < top + sh;
+          o += `<g transform="translate(${X} ${Y}) scale(${k})" opacity="${inS ? 1 : 0.62}" stroke="${cool}" stroke-width="3.4"><path d="M0 0q-6-10-13-5M0 0q6-10 13-5M0 0q-3 9-11 9M0 0q3 9 11 9M0 0v-13"/><circle r="4.6" fill="${hot}" stroke="none"/></g>`;
+        }
+        return o;
+      }
       const step = dot ? 30 : 19, n = Math.max(2, Math.round(bw / step)), gx = bw / n;
       for (let r = 0, Y = 12; Y < H + 18; Y += dot ? 26 : 17, r++) for (let i = 0; i < n; i++) {
         const X = bx + gx * (i + 0.5) + (r % 2 ? 3 : -3), inS = !skip && Y - 6 > top && Y < top + sh, c = inS && !dot ? hot : cool;
@@ -62,12 +75,12 @@ export default function TopView({
       [b0, b1].map((X) => `<rect x="${X}" width="${bw}" height="${H}" fill="${dot ? "#8b7347" : "#3f6b3c"}"/>`).join("") +
       `<rect x="${b0}" y="${top}" width="${bw}" height="${sh}" fill="${dot ? "#6d5733" : "#2a4a2c"}"/>` +
       `<g fill="none" stroke-width="1.7" stroke-linecap="round">${plants(b0)}${plants(b1, true)}</g><rect x="${b0 + 1.5}" y="${top}" width="${Math.max(1, bw - 3)}" height="${sh}" fill="none" stroke="#faf7f0" stroke-width="3"/>` +
-      tagBox(b0 + bw / 2, top + sh / 2 + 2, blank ? "Your sample" : `${fmtNum(til, til % 1 ? 1 : 0)} ${tag}`) +
-      tagBox(b0 + bw / 2, top - 13, W < 430 ? `${show("sam", sam)} sample` : `Sample ${show("sam", sam)} long`) +
+      tagBox(b0 + bw / 2, top + sh / 2 + 2, plan ? `${fmtNum(plan.plants, plan.plants % 1 ? 1 : 0)} plants` : blank ? "Your sample" : `${fmtNum(til, til % 1 ? 1 : 0)} ${tag}`) +
+      tagBox(b0 + bw / 2, top - 13, W < 430 ? `${show("sam", sam)} ${plan ? "of bed" : "sample"}` : `${plan ? "Measured length" : "Sample"} ${show("sam", sam)}${plan ? "" : " long"}`) +
       dim(b1, b1 + bw, 30) + tagBox(b1 + bw / 2, 33, `Bed ${show("bed", bed)}`) +
       (fw > ft.length * 7.3 + 20 ? dim(b0 + bw, b1, 30) + tagBox(b0 + bw + fw / 2, 33, ft) + (fw > 70 ? tagBox(b0 + bw + fw / 2, H - 24, "Furrow") : "") : "");
   }
-  const caption = "Two beds seen from above" + (cut ? ", with the sample shortened to fit." : ", drawn to scale from your measurements.");
+  const caption = `Two beds seen from above${plan ? ", one mark for each plant" : ""}` + (cut ? ", with the measured length shortened to fit." : ", drawn to scale from your measurements.");
   useEffect(() => { if (W) onCaption(caption); }, [caption, W, onCaption]);
 
   return (
