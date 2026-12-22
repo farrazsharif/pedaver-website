@@ -314,6 +314,8 @@ export function shareMessage(
     x.useAcres ? `• Field area: ${o.show("acr", n("acr"))}` : `• Field: ${o.show("len", n("len"))} × ${o.show("wid", n("wid"))}`,
     `• Bed top: ${o.show("bed", n("bed"))}`,
     `• Furrow: ${o.show("fur", n("fur"))}`,
+    // needs a width to count across, and a furrow (0 means a flat field with no beds)
+    ...(!x.useAcres && n("fur") > 0 ? [`• Beds in the field: ${fmtNum(bedsAcross(n("wid"), n("bed"), n("fur")), 0)}`] : []),
     "",
     "🔎 *Sample count*",
     `• Sample length: ${o.show("sam", n("sam"))}`,

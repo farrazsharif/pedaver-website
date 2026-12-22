@@ -193,10 +193,10 @@ export function createEngine(
           ? [{ id: "acr", ...wide, text: `Area ${api.show("acr", v.acr)}`, min: 0.1, max: 200, step: 0.05, val: (p: number) => (p * p * 0.9) / 43560, name: "Field area, acres" }]
           : [
               { id: "len", a: [-o, 1, 0], b: [-o, 1, L], text: `Length ${api.show("len", L)}`, min: 10, max: 3000, step: 1, axis: [0, 0, 1], name: "Field length, feet" },
-              { id: "wid", ...wide, text: `Width ${api.show("wid", W)} · ${bedsText(real)}`, min: 10, max: 3000, step: 1, name: "Field width, feet" },
+              { id: "wid", ...wide, text: `Width ${api.show("wid", W)}${v.fur > 0 ? ` · ${bedsText(real)}` : ""}`, min: 10, max: 3000, step: 1, name: "Field width, feet" },
             ],
-        tags: api.acres ? [{ p: [W / 2, low, L * 0.3], text: bedsText(real) }] : [], // otherwise the count sits on the width label
-        note: `${bedsText(real)} ${real === 1 ? "fits" : "fit"} in this field. Drag a round handle to resize the field, or drag anywhere else to turn it.`,
+        tags: api.acres && v.fur > 0 ? [{ p: [W / 2, low, L * 0.3], text: bedsText(real) }] : [], // otherwise the count sits on the width label
+        note: `${v.fur > 0 ? `${bedsText(real)} ${real === 1 ? "fits" : "fit"} in this field. ` : ""}Drag a round handle to resize the field, or drag anywhere else to turn it.`,
       };
     } };
 

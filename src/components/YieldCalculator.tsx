@@ -307,7 +307,7 @@ export default function YieldCalculator() {
     const label = f.u === "grain" && u?.label ? u.label : f.label;
     const equals = !errs[f.id] && f.u && (unit[f.id] ?? 0) > 0 && x[f.id] !== undefined
       ? `Equals ${showIn(UNITS[f.u][0], +x[f.id]!.toFixed(2), true)}. ` : "";
-    const beds = f.id === "wid" && !errs.wid && !errs.bed && !errs.fur && x.wid && x.bed && x.fur !== undefined
+    const beds = f.id === "wid" && !errs.wid && !errs.bed && !errs.fur && x.wid && x.bed && x.fur
       ? `${bedsText(bedsAcross(x.wid, x.bed, x.fur))}. ` : "";
     const input = (
       <div className={`flex items-center overflow-hidden rounded-[10px] border-[1.5px] bg-cream focus-within:border-primary focus-within:shadow-[0_0_0_3px_rgba(47,82,51,0.15)] ${e ? "border-[#b3261e]" : "border-[#cfc7b3]"}`}>
