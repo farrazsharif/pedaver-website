@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import TopView from "@/components/yield/TopView";
 import type { Engine, EngineApi, ViewId } from "@/components/yield/field3dEngine";
 import {
-  CROP_GROUPS, CROP_PRESETS, HA_PER_ACRE_INV, UNITS, cap, cropByKey, cropLabel, fieldGroups, fmtNum, isTheoretical,
+  CROP_GROUPS, CROP_PRESETS, HA_PER_ACRE_INV, UNITS, bedsAcross, bedsText, cap, cropByKey, cropLabel, fieldGroups, fmtNum, isTheoretical,
   plainUnit, richMessage, shareMessage, showIn, unitFromBase, unitToBase, work, workingSteps,
   type BaseValues, type CropPreset, type FieldDef, type FieldId, type Unit,
 } from "@/lib/content/yieldCalculator";
@@ -307,6 +307,8 @@ export default function YieldCalculator() {
     const label = f.u === "grain" && u?.label ? u.label : f.label;
     const equals = !errs[f.id] && f.u && (unit[f.id] ?? 0) > 0 && x[f.id] !== undefined
       ? `Equals ${showIn(UNITS[f.u][0], +x[f.id]!.toFixed(2), true)}. ` : "";
+    const beds = f.id === "wid" && !errs.wid && !errs.bed && !errs.fur && x.wid && x.bed && x.fur !== undefined
+      ? `${bedsText(bedsAcross(x.wid, x.bed, x.fur))}. ` : "";
     const input = (
       <div className={`flex items-center overflow-hidden rounded-[10px] border-[1.5px] bg-cream focus-within:border-primary focus-within:shadow-[0_0_0_3px_rgba(47,82,51,0.15)] ${e ? "border-[#b3261e]" : "border-[#cfc7b3]"}`}>
         <input id={`yc-${f.id}`} type="number" inputMode="decimal" step="any" min={0} max={f.pct ? 100 : undefined}
@@ -335,7 +337,7 @@ export default function YieldCalculator() {
           </div>
         ) : input}
         <p id={`yc-h-${f.id}`} className={`mt-1 text-sm leading-snug ${e ? "font-semibold text-[#a3211a]" : "text-ink-soft"}`}>
-          {e || `${equals}${f.hint ?? ""}`}
+          {e || `${equals}${beds}${f.hint ?? ""}`}
         </p>
       </div>
     );

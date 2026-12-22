@@ -8,7 +8,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any -- the scene kit is ported as is from the prototype */
 
 import type * as THREE from "three";
-import type { CropPreset, FieldId } from "@/lib/content/yieldCalculator";
+import { bedsAcross, bedsText, type CropPreset, type FieldId } from "@/lib/content/yieldCalculator";
 
 type T3 = typeof THREE;
 type V3 = [number, number, number];
@@ -152,7 +152,7 @@ export function createEngine(
       const api = API();
       const M = PLANTS[crop.key], hf = Math.min(3, Math.max(1.6, M.h / 12)), low = 0.9; // tall crops are drawn shorter here, or they would hide the furrows
       const L = v.len, W = v.wid, big = Math.max(L, W), bed = v.bed / 12, raw = (v.bed + v.fur) / 12;
-      const real = Math.max(1, Math.floor(W / raw + 1e-6)), n = Math.min(real, 500), pitch = W / n, bw = (pitch * bed) / raw;
+      const real = bedsAcross(W, v.bed, v.fur), n = Math.min(real, 500), pitch = W / n, bw = (pitch * bed) / raw;
       k.box("grass", 0x6f8748, W / 2, -0.6, L / 2, big * 40, 1, big * 40, { recv: 1 });
       const near = k.inst("near", k.geo.cube, 48); let q0 = 0;
       for (let i = -3; i <= 3; i++) for (let j = -5; j <= 1; j++) {
@@ -193,10 +193,10 @@ export function createEngine(
           ? [{ id: "acr", ...wide, text: `Area ${api.show("acr", v.acr)}`, min: 0.1, max: 200, step: 0.05, val: (p: number) => (p * p * 0.9) / 43560, name: "Field area, acres" }]
           : [
               { id: "len", a: [-o, 1, 0], b: [-o, 1, L], text: `Length ${api.show("len", L)}`, min: 10, max: 3000, step: 1, axis: [0, 0, 1], name: "Field length, feet" },
-              { id: "wid", ...wide, text: `Width ${api.show("wid", W)}`, min: 10, max: 3000, step: 1, name: "Field width, feet" },
+              { id: "wid", ...wide, text: `Width ${api.show("wid", W)} · ${bedsText(real)}`, min: 10, max: 3000, step: 1, name: "Field width, feet" },
             ],
-        tags: [{ p: [W / 2, low, L * 0.3], text: real === 1 ? "1 bed" : `${real.toLocaleString("en-US")} beds` }],
-        note: `${real === 1 ? "1 bed fits" : `${real.toLocaleString("en-US")} beds fit`} in this field. Drag a round handle to resize the field, or drag anywhere else to turn it.`,
+        tags: api.acres ? [{ p: [W / 2, low, L * 0.3], text: bedsText(real) }] : [], // otherwise the count sits on the width label
+        note: `${bedsText(real)} ${real === 1 ? "fits" : "fit"} in this field. Drag a round handle to resize the field, or drag anywhere else to turn it.`,
       };
     } };
 

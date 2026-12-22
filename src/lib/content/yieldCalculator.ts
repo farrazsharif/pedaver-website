@@ -278,6 +278,11 @@ const ICON: Record<string, string> = {
   cotton: "🌿", potato: "🥔", sugarcane: "🎋", onion: "🧅", "fruit-veg": "🍅", "custom-grains": "🌾",
 };
 
+/** Whole beds that fit across a field width (feet), for a bed top and furrow in inches. */
+export const bedsAcross = (widthFt: number, bedIn: number, furrowIn: number) =>
+  Math.max(1, Math.floor((widthFt * 12) / (bedIn + furrowIn) + 1e-6));
+export const bedsText = (n: number) => (n === 1 ? "1 bed" : `${n.toLocaleString("en-US")} beds`);
+
 /** Is this the full, theoretical yield (no allowances taken off)? */
 export const isTheoretical = (c: CropPreset, x: BaseValues) =>
   c.mode === "grains" ? x.bear === 100 && x.rec === 100 : x.rec === 100;
