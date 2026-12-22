@@ -147,10 +147,10 @@ export function createEngine(
   type Info = { box: number[]; fog: number; lines: Line[]; tags: { p: V3; text: string }[]; note: string };
   type View = { id: ViewId; az: number; el: number; low?: number; build: (k: any, v: Record<string, number>, crop: CropPreset) => Info };
 
-  const FIELD: View = { id: "field", az: -0.6, el: 0.43,
+  const FIELD: View = { id: "field", az: -0.42, el: 0.76,
     build(k, v, crop) {
       const api = API();
-      const M = PLANTS[crop.key], hf = Math.max(1.6, M.h / 12), low = hf * 0.55 + 0.25;
+      const M = PLANTS[crop.key], hf = Math.min(3, Math.max(1.6, M.h / 12)), low = 0.9; // tall crops are drawn shorter here, or they would hide the furrows
       const L = v.len, W = v.wid, big = Math.max(L, W), bed = v.bed / 12, raw = (v.bed + v.fur) / 12;
       const real = Math.max(1, Math.floor(W / raw + 1e-6)), n = Math.min(real, 500), pitch = W / n, bw = (pitch * bed) / raw;
       k.box("grass", 0x6f8748, W / 2, -0.6, L / 2, big * 40, 1, big * 40, { recv: 1 });
@@ -160,17 +160,21 @@ export function createEngine(
         near.put(W / 2 + i * big * 1.28, -0.3, L / 2 + j * big * 1.22 - (j < 0 ? big * 0.25 : 0), big * 1.2, 0.8, big * 1.14, 0, [0x7f9a4e, 0x8f9f55, 0xa79a5a, 0x6b8a45, 0x93804f][Math.floor(rnd(q0 * 3) * 5)]);
       }
       near.done();
-      k.box("soil", 0x8a6242, W / 2, 0, L / 2, W, 0.5, L, { recv: 1 });
+      k.box("soil", 0xa87a52, W / 2, 0, L / 2, W, 0.5, L, { recv: 1 });
       const e = Math.max(1.6, big * 0.009);
       [[W / 2, -e / 2, W + 2 * e, e], [W / 2, L + e / 2, W + 2 * e, e], [-e / 2, L / 2, e, L], [W + e / 2, L / 2, e, L]].forEach((b, i) => k.box("bund" + i, 0xa57c55, b[0], 0.35, b[1], b[2], 1.5, b[3], { recv: 1 }));
       const beds = k.inst("beds", k.geo.cube, 500), tuft = k.inst("tuft", k.geo.tuft, 14000), [row, pal] = M.field;
-      for (let i = 0; i < n; i++) beds.put(pitch * (i + 0.5), low / 2 + 0.2, L / 2, bw, low, L * 0.985, 0, row);
+      for (let i = 0; i < n; i++) beds.put(pitch * (i + 0.5), low / 2 + 0.2, L / 2, bw, low, L * 0.985, 0, 0xa87a52);
+      // brown bed sides with a thin green top, so one bed reads as one green strip between brown furrows
+      const caps = k.inst("caps", k.geo.cube, 500);
+      for (let i = 0; i < n; i++) caps.put(pitch * (i + 0.5), low + 0.24, L / 2, bw * 0.97, 0.1, L * 0.98, 0, row);
+      caps.done();
       const sp = Math.max(1.5, Math.sqrt((n * bw * L) / 12500)), across = Math.max(1, Math.round(bw / sp)), along = Math.max(1, Math.floor((L * 0.98) / sp)), gx = bw / across;
       let c = 0;
       for (let i = 0; i < n; i++) for (let a = 0; a < across; a++) for (let j = 0; j < along; j++) {
         if (c >= 14000) break;
         const r = rnd(c), q = rnd(c + 0.5), z = L * 0.01 + (j + 0.5 + (r - 0.5) * 0.7) * ((L * 0.98) / along);
-        tuft.put(pitch * i + (pitch - bw) / 2 + gx * (a + 0.5 + (q - 0.5) * 0.4), low, z, Math.max(gx * 0.95, sp * 0.5), hf * (0.34 + r * 0.24), sp * 1.1, q * 6, pal[Math.floor(rnd(c * 1.7) * 5)]);
+        tuft.put(pitch * i + (pitch - bw) / 2 + bw * 0.12 + gx * 0.76 * (a + 0.5 + (q - 0.5) * 0.3), low + 0.2, z, gx * 0.6, (hf - low) * (0.75 + r * 0.45), gx * 0.6, q * 6, pal[Math.floor(rnd(c * 1.7) * 5)]);
         c++;
       }
       beds.done(); tuft.done();
@@ -191,8 +195,8 @@ export function createEngine(
               { id: "len", a: [-o, 1, 0], b: [-o, 1, L], text: `Length ${api.show("len", L)}`, min: 10, max: 3000, step: 1, axis: [0, 0, 1], name: "Field length, feet" },
               { id: "wid", ...wide, text: `Width ${api.show("wid", W)}`, min: 10, max: 3000, step: 1, name: "Field width, feet" },
             ],
-        tags: [],
-        note: `About ${real} beds fit in this field. Drag a round handle to resize the field, or drag anywhere else to turn it.`,
+        tags: [{ p: [W / 2, low, L * 0.3], text: real === 1 ? "1 bed" : `${real.toLocaleString("en-US")} beds` }],
+        note: `${real === 1 ? "1 bed fits" : `${real.toLocaleString("en-US")} beds fit`} in this field. Drag a round handle to resize the field, or drag anywhere else to turn it.`,
       };
     } };
 
