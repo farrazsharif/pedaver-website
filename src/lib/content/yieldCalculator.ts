@@ -281,6 +281,8 @@ const ICON: Record<string, string> = {
 /** Whole beds that fit across a field width (feet), for a bed top and furrow in inches. */
 export const bedsAcross = (widthFt: number, bedIn: number, furrowIn: number) =>
   Math.max(1, Math.floor((widthFt * 12) / (bedIn + furrowIn) + 1e-6));
+/** With only an area, the pictures draw a nearly square field (length 0.9 of the width, as 198 x 220 ft); feet. */
+export const widthFromAcres = (acres: number) => Math.sqrt((acres * SQ_FT_PER_ACRE) / 0.9);
 export const bedsText = (n: number) => (n === 1 ? "1 bed" : `${n.toLocaleString("en-US")} beds`);
 
 /** Is this the full, theoretical yield (no allowances taken off)? */
@@ -314,8 +316,10 @@ export function shareMessage(
     x.useAcres ? `• Field area: ${o.show("acr", n("acr"))}` : `• Field: ${o.show("len", n("len"))} × ${o.show("wid", n("wid"))}`,
     `• Bed top: ${o.show("bed", n("bed"))}`,
     `• Furrow: ${o.show("fur", n("fur"))}`,
-    // needs a width to count across, and a furrow (0 means a flat field with no beds)
-    ...(!x.useAcres && n("fur") > 0 ? [`• Beds in the field: ${fmtNum(bedsAcross(n("wid"), n("bed"), n("fur")), 0)}`] : []),
+    // a furrow of 0 means a flat field with no beds; an area alone gives only an "about" count
+    ...(n("fur") > 0 ? [x.useAcres
+      ? `• Beds in the field: about ${fmtNum(bedsAcross(widthFromAcres(n("acr")), n("bed"), n("fur")), 0)} (nearly square field)`
+      : `• Beds in the field: ${fmtNum(bedsAcross(n("wid"), n("bed"), n("fur")), 0)}`] : []),
     "",
     "🔎 *Sample count*",
     `• Sample length: ${o.show("sam", n("sam"))}`,

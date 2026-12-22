@@ -92,3 +92,36 @@ _PQNK Crop Calculator, Pedaver_
 ⚖️ *Allowances*
 • Harvest recovery: 90%
 • 1 maund: 40 kg
+
+=== 4. Wheat, total area 8 kanal ===
+🌾 *WHEAT YIELD ESTIMATE*
+_PQNK Crop Calculator, Pedaver_
+
+📊 *Yield per acre*
+*124.0 maunds* of grain
+4,960 kg per acre
+12.26 tonnes per hectare
+
+🚜 *Whole field (1 acre)*
+*124.0 maunds*
+4,960 kg
+
+📏 *Field and beds*
+• Field area: 8 kanal
+• Bed top: 42 inches
+• Furrow: 18 inches
+• Beds in the field: about 44 (nearly square field)
+
+🔎 *Sample count*
+• Sample length: 36 inches
+• Tillers counted: 427
+• Filled grains per head: 80
+• Grains in 1 kg: 20,000
+• Tillers per acre: 1,240,008
+
+⚖️ *Allowances*
+• Tillers that bear: 100%
+• Harvest recovery: 100%
+• 1 maund: 40 kg
+
+⚠️ _Theoretical yield with no losses. The real harvest is usually lower._

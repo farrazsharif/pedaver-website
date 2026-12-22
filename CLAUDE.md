@@ -10,7 +10,7 @@ The Crop Yield Calculator at `/yield-calculator/` (2026-12-21, from Asif's wheat
 `src/lib/content/yieldCalculator.ts`, 3D in `src/components/yield/field3dEngine.ts`, three.js pinned at 0.128.0) is
 linked from the homepage button, footer, Resources, Ask, and (Asif's handoff, 2026-12-21) the main menu as
 "Crop Calculator", which moved the phone-menu switch from 900 to 1000 px. `npm test` checks it against
-`tests/yield-calculator/` (Asif's 25 cases and 3 WhatsApp messages).
+`tests/yield-calculator/` (25 cases, 4 WhatsApp messages).
 
 ## Working on this project
 - Read `README.md` for the human workflow and `AGENTS.md` for Next.js 16 caveats.

@@ -1,5 +1,5 @@
 // Checks the Crop Yield Calculator against the author's handoff (tests/yield-calculator/):
-// the 25 cases in test-cases.json and the three messages in expected-messages.txt.
+// the 25 cases in test-cases.json and the messages in expected-messages.txt.
 // Run: npm test
 import { readFileSync } from "node:fs";
 import {
@@ -58,6 +58,7 @@ const msgs: [string, Case["input"], boolean][] = [
   ["wheat", { ...base, rec: { value: 100, unit: "%" }, bear: { value: 100, unit: "%" }, til: { value: 427, unit: "" }, gph: { value: 80, unit: "" }, gkg: { value: 20000, unit: "grains / kg" } }, false],
   ["wheat", { ...base, bed: { value: 30, unit: "inches" }, rec: { value: 100, unit: "%" }, bear: { value: 100, unit: "%" }, til: { value: 427, unit: "" }, gph: { value: 80, unit: "" }, gkg: { value: 20000, unit: "grains / kg" } }, true],
   ["cotton", { ...base, rec: { value: 90, unit: "%" }, til: { value: 130, unit: "" }, gph: { value: 3.2, unit: "grams" } }, false],
+  ["wheat", { acr: { value: 8, unit: "kanal" }, bed: base.bed, fur: base.fur, sam: base.sam, mnd: base.mnd, rec: { value: 100, unit: "%" }, bear: { value: 100, unit: "%" }, til: { value: 427, unit: "" }, gph: { value: 80, unit: "" }, gkg: { value: 20000, unit: "grains / kg" } }, false],
 ];
 msgs.forEach(([key, input, stale], i) => {
   const { c, x, units } = setup(key, input);
