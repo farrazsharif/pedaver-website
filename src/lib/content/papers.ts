@@ -718,9 +718,9 @@ export const papers: Paper[] = [
     title: "Chilli Production Under PQNK (PICNIC)",
     summary:
       "Chilli is biologically perennial and can remain productive for over a decade, but conventional short-cycle, urea-dependent management collapses that potential into a pest-prone annual grind. This paper shows how PQNK's soil-conversion framework and a single apical-pinching intervention restore chilli to a low-cost, high-density perennial crop, validated on a Hafizabad farm.",
-    modifiedDate: "2026-10-16",
+    modifiedDate: "2026-12-22",
     publishedDate: "2026-07-25",
-    pdfPath: "/papers/chilli-production-under-pqnk.pdf?v=nd1127",
+    pdfPath: "/papers/chilli-production-under-pqnk.pdf?v=j1222",
     heroImage: "/images/crops/chilli-closeup.jpg",
     abstract: [
       "The paper opens by recovering what it calls a forgotten reality: chilli (Capsicum spp.) is biologically perennial, similar in this respect to cotton, and can remain productive for many years, sometimes exceeding a decade, where severe cold stress is absent or properly managed. Yield decline, it argues, is not inherent to the plant but is induced by cold stress, soil ecosystem collapse, and repeated chemical and mechanical disturbance, so PQNK grows chilli with an explicit intention of longevity.",
@@ -1069,13 +1069,14 @@ export const papers: Paper[] = [
     title: "The Healer's Dialogue: From Weed Signal to Soil Silence (A PQNK Pathway to Self-Regulating Abundance)",
     summary:
       "Responding to a farmer's question about using weeds as nutrient-deficiency indicators, this dialogue explains that in PQNK the goal isn't to manage weeds as permanent indicator crops, but to run a four-step protocol that resolves the soil problems they signal so the weeds voluntarily depart.",
+    modifiedDate: "2026-12-22",
     publishedDate: "2026-07-25",
-    pdfPath: "/papers/the-healers-dialogue-from-weed-signal-to-soil-silence.pdf?v=nd1127",
+    pdfPath: "/papers/the-healers-dialogue-from-weed-signal-to-soil-silence.pdf?v=j1222",
     abstract: [
       "A farmer asks whether, since weeds compensate for specific soil deficiencies (nitrogen-fixing weeds where nitrogen is low, erosion-preventing weeds where erosion is severe), PQNK farmers can deliberately use indicator plants to manage nutrition in early crops. The answer affirms the diagnosis but redirects the strategy: weeds are read as the soil's own healing response to a collapsed system, and the PQNK role is not to add inputs or manage intercrops but to remove obstacles so the soil's own intelligence completes the healing, after which the need for weeds-as-medicine disappears entirely.",
       "The paper reads dominant native weeds as precise diagnostic tools: Dheet (Field Bindweed) and Kundi (Purple Nut Sedge) signal hardpan, severe compaction, and waterlogging; Jangli Jai (Wild Oat) and Maina (Wild Mustard) indicate a crusted surface and poor structure; Kulfa (Purslane) indicates compaction coupled with high salinity; broadleaf Chulai (Amaranth) signals disturbed, lifeless, low-organic-matter soil; and Leh (Cogon Grass) and Kans (Saccharum spontaneum) mark the final stage of severely degraded, acidic, exhausted soils.",
       "The prescribed four-step correction sequence starts by breaking the hardpan with a subsoiler to reconnect the soil to the aquifer and end the waterlogging many weeds exploit, then corrects soil chemistry with a deep leaching irrigation combined with 8 kg of sulfuric acid per acre, a one-time action that reacts specifically with calcium carbonate to break apart tightly bound salt clusters into mobile, soluble particles that can now be leached downward through the enlarged pores the hardpan-breaking step created.",
-      "The third step builds permanent raised beds with dedicated furrows for all tractor traffic, and sows Jantar (Sesbania aculeata) densely across them; its deep taproot follows the subsoiler's path further into the subsoil, creating permanent biological channels and pulling minerals to the surface. The fourth step closes the loop: the Jantar is cut at flowering rather than uprooted, its roots left in place as earthworm food and fungal roadmap, its chopped biomass spread as the bed's first self-generated mulch, and the first cash crop planted directly into that mulch with a no-till planter.",
+      "The third step builds permanent raised beds with dedicated furrows for all tractor traffic, and sows Jantar (Sesbania aculeata) densely across them; its deep taproot follows the subsoiler's path further into the subsoil, creating permanent biological channels and pulling minerals to the surface. The fourth step closes the loop: the Jantar is cut at about 6 feet (1.8 m) rather than uprooted, its roots left in place as earthworm food and fungal roadmap, its chopped biomass spread as the bed's first self-generated mulch, and the first cash crop planted directly into that mulch with a no-till planter.",
       "The paper's closing argument is that this protocol resolves the five root causes that summoned the weeds in the first place, hardpan, pH/salt lock-up, bare soil, weak biology, and surface waterlogging, so that as the restored soil's own crops, fed by mineral abundance and ceaseless microbial work, become dominant, the weeds recede into the background seed bank, their diagnostic purpose fulfilled.",
     ],
     keyTakeaways: [
@@ -1083,7 +1084,7 @@ export const papers: Paper[] = [
       "Specific mapping: Dheet/Kundi signal hardpan and waterlogging; Kulfa signals compaction plus salinity; Leh/Kans mark severely degraded, acidic, exhausted soil.",
       "The one-time chemistry correction applies 8 kg of sulfuric acid per acre with deep irrigation to break apart calcium carbonate clusters and leach salts, but only works once the hardpan is broken so the mobilized particles can actually move through the soil.",
       "Jantar (Sesbania) is sown densely on new permanent beds specifically to extend the subsoiler's fracture deeper into the profile and mine minerals to the surface.",
-      "Jantar biomass is never removed from the field; it's cut at flowering, chopped, and left in place as the bed's first self-generated mulch layer.",
+      "Jantar biomass is never removed from the field; it's cut at about 6 feet (1.8 m), chopped, and left in place as the bed's first self-generated mulch layer.",
       "The protocol claims to resolve five separate root causes of weed pressure at once: hardpan, chemical lock-up, bare soil, weak biology, and surface waterlogging.",
     ],
   },
