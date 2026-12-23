@@ -19201,5 +19201,97 @@
 "why":"how a soft, mulched, never-tilled bed lets corms form at the surface without earthing up"
 }
 ]
+},
+{
+"slug":"how-much-land-does-an-animal-need",
+"primarySubject":"How much land livestock need: what the world land-use figures say, the difference between grazing land and cropland, and how PQNK fodder on permanent mulched beds feeds about 10 to 14 adult animals from one acre without bought concentrate, with milk and meat free of agrochemical traces",
+"questionsAnswered":[
+"How much land does one animal need?",
+"How many animals can one acre feed under PQNK?",
+"How many cows or buffaloes can I keep on one acre of fodder?",
+"How much fresh fodder does an adult animal eat in a day?",
+"How much fodder does PQNK maize give per acre in a year?",
+"Is concentrate feed needed with PQNK maize fodder?",
+"Do livestock use too much of the world's farmland?",
+"Is milk and meat from PQNK fodder free of agrochemicals?",
+"Can crop straw be fed to animals under PQNK?"
+],
+"keywords":[
+"livestock",
+"fodder",
+"animals per acre",
+"stocking rate",
+"carrying capacity",
+"land use",
+"grazing land",
+"cropland",
+"feed crops",
+"maize fodder",
+"silage",
+"dry matter",
+"concentrate feed",
+"dairy",
+"buffalo",
+"cow",
+"Gir",
+"Sahiwal",
+"milk quality",
+"meat quality",
+"CLA",
+"butterfat",
+"agrochemical residues",
+"alfalfa"
+],
+"geography":"Universal; Pakistan and India as cases",
+"crops":[
+"Maize (Corn)",
+"Napier Grass",
+"Alfalfa"
+],
+"fieldProblems":[
+"High Input / Production Cost",
+"Animal Health / Welfare / Product Quality",
+"Contamination / Residue / Food Safety Risk",
+"Bare / Exposed Soil"
+],
+"problemFamily":[
+"Cost, Profit & Markets",
+"Yield & Produce Quality"
+],
+"fieldPractices":[
+"Livestock/Aquaculture Integration",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Crop Residue Retention",
+"Reduced/Eliminated Chemical Input"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Soil",
+"Plants",
+"Food Quality"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Planting",
+"Harvest"
+],
+"evidenceType":"Field Observation",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how covered, living soil grows more fodder from each acre without fertiliser"
+},
+{
+"page":"/science/nutrition",
+"why":"how the health of the soil passes through the fodder into milk and meat"
+}
+]
 }
 ]

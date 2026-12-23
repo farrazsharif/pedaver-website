@@ -6663,6 +6663,31 @@ export const papers: Paper[] = [
       "Taro tolerates shade, so it suits orchard alleys and the PQNK kitchen garden.",
     ],
   },
+  {
+    slug: "how-much-land-does-an-animal-need",
+    kpNumber: 251,
+    libraryDate: "2026-12-23",
+    category: "Crop-Specific Guides",
+    title: "How Much Land Does an Animal Need? Livestock, Fodder and Living Soil under PQNK",
+    summary:
+      "Livestock use about 80 percent of the world’s farmland and give 17 percent of its calories. This paper reads those figures as a question about the soil: PQNK fodder maize, up to four crops a year on permanent mulched beds and cut with the grain formed in the cob, feeds about 10 to 14 adult animals from one acre without bought concentrate, and gives milk and meat with no traces of agrochemicals.",
+    publishedDate: "2026-12-23",
+    pdfPath: "/papers/how-much-land-does-an-animal-need.pdf",
+    abstract: [
+      "Agriculture uses 44 percent of the world’s habitable land, about 12 billion acres (48 million square kilometres). Grazing land and feed crops together take about 80 percent of that, yet meat, dairy and farmed fish supply 17 percent of the world’s calories and 38 percent of its protein. The usual conclusion is that there are too many animals.",
+      "A closer look shows two very different kinds of land inside the figure. Much of the grazing land cannot grow crops at all, and there the animal makes food from grass that people cannot eat. The real competition is on cropland, where more than a third of the area grows feed instead of food.",
+      "PQNK works on that land. On permanent raised beds under mulch, a perennial fodder is planted once and cut for several years, with no ploughing, no fertiliser and no pesticide. Four crops of maize a year, cut with the grain formed in the cob, feed about 10 to 14 adult animals from one acre without bought concentrate. More fodder from each acre means fewer acres for each animal, and more land free to grow food for people.",
+    ],
+    keyTakeaways: [
+      "The animal does not decide how much land it needs. The soil does.",
+      "Much of the world’s grazing land cannot grow crops, and grass and animals belong there. The real competition is on cropland, where about 38 percent of the area grows feed.",
+      "Up to four crops of PQNK fodder maize a year, at 600 to 800 maunds (24 to 32 tonnes) each, give 96 to 128 tonnes of fresh fodder from one acre.",
+      "An adult animal of about 880 lb (400 kg) eats no more than 55 lb (25 kg) of fresh PQNK fodder a day, so one acre feeds about 10 to 14, against 3 to 4 in traditional practice.",
+      "Maize cut with the grain formed in the cob already carries its grain, so bought concentrate is not needed; alfalfa from the same farm adds protein.",
+      "PQNK fodder is grown without fertiliser, pesticide or weedkiller, so no traces of agrochemicals pass into the milk or the meat.",
+      "Crop residue stays on the grain beds. The animals are fed from beds planted with fodder for them.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
