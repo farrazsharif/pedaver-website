@@ -1554,6 +1554,24 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "wheat",
     tags: ["wheat", "wheat area", "India", "input cost", "cost of production", "water shortage", "soil moisture", "El Niño", "rapeseed", "oilseeds", "irrigation water", "hardpan", "raised beds", "mulch", "food security", "advisory", "Q&A"],
   },
+  {
+    feNumber: 99,
+    title: "Garlic on PQNK: Five Lines on a 42-Inch Bed, Mulched with Leftover Fodder, and a Bird That Eats the Insects",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Young garlic planted on 4 December 2026, five lines on 42-inch raised beds, being mulched with chopped fodder left over by the farm's animals",
+    year: 2026,
+    date: "2026-12-23",
+    farmer: "Yogesh Rajput",
+    location: "Mumbai, India",
+    summary:
+      "Farmer Yogesh Rajput of Mumbai, India, speaking in Hindi, shows his young garlic on PQNK raised beds. He planted it on 4 December, five lines on each 42-inch (107 cm) bed. It has come up well, he says, and is growing well. The video shows the mulch being spread by hand from a basin, between and around the young plants. The mulch costs him nothing extra: it is the chopped fodder that his animals leave uneaten. The close-ups show the green shoots standing up through the covered soil, and the closing photograph shows bed after bed under mulch, with the furrows between them. He then turns the camera to a black bird with a long forked tail, a drongo, sitting on a bare pole beside the field. He sees it every morning, he says: it flies down to the bed, picks out an insect, returns to its perch and eats it, and the video follows it as it does so. The record shows two things a PQNK farm already has: a mulch made from what would otherwise be waste, and birds that keep insects in check without any spray.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/T3QLDXgoY3I",
+    videoId: "T3QLDXgoY3I",
+    relatedKpSlug: "transforming-garlic-and-onion-cultivation-through-pqnk",
+    relatedCropSlug: "onion-garlic",
+    tags: ["garlic", "five lines", "42-inch bed", "raised beds", "mulch", "mulching by hand", "leftover fodder", "animal fodder", "farm waste", "December planting", "birds", "drongo", "natural pest control", "insects", "biodiversity", "no spray", "farmer testimony", "Yogesh Rajput", "Mumbai", "India", "Hindi"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
