@@ -6713,6 +6713,30 @@ export const papers: Paper[] = [
       "Governments can pay more for the full system, begin with breaking the hardpan and forming permanent beds, and say when the work is complete.",
     ],
   },
+  {
+    slug: "gabe-brown-six-principles-and-pqnk",
+    kpNumber: 253,
+    libraryDate: "2026-12-24",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "Gabe Brown’s Six Principles and PQNK: One Teacher, Two Roads",
+    summary:
+      "Gabe Brown of North Dakota and PQNK both learned from nature: no plough, no bare soil, living roots. This paper compares what each asks the farmer to do. Brown gives six principles to adapt, with cattle on the field and the hardpan left to roots and time. PQNK gives eight steps in order, breaks the hardpan once, and has its own machines, tractor-mounted and hand-pushed.",
+    publishedDate: "2026-12-24",
+    pdfPath: "/papers/gabe-brown-six-principles-and-pqnk.pdf",
+    abstract: [
+      "Gabe Brown stopped ploughing in 1993 and rebuilt the soil of his ranch in North Dakota with cover crops, crop diversity and grazing cattle. His six principles of soil health are now taught across North America. PQNK reached many of the same truths from the farms of South Asia: soil must not be ploughed, must not lie bare, and must be kept alive by roots. The two are close in spirit, but they are different in method. Brown’s principles are adapted by each farmer to the farm, depend on livestock, and leave the hardpan to be opened slowly by roots.",
+      "PQNK is a complete system with a fixed order of steps. The hardpan is broken once at the beginning, permanent raised beds are formed, and the soil stays under mulch. Livestock are not required, and it has its own machines, from tractor-mounted planters to hand-pushed ones for small plots. PQNK also names the end of the road. Regenerative is the third of four stages: degraded, transition, regenerative, and the final sustained state, a closed loop that needs nothing from outside the field.",
+    ],
+    keyTakeaways: [
+      "Gabe Brown rebuilt the soil of his ranch without ploughing, raising organic matter from below 2 percent to between 5.3 and 7.9 percent.",
+      "Both roads share the same foundation: nature as the teacher, no plough, no bare soil, and living roots.",
+      "After 16 years of no-till, a field on his ranch still had a noticeable tillage layer. PQNK breaks the hardpan once, at the beginning.",
+      "Brown’s principles depend on cattle grazing the field. PQNK does not require livestock; the crop’s own roots and residue feed the soil.",
+      "PQNK sees four stages: degraded, transition phase, regenerative, and the final sustained state, a closed loop. Regenerative is a stage on the road, not its end.",
+      "PQNK has its own machines: subsoiler, bed shaper, SIPP, VIPP, bed reaper and mulcher for the tractor, and hand-pushed planters for small farms and gardens.",
+      "A small farmer hires a tractor only once, to break the hardpan and form the beds. After that, one person can sow the farm by hand.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

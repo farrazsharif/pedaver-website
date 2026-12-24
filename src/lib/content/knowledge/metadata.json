@@ -19383,5 +19383,100 @@
 "why":"why breaking the hardpan and keeping the soil covered come before every other practice"
 }
 ]
+},
+{
+"slug":"gabe-brown-six-principles-and-pqnk",
+"primarySubject":"Comparison of Gabe Brown's six principles of soil health with PQNK: what they share, how each treats the hardpan, livestock, cover crops, fertiliser and weeds, the four stages from degraded to sustained soil, and the PQNK machines, tractor-mounted and hand-pushed",
+"questionsAnswered":[
+"What is the difference between Gabe Brown's method and PQNK?",
+"Is PQNK the same as Gabe Brown's regenerative agriculture?",
+"What are Gabe Brown's six principles of soil health?",
+"Does no-till remove the hardpan?",
+"Do I need cattle for regenerative farming?",
+"Does PQNK need livestock?",
+"What machines does PQNK use?",
+"Are there hand-pushed PQNK planters for small farms?",
+"Can I farm PQNK without a tractor?",
+"What are the four stages from degraded to sustained soil?"
+],
+"keywords":[
+"Gabe Brown",
+"six principles",
+"soil health",
+"Dirt to Soil",
+"Brown's Ranch",
+"North Dakota",
+"Understanding Ag",
+"regenerative agriculture",
+"no-till",
+"hardpan",
+"tillage layer",
+"cover crops",
+"livestock integration",
+"mob grazing",
+"four stages",
+"sustained state",
+"closed loop",
+"PQNK machines",
+"SIPP",
+"VIPP",
+"hand-pushed planter",
+"bed reaper",
+"mulcher",
+"ACI"
+],
+"geography":"Universal; United States and South Asia as cases",
+"crops":[],
+"fieldProblems":[
+"Terminology / Framework Confusion",
+"Hardpan",
+"External Input Dependency"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots",
+"Machinery & Field Operations"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Livestock/Aquaculture Integration",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"Raised Bed Shaper (PQNK machine)",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)",
+"Mulcher & Bed Renovator (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover",
+"Maximum Biodiversity"
+],
+"productionStages":[
+"Transition/Conversion",
+"Planting"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the four stages, and why the one-time repair comes before the biology"
+},
+{
+"page":"/science/soil",
+"why":"why rain, air and roots must pass below the old plough layer"
+}
+]
 }
 ]
