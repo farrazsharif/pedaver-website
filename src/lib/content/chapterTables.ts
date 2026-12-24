@@ -2134,4 +2134,18 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Harvest", "Digging the whole field", "Lifting from under the mulch; the bed is left intact"],
     ["After harvest", "Leaves and stalks removed or burnt", "Leaves and stalks returned to the bed as mulch"],
   ] },
+  "kp252-table-01.png": { headers: ["Point", "USDA fact sheet, February 2026", "PQNK"], rows: [
+    ["What it is", "A conservation management approach", "A complete production system"],
+    ["What the farmer must do", "At least one primary practice, with an assessment and soil tests", "All the steps, in order"],
+    ["Ploughing", "No-till and reduced tillage are both on the list", "None, after the hardpan is broken once"],
+    ["Hardpan", "Not mentioned", "Broken once with a subsoiler, about 22 in. (56 cm) deep"],
+    ["Permanent raised beds", "Not mentioned", "The foundation of the field; wheels stay in the furrows"],
+    ["Soil cover", "Mulching and cover crops are choices on the list", "Permanent organic mulch on every bed"],
+    ["Fertiliser", "Managed", "None on mature soil; a small corrective dose only during conversion"],
+    ["Pests", "Managed", "Below 2 percent where every step is followed; no sprays"],
+    ["Water", "Irrigation is managed", "No flooding; mature beds need no irrigation at 16 in. (400 mm) of rain or more"],
+    ["Crop rotation", "A choice on the list", "Not needed on mature soil"],
+    ["How progress is seen", "Soil health tests in the first and last year", "In the field: moisture by the ball test, roots, soil life and the crop itself"],
+    ["When it is complete", "Not stated", "When the soil sustains the crop with nothing from outside"],
+  ] },
 };

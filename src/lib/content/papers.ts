@@ -6688,6 +6688,30 @@ export const papers: Paper[] = [
       "Crop residue stays on the grain beds. The animals are fed from beds planted with fodder for them.",
     ],
   },
+  {
+    slug: "what-does-regenerative-mean-usda-definition-and-pqnk",
+    kpNumber: 252,
+    libraryDate: "2026-12-24",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "What Does Regenerative Mean? The USDA Definition and PQNK",
+    summary:
+      "The USDA’s regenerative programme, US$700 million rising to US$1 billion, defines regenerative agriculture in one sentence. This paper welcomes the step, reads the definition word by word, and sets beside it the PQNK definition: a farm is regenerative when its soil, once corrected, goes on producing by itself.",
+    publishedDate: "2026-12-24",
+    pdfPath: "/papers/what-does-regenerative-mean-usda-definition-and-pqnk.pdf",
+    abstract: [
+      "Regenerative agriculture now has the backing of the government of one of the world’s largest farming nations. The USDA’s Natural Resources Conservation Service (NRCS) runs the Regenerative Pilot Program, which began with US$700 million and rises to US$1 billion in fiscal year 2027. Its fact sheet of February 2026 defines regenerative agriculture as a conservation management approach that improves soil health, water management and natural vitality. The aims are right, and the whole-farm view is a real advance. But the definition describes what is hoped for, not what must be done. A farmer qualifies with a whole-farm assessment, soil health tests and at least one practice from a list. The fact sheet sets no limit on ploughing, fertiliser or pesticide, and it does not mention the hardpan beneath the ploughed field.",
+      "PQNK defines the same goal by what is seen in the field: no standing water, no tillage, soil never bare of organic mulch, and nothing brought from outside, not even seed, once the soil is mature. The first definition can fund a beginning. The second tells the farmer when the work is complete.",
+    ],
+    keyTakeaways: [
+      "The USDA defines regenerative agriculture as a conservation management approach that works through improved soil health, water management and natural vitality.",
+      "A farmer qualifies with a whole-farm assessment, soil health tests and at least one practice from a list of fifteen.",
+      "The fact sheet sets no limit on ploughing, fertiliser or pesticide, and does not mention the hardpan beneath the ploughed field.",
+      "One practice is not a system: no-till over an unbroken hardpan, or without mulch, leaves the main harm in place.",
+      "The PQNK definition can be checked by standing in the field: no standing water, no tillage, no bare ground, and nothing brought from outside, not even seed.",
+      "The bed is made to fit the tractor. The 42 in. (107 cm) bed with an 18 in. (46 cm) furrow suits two-wheel-drive tractors of 50 to 75 HP; it is not a fixed rule, and rain-fed land can have wider beds.",
+      "Governments can pay more for the full system, begin with breaking the hardpan and forming permanent beds, and say when the work is complete.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

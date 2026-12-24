@@ -19293,5 +19293,88 @@
 "why":"how the health of the soil passes through the fodder into milk and meat"
 }
 ]
+},
+{
+"slug":"what-does-regenerative-mean-usda-definition-and-pqnk",
+"primarySubject":"What the USDA means by regenerative agriculture in its Regenerative Pilot Program, what the definition leaves out, and the PQNK definition: a farm is regenerative when its soil, once corrected, goes on producing by itself",
+"questionsAnswered":[
+"What is the USDA definition of regenerative agriculture?",
+"What does regenerative agriculture really mean?",
+"What is the Regenerative Pilot Program?",
+"What must a farmer do to join the USDA regenerative programme?",
+"When is a farm truly regenerative?",
+"How does PQNK define regenerative agriculture?",
+"Is no-till alone regenerative?",
+"Is the 42-inch PQNK bed a fixed rule?",
+"How wide should a PQNK bed be for my tractor?",
+"Can rain-fed land have wider beds?"
+],
+"keywords":[
+"regenerative agriculture",
+"USDA",
+"NRCS",
+"Regenerative Pilot Program",
+"definition",
+"Executive Order 14414",
+"policy",
+"subsidy",
+"soil health",
+"no-till",
+"cover crops",
+"hardpan",
+"permanent raised beds",
+"bed width",
+"furrow width",
+"tractor",
+"rain-fed",
+"ACI"
+],
+"geography":"Universal; United States as case",
+"crops":[],
+"fieldProblems":[
+"Terminology / Framework Confusion",
+"Hardpan",
+"External Input Dependency"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"No-Till / Minimal-Disturbance Planting",
+"Reduced/Eliminated Chemical Input",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[],
+"scientificDomains":[
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"No Inundation",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the ordered steps that take a ploughed field to soil that sustains itself"
+},
+{
+"page":"/science/soil",
+"why":"why breaking the hardpan and keeping the soil covered come before every other practice"
+}
+]
 }
 ]
