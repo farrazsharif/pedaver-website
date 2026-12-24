@@ -2146,6 +2146,6 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Water", "Irrigation is managed", "No flooding; mature beds need no irrigation at 16 in. (400 mm) of rain or more"],
     ["Crop rotation", "A choice on the list", "Not needed on mature soil"],
     ["How progress is seen", "Soil health tests in the first and last year", "In the field: moisture by the ball test, roots, soil life and the crop itself"],
-    ["When it is complete", "Not stated", "When the soil sustains the crop with nothing from outside"],
+    ["When it is complete", "Not stated", "In the sustained state, when the soil carries the crop with nothing from outside"],
   ] },
 };
