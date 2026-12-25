@@ -746,6 +746,144 @@ export const trainingSessions: TrainingSession[] = [
       { label: "Field Training 3: The Rotavator for Strip-Till, Where Weeds Are Intense", href: "/farmers-training/field-training-3-rotavator-for-strip-till/" },
     ],
   },
+  {
+    slug: "field-training-6-planters-and-machinery-operation",
+    number: "6",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish, with the farm team and visiting farmers.",
+      language: "Urdu and Punjabi",
+    },
+    title: "Planters and Machinery Operation: Questions and Answers",
+    summary:
+      "Farmers and the farm team ask, the trainer answers, and Asif Sharif adds his explanations. What to check before a planter leaves the shed, what to watch while it works, how to store it, why wide tractor tires damage raised beds, how to keep water out of the diesel pump, how fast to run a thresher, when to use the SIPP and when the VIPP, and how thick the mulch should be.",
+    videoId: "Dt0LcIaiQgQ",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "14:13",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "Why a planter cuts or wastes seed",
+        paragraphs: [
+          "Nawazish (trainer): The fault in this planter is that it is cutting the seed. There is a gap between the roller and the body. Seed that enters this gap is cut. There should be no such gap. Seed should fall only by its own path and not go to the sides.",
+          "Our older planter, the SIPP, had a similar issue with fine seed, such as kalonji (black seed) and zeera (cumin). Seed leaked from the sides and was wasted. The workshop tells me that they have now improved this. The same improvement should be fitted here as well.",
+          "(The seed leak has been corrected. A farmer with an older SIPP should send it to the workshop for the upgrade.)",
+          "When feedback like yours comes from the field, the machine is improved. That is how improvement comes.",
+        ],
+      },
+      {
+        time: "02:16",
+        heading: "Two planters for two kinds of bed",
+        paragraphs: [
+          "Use both planters. There is a time when all the work comes together, the area is large, and the soil reaches the right moisture everywhere at once. One planter cannot finish it.",
+          "Use one planter on the fresh beds, and the other on the hard beds that have grass on them.",
+          "(Explanation by Asif Sharif: the SIPP is a general-purpose planter, meant for all crops and situations. It has a wide range of adjustments, to fine-tune it for each situation, and it is at least twice as fast as the VIPP. It needs a well-trained operator to adjust and manage it properly.)",
+          "(The VIPP is mainly designed to plant crop-in-crop. It inserts the seed vertically, which makes it a slower machine. It has far fewer adjustments, and even an untrained operator can manage it fairly well.)",
+          "There is no problem with the bed maker that makes the furrows. It is working well.",
+        ],
+      },
+      {
+        time: "03:52",
+        heading: "Before the machine leaves the shed",
+        paragraphs: [
+          "Farm team: Our staff, supervisors and trainees are all here. Please tell us the basic procedure for operating machinery. What should we check when we take the machine out, while it is working, and when we store it?",
+          "Trainer: Before you take the planter out of the shed, check all the seed boxes. Put a little seed in each box; do not fill them. Run the planter there and see whether the seed falls properly from every one.",
+          "Check that the distance between the seeds is right. If it needs adjustment, do it there.",
+          "Then oil the chains, and check the bolts and other parts. Do all this in the shed, and only then go to the field.",
+        ],
+      },
+      {
+        time: "05:17",
+        heading: "Is the field ready?",
+        paragraphs: [
+          "Look at the field first. Take the bed maker as an example. Until the soil has the right moisture, which we call wattar, it cannot do its full work. It will not give the soil its shape.",
+          "Also look at the mulch. If there is a heap of mulch and you drive the machine over it, the machine will only gather it. Spread the heap evenly first, and then work.",
+          "(This is the same rule as in Field Training 5: mulch must be chopped and evenly spread, so that the planter can reach the soil.)",
+        ],
+      },
+      {
+        time: "05:53",
+        heading: "While the planter is working",
+        paragraphs: [
+          "With the planter that makes holes, the VIPP, the only adjustment is the depth. For more depth, raise the wheel. For less depth, open the wheel downward.",
+          "One person should walk behind the planter and keep watch. A spring may have fallen off while the planter goes on working. The driver will not know. The driver cannot know.",
+          "Now and then this person should check: is the seed really falling, is it falling in the right place, and is soil coming over it? You must make sure of this.",
+        ],
+      },
+      {
+        time: "06:41",
+        heading: "Storing the planter",
+        paragraphs: [
+          "When you store the planter, empty the seed boxes completely.",
+          "Wash off the soil from the discs and other places. Stand the machine on bricks or on a brick floor, not on the soil.",
+          "Where the paint has come off, put a little oil so that it does not rust.",
+        ],
+      },
+      {
+        time: "07:29",
+        heading: "Wide tires and the sides of the bed",
+        paragraphs: [
+          "Farm team: The tires on our tractors are 15 inches (38 cm) wide. We want narrower tires, so that there is less compaction. Is there a solution?",
+          "Trainer: On the small tractors, such as the MF 240, the tires are 12 inches (30 cm) wide. On most others they are 13 inches (33 cm), and on this one 15 inches (38 cm). Our tractor industry does not use anything narrower. I will ask in the markets of Karachi and Lahore whether a 9-inch (23 cm) tire is available for a rim of 28 or 30 inches (71 or 76 cm).",
+          "Farm team: The small tractors manage well. The problem is with the big ones. When the tire presses the bottom of the furrow, that is what we want. But a wide tire also presses the sides of the bed, on the right and on the left.",
+          "Trainer: The tractor goes in front, and the bed maker comes behind it.",
+          "(Explanation by Asif Sharif: a furrow that is 18 inches (46 cm) wide at the top is about 8 inches (20 cm) wide at the bottom. So the tire should be as close to 8 inches as possible. The workable range is 9 to 13 inches (23 to 33 cm).)",
+          "(Wider tires compact the sides of the beds, which restricts seepage and aeration. They also spoil the shape of the bed.)",
+          "(The 18-inch furrow is not a fixed rule. The bed and the furrow are adjusted to the tractor in use.)",
+        ],
+      },
+      {
+        time: "09:46",
+        heading: "Take the water out of the diesel every day",
+        paragraphs: [
+          "It is like a person who breathes in dirt: the lungs become ill. In the same way, dirt and water must not go inside the engine.",
+          "Take the water out every day. This saves the pump. It is especially important in winter.",
+          "Fill the diesel tank at night, before you sleep. Filling it in the morning gives no benefit.",
+          "(When the tank stands half empty on a cold night, moisture from the air collects inside it and goes into the diesel. A full tank leaves no room for it.)",
+          "(Explanation by Asif Sharif: when water gets into the fuel, it goes into the injection system. This reduces the efficiency of the engine and wears out the parts. There is a water discharge tap at the bottom of the fuel filter housing. Open it regularly to let the water out.)",
+        ],
+      },
+      {
+        time: "10:18",
+        heading: "How fast should the thresher run?",
+        paragraphs: [
+          "Question: At what engine speed should the thresher run?",
+          "Trainer: The person who designed and built the thresher will tell you. There is no single standard, because each one is built differently.",
+          "If you run it too fast, it breaks the grain, or the grain is thrown out with the straw. These problems come from the wrong speed. So ask the maker for the right speed, and follow it.",
+        ],
+      },
+      {
+        time: "11:45",
+        heading: "A farmer with old beds and thick mulch",
+        paragraphs: [
+          "Visiting farmer: We have the same problem. Our beds are old, and a grass has spread its net over them. So we are now buying the machine that makes holes.",
+          "We have cut everything and laid mulch on the beds, 4 to 6 inches (10 to 15 cm) thick. We want to sow maize in it in the last week of January. Will this machine work there, or the other one?",
+          "Trainer: When you go to buy the machine, tell them exactly this: how much mulch you have on the beds. They will tell you whether it will work as it is, or whether the mulch must be cut finer. They may also upgrade the machine for you.",
+          "Farmer: We are buying it for this reason only, so that the mulch stays where it is and the seed is still sown.",
+          "(The answer, by Asif Sharif: mulch 4 to 6 inches thick is never recommended. Apply at most 4 inches (10 cm) of chopped mulch, and this only for the first crop, when the cover crop has been skipped. Spread the crop residue evenly with a mulcher. When the conditions are made properly, the VIPP performs well.)",
+        ],
+      },
+      {
+        time: "13:18",
+        heading: "What the field taught us about the VIPP",
+        paragraphs: [
+          "Trainer: The planter is working on the hard bed, in the grass. In the thick mulch it is not working. I have noted it, and they will be told.",
+          "The second point is the springs. They are breaking again and again. If the spring does not work, the beak does not open and the seed does not come out. Better springs must be made.",
+          "I have already told them, and I will also give a full written report.",
+          "(Explanation by Asif Sharif: better quality springs, with a long life, are now used. For the mulch, see the answer above: at most 4 inches, chopped and evenly spread.)",
+        ],
+      },
+    ],
+    related: [
+      { label: "PQNK Machines: the VIPP planter", href: "/machines/vipp-planter/" },
+      { label: "PQNK Machines: the SIPP planter", href: "/machines/sipp-planter/" },
+      { label: "Field Training 5: The VIPP Planter: Sowing and Adjustment", href: "/farmers-training/field-training-5-vipp-planter-sowing-and-adjustment/" },
+      { label: "Field Training 4: The SIPP Planter, with the seed roller chart", href: "/farmers-training/field-training-4-sipp-planter-sowing-and-adjustment/" },
+      { label: "KP-250: Tractor Traction, from Engine to Soil (tire width and raised beds)", href: "/papers/tractor-traction-from-engine-to-soil/" },
+      { label: "Field Training 2: Tractor Driving and Maintenance", href: "/farmers-training/field-training-2-tractor-driving-and-maintenance/" },
+    ],
+  },
 ];
 
 /** "Farmers Training 6.4" for Asif Sharif's own sessions, "Field Training 1" for the field films. */
