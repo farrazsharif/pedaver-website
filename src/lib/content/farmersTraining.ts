@@ -308,6 +308,114 @@ export const trainingSessions: TrainingSession[] = [
       { label: "KP-187: Production Architecture: Engineering the Farm So the Living System Never Has to Be Rebuilt", href: "/papers/production-architecture-engineering-the-farm/" },
     ],
   },
+  {
+    slug: "field-training-2-tractor-driving-and-maintenance",
+    number: "2",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish.",
+      language: "Urdu and Punjabi",
+    },
+    title: "Tractor Driving and Maintenance",
+    summary:
+      "The daily care that saves a tractor: when to change the engine oil, how to keep dust out of the engine, why the fuel tank should be filled in the evening, and how to let water out of the diesel. Then the top link and the lift, how to turn at the end of the field, and the right engine speed for machines driven by the PTO, the power take-off shaft at the back of the tractor.",
+    videoId: "-eexdY0QDAA",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "10:41",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "Change the engine oil on time",
+        paragraphs: [
+          "Nawazish (trainer): Note one thing. When do you change the engine oil? (Answer: after 100 hours.) A good oil can last 200 hours, but with the oil we get in Pakistan, change it after 100 hours.",
+          "Which oil do you use? (One answer is number 50.) People do use it, and the tractor will run, but the engine needs number 40. Ask the shopkeeper for number 40 diesel engine oil.",
+        ],
+      },
+      {
+        time: "00:59",
+        heading: "Keep dust out of the engine",
+        paragraphs: [
+          "How do you clean the air cleaner? (Answer: we wash it with diesel, shake it out, clean the mesh and put it back.) And how often? (Answer: when we service the tractor, and twice if there is a lot of dust.)",
+          "Here there is a great deal of dust. The pre-cleaner on top must be cleaned every day. The oil in the air cleaner must be changed every week, because you work in dust.",
+          "That oil is what catches the soil. When there is too much dust, a time comes when the oil can hold no more, and then the dust goes into the engine. So change this oil every week. Do not wait until you change the engine oil.",
+          "And every day, open the glass bowl on top, throw out the soil that has collected, and clean it.",
+        ],
+      },
+      {
+        time: "02:19",
+        heading: "Fill the tank in the evening",
+        paragraphs: [
+          "The next thing is the diesel. When you have worked all day, the tank is nearly empty. Fill it at night, before you park the tractor.",
+          "If the tank stands empty, especially on winter nights, the air inside it cools and turns to water. The drops go into the diesel and from there into the diesel pump. The rotor of the pump can seize or break, and the whole system is damaged.",
+          "So do not leave the filling until morning. Fill the tank at night, then park. Then water will not form.",
+        ],
+      },
+      {
+        time: "03:13",
+        heading: "Let the water out every morning",
+        paragraphs: [
+          "There is also a small bowl under the fuel filter. If water has formed in the diesel, it settles at the bottom of this bowl, because it is heavier. Open it at the bottom and let the water out.",
+          "When do you do this? (Answer: usually there is no water. When we suspect water, we open it.) And if the water goes in before you suspect it? Leave suspicion aside and make it a routine. Every morning, before you start work, open it a little. When clean diesel comes, close it. This protects your tractor.",
+        ],
+      },
+      {
+        time: "04:22",
+        heading: "Gearbox, steering and brakes",
+        paragraphs: [
+          "When do you change the oil at the back of the tractor? (Answer: after 300 or 400 hours.) Change it after 600 hours; it is not needed at 400. The engine takes number 40, SAE 40. The back takes number 50, SAE 50. There is a chart for the oil changes; follow it.",
+          "Also check the steering oil and its filter. The brake oil only needs topping up; there is no need to change it.",
+        ],
+      },
+      {
+        time: "05:24",
+        heading: "The top link: soft soil and hard soil",
+        paragraphs: [
+          "If you are working in soft, loamy soil, put the top link in the lower hole. If the soil is hard, move it to the upper hole, so that the implement goes in and stays in. Many people leave it in the middle hole.",
+          "This part must have some play in it; it has to move. When we check a tractor, we often find that it has been jammed. If the movement is gone, the lift will not respond, and its whole function is finished.",
+          "When the ground suddenly becomes hard, this lever moves and the lift raises the implement a little. When the hard place has passed, the implement goes down to its level again.",
+          "So do check this. Some people wedge or join it so that it cannot move. Then it will never do its work. It must not be jammed; it must be free to work.",
+        ],
+      },
+      {
+        time: "06:41",
+        heading: "Lift the implement before you turn",
+        paragraphs: [
+          "Look at how you turn at the end of the field. The implement is not lifted, you press the inner brake, and you turn with it still in the soil. That is how things break, and the tractor has to strain.",
+          "First lift the implement. Then turn. Then bring the tractor straight, and lower it again. Do this at every corner.",
+          "(PQNK does not plough. The same rule applies to every tractor-mounted implement, including the PQNK planters: lift first, then turn.)",
+          "You already know the work; it only needs a little polish. Act on what I tell you, and you will see the benefit, God willing.",
+        ],
+      },
+      {
+        time: "07:30",
+        heading: "Engine speed for PTO work",
+        paragraphs: [
+          "Question: You told us to run the 385 tractor at 1,800 revolutions per minute, so that the engine is not overloaded. What if we have another tractor, a 240, a 260 or a 640?",
+          "Trainer: Run them all at about 1,800 in the field. For PTO work, the shaft at the back should turn at 540 revolutions per minute. It reaches 540 only when the engine is at the PTO mark on the meter.",
+          "If you run the engine slower, the PTO does not reach its speed. An implement designed for 540 cannot do its full work. The blades of the rotavator, for example, will not turn at the right speed.",
+          "And do not think that at 2,500 the work will be better because the engine is running faster. You only burn more diesel.",
+          "(Correction by Asif Sharif: the PTO gives 540 revolutions per minute at 1,700 engine revolutions. If the engine runs faster, the PTO also turns faster, although the video says otherwise. So do not run the engine above the PTO mark on the meter of your own tractor: the shaft then turns faster than the implement is built for, which can damage it and is dangerous.)",
+          "(PQNK uses the rotavator only for strips 2 inches (5 cm) wide, and only where weeds are intense.)",
+        ],
+      },
+      {
+        time: "08:53",
+        heading: "Find the PTO mark on the meter",
+        paragraphs: [
+          "Question: The meter has the letters PTO written on it. What does that mean?",
+          "Trainer: It means that you bring the needle to that mark. Then the PTO turns at its full 540 revolutions per minute. It is written clearly on the meter so that you remember it.",
+          "Come up here and look. (To the camera: please show the meter.) This is where PTO is written. When the needle comes here, the PTO speed is complete. Whatever you are running from the PTO, a rotavator or any other attachment, run it at this mark.",
+          "The green range on the meter is the range for field work, about 1,700 to 1,800, depending on the soil. The higher speeds are for the road. In the field they only waste diesel.",
+        ],
+      },
+    ],
+    related: [
+      { label: "Field Training 1: Hitching the Implement, Gears and Engine Speed", href: "/farmers-training/field-training-1-hitching-gears-and-engine-speed/" },
+      { label: "PQNK Machines", href: "/machines/" },
+      { label: "KP-104: The Farm You Only Have to Build Once", href: "/papers/farm-design-and-conversion-to-pqnk/" },
+    ],
+  },
 ];
 
 /** "Farmers Training 6.4" for Asif Sharif's own sessions, "Field Training 1" for the field films. */
