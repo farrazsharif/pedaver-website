@@ -467,6 +467,87 @@ export const trainingSessions: TrainingSession[] = [
       { label: "PQNK Machines", href: "/machines/" },
     ],
   },
+  {
+    slug: "field-training-4-sipp-planter-sowing-and-adjustment",
+    number: "4",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish. With Basit of the farm team.",
+      language: "Urdu and Punjabi",
+    },
+    title: "The SIPP Planter: Sowing and Adjustment",
+    summary:
+      "Sowing with the SIPP, the Slit Insertion Precision Planter, on old raised beds in an orchard. The farm team shows the trainer a real problem: in many places the seed stays on the mulch and does not touch the soil. Asif Sharif explains the correction: how to set the opening discs and the press wheels, how to choose the seed spool, and why the small brush over the spool must be checked and replaced.",
+    videoId: "Y5o-R9YwTak",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "3:54",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "Old beds, sown without tillage",
+        paragraphs: [
+          "Basit (farm team): When we sow, we have run only the mulcher. We keep the bed as it is. Because it is an old bed, there is some grass on it, such as khabbal (Bermuda grass), and some weeds. The residue of the last crop is also on the bed.",
+        ],
+      },
+      {
+        time: "00:34",
+        heading: "The seed must touch the soil",
+        paragraphs: [
+          "This is the SIPP planter. When we sow with it, we make sure that the seed is falling, and it does fall properly. But in many places the seed stays uncovered. In some places, because of the mulch, the seed does not touch the soil. Until it touches the soil, it does not germinate.",
+          "Trainer: There is another machine designed for this, the one that makes holes. Run that one and see. (Answer: yes, we will try that one too.)",
+          "(The machine that makes holes is the VIPP, the Vertical Insertion Precision Planter.)",
+          "Basit: Here there are soil and roots, and the seed is not being covered. This is our problem, because we do not use any weedicide here. We will discuss it with Asif Sahib.",
+          "Another voice: Use the method he has told us, with the rotavator turning in reverse.",
+          "(This is the 2-inch strip-till shown in Field Training 3, for beds where mulch is short and weeds are thick.)",
+          "(The correction, by Asif Sharif: first see where the seed is. If the seed is in the soil but is not covered, adjust the press wheels to press harder, so that soil moves into the slit where the seed is placed.)",
+          "(If the seed is not going into the soil at all, adjust the soil opening discs, so that they penetrate the soil and place the seed at the required depth.)",
+        ],
+      },
+      {
+        time: "01:35",
+        heading: "Adjusting the planter and sowing again",
+        paragraphs: [
+          "The planter is stopped, adjusted and run again between the trees.",
+          "The distance between the holes in the seed spool sets where the next seed falls as the spool turns.",
+          "(Explanation by Asif Sharif: the seed spool determines the distance at which the seed drops, and whether one seed or more falls at each place. Select the right spool, and check the seed dropping before planting.)",
+          "(Clean the seed as well: remove broken and shriveled seed, and grade it, so that the planter drops it accurately.)",
+        ],
+      },
+      {
+        time: "02:09",
+        heading: "Look behind the planter",
+        paragraphs: [
+          "Farm team: The seed is falling, but there is no soil on it. Look, your bed is this hard, and there is still grass on it. The seed falls, but the soil does not cover it, so it does not touch the soil.",
+          "Trainer: You are right. (He bends down, moves the mulch aside and looks for the seed.) See, the seed is lying outside the slit.",
+          "(Check this in your own field: stop after a few feet, open the slit and look. The seed must be inside the slit and touching the soil. If it is lying on the mulch, adjust the planter before you go on.)",
+        ],
+      },
+      {
+        time: "02:59",
+        heading: "Why too much seed falls",
+        paragraphs: [
+          "Farm team: (Holding the seed spool.) This part has grooves. As it turns, it takes the seed and carries it forward. There should be no gap here through which seed can pass. It should be covered and closed. The other machine has this cover, but this one does not. That is why too much seed falls. Small seed cannot be sown properly with it.",
+          "(Explanation by Asif Sharif: the cavity in the seed spool should pick up the seed and hold it until it drops down through the pipe. A small brush keeps any additional seed from falling through. This brush wears off. Check it, adjust it, and replace it when it is worn out.)",
+        ],
+      },
+      {
+        time: "03:18",
+        heading: "Blocked pipes and small seed",
+        paragraphs: [
+          "Question: And when this pipe becomes blocked?",
+          "Answer: It happens, but not often. In normal work the seed keeps falling little by little. If the pipe is blocked, we clear it.",
+          "The technical issue is with small seed. When we sow small seed, the seed rate becomes too high.",
+          "(With small seed, check the seed rate before you sow: turn the planter over a measured length, collect the seed and weigh it.)",
+        ],
+      },
+    ],
+    related: [
+      { label: "PQNK Machines: the SIPP planter", href: "/machines/sipp-planter/" },
+      { label: "PQNK Machines: the VIPP planter", href: "/machines/vipp-planter/" },
+      { label: "Field Training 3: The Rotavator for Strip-Till, Where Weeds Are Intense", href: "/farmers-training/field-training-3-rotavator-for-strip-till/" },
+    ],
+  },
 ];
 
 /** "Farmers Training 6.4" for Asif Sharif's own sessions, "Field Training 1" for the field films. */
