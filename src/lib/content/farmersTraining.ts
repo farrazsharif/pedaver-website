@@ -502,7 +502,7 @@ export const trainingSessions: TrainingSession[] = [
         paragraphs: [
           "This is the SIPP planter. When we sow with it, we make sure that the seed is falling, and it does fall properly. But in many places the seed stays uncovered. In some places, because of the mulch, the seed does not touch the soil. Until it touches the soil, it does not germinate.",
           "Trainer: There is another machine designed for this, the one that makes holes. Run that one and see. (Answer: yes, we will try that one too.)",
-          "(The machine that makes holes is the VIPP, the Vertical Insertion Precision Planter.)",
+          "(The machine that makes holes is the VIPP, the Vertical Insertion Precision Planter. See Field Training 5.)",
           "Basit: Here there are soil and roots, and the seed is not being covered. This is our problem, because we do not use any weedicide here. We will discuss it with Asif Sahib.",
           "Another voice: Use the method he has told us, with the rotavator turning in reverse.",
           "(This is the 2-inch strip-till shown in Field Training 3, for beds where mulch is short and weeds are thick.)",
@@ -641,6 +641,108 @@ export const trainingSessions: TrainingSession[] = [
     related: [
       { label: "PQNK Machines: the SIPP planter", href: "/machines/sipp-planter/" },
       { label: "PQNK Machines: the VIPP planter", href: "/machines/vipp-planter/" },
+      { label: "Field Training 5: The VIPP Planter: Sowing and Adjustment", href: "/farmers-training/field-training-5-vipp-planter-sowing-and-adjustment/" },
+      { label: "Field Training 3: The Rotavator for Strip-Till, Where Weeds Are Intense", href: "/farmers-training/field-training-3-rotavator-for-strip-till/" },
+    ],
+  },
+  {
+    slug: "field-training-5-vipp-planter-sowing-and-adjustment",
+    number: "5",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish.",
+      language: "Urdu and Punjabi",
+    },
+    title: "The VIPP Planter: Sowing and Adjustment",
+    summary:
+      "Working with the VIPP, the Vertical Insertion Precision Planter, on permanent raised beds and through mulch. The training shows how tight the chain should be, how to set the sowing depth, and why the seed must go through the mulch and into the soil. Asif Sharif adds the corrections: the right seed spool, evenly spread mulch, true beds, and nuts and bolts tightened every few days.",
+    videoId: "V25oj6zMZKY",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "10:55",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "How tight should the chain be?",
+        paragraphs: [
+          "Nawazish (trainer): This is the chain. You can feel that it is loose. It is like the chain of your motorcycle. Loosen these bolts and move the shaft back a little. The chain must not rub against this part. It should have only this much slack, the same as you leave in the chain of your bike.",
+          "Simply loosen the bolts and move the shaft back, and the chain becomes tight. If it keeps rubbing, it will be damaged, it will be cut and it will break.",
+          "When you feel that it is tight enough, tighten the bolts again. It must still have a little slack.",
+          "Adjust the bolts on both sides equally. If one side is ahead of the other, the shaft will not be straight.",
+          "(Safety: switch off the engine and lower the planter to the ground before you touch the chain.)",
+        ],
+      },
+      {
+        time: "01:22",
+        heading: "First trials on a hard bed",
+        paragraphs: [
+          "Look how hard this bed is, and the planter still goes to depth. Wait. The depth is too much; make it less. (The depth is changed and the planter runs again.) Now it is less. That is better.",
+          "(Explanation by Asif Sharif: the VIPP places the seed at a depth of 1 to 2 inches (2.5 to 5 cm). Loose soil falls on the seed, which is enough to cover it, and even small broadleaf seed emerges without difficulty.)",
+          "(The operator must make sure that the seed is going into the soil, and is not being dropped in or over the mulch. This is enough.)",
+        ],
+      },
+      {
+        time: "02:40",
+        heading: "Setting the sowing depth",
+        paragraphs: [
+          "You may have to set the depth separately in every field, and even on every bed.",
+          "If you want less depth, lengthen the wheel. The adjustment is here, and there is no other. To reduce the depth we raise the frame; the wheel goes down on this side. This is how it is adjusted.",
+          "(Wheel down for less depth, wheel up for more depth. This is the only adjustment for seed placement, which keeps it simple.)",
+        ],
+      },
+      {
+        time: "03:23",
+        heading: "Broken seed inside the planter",
+        paragraphs: [
+          "There is an issue with the seed. Take out the seed spool and look at it. Is the fitting of the spool right?",
+          "The rotor itself is breaking the seed; it is making porridge of it. Open the rotor and check it. The fault is there.",
+          "(The correction, by Asif Sharif: select the right spool, one that takes the seed fully into its cavity, so that no seed stands out of the gutter ring of the spool. This gives accurate seed-to-seed distance and eliminates breakage of the seed.)",
+          "(The seed spool is the roller that picks up the seed. The chart of which seed roller suits which seed is in Field Training 4.)",
+        ],
+      },
+      {
+        time: "06:21",
+        heading: "Cutting the mulch, and good springs",
+        paragraphs: [
+          "Look, this solves your mulch problem. It should go through the mulch and not gather it.",
+          "Ask for new springs of good quality. After a few seasons these have lost their strength.",
+          "(Weak springs must be replaced with good ones.)",
+        ],
+      },
+      {
+        time: "06:54",
+        heading: "A part that comes loose",
+        paragraphs: [
+          "This part has come loose. The pin became slack and came out, so the part moves freely and the distance is disturbed.",
+          "It cannot be fixed in one place for ever, because you have to move it a little forward and back. But there must be a proper way to hold it. A pin that goes right through would hold it.",
+          "We will take it to the workshop. I will check the seed spools as well, and if they are damaged I will replace them.",
+          "(Explanation by Asif Sharif: this is mainly a maintenance issue. The machine vibrates during operation, so tighten the nuts and bolts regularly, every few days.)",
+        ],
+      },
+      {
+        time: "08:22",
+        heading: "Sowing through mulch",
+        paragraphs: [
+          "Farm team: The seed is going only into the mulch. It is not going into the soil.",
+          "Trainer: It must go into the soil. Adjust it. (The planter is adjusted and tried again.) Now it is gathering the mulch.",
+          "(The correction, by Asif Sharif: the mulch should be evenly spread on the beds. Use a mulcher to chop the crop residue and spread it evenly, so that the beaks of the machine can reach the soil and place the seed in it.)",
+        ],
+      },
+      {
+        time: "10:11",
+        heading: "Look under the mulch",
+        paragraphs: [
+          "Farm team: There is no seed here. The planter is making the hole, but the seed is not going in. The seed is lying in the mulch, and this one is lying outside.",
+          "The seed must go in here, into the soil, and be covered. Only then will it grow. This seed is lying on top of the mulch. It does not touch the soil; under it there is grass or mulch. This seed will not come up, because the soil is far away.",
+          "Trainer: The bed is also low in some places and high in others.",
+          "(The correction, by Asif Sharif: rebuild the beds to correct their profile and make the top even, for accurate line-to-line and seed-to-seed placement. Beds lose their shape when wide tires pass through the furrows, and with irrigation water and rain.)",
+          "(Check this in your own field: stop after a few feet, move the mulch aside and look. The seed must be in the soil. If it is in the mulch, adjust the planter before you go on.)",
+        ],
+      },
+    ],
+    related: [
+      { label: "PQNK Machines: the VIPP planter", href: "/machines/vipp-planter/" },
+      { label: "Field Training 4: The SIPP Planter, with the seed roller chart", href: "/farmers-training/field-training-4-sipp-planter-sowing-and-adjustment/" },
       { label: "Field Training 3: The Rotavator for Strip-Till, Where Weeds Are Intense", href: "/farmers-training/field-training-3-rotavator-for-strip-till/" },
     ],
   },
