@@ -68,7 +68,11 @@ export default function TrainingPlayer({
                   <caption className="bg-primary-dark px-4 py-2.5 text-base font-bold text-cream">{section.table.caption}</caption>
                   <thead>
                     <tr className="bg-primary/10">
-                      {section.table.headers.map((h) => (
+                      {[
+                        section.table.headers[0],
+                        ...(section.table.pictures ?? []).map((c) => c.header),
+                        ...section.table.headers.slice(1),
+                      ].map((h) => (
                         <th key={h} scope="col" className="border-b border-border px-4 py-2.5 font-bold text-primary-dark">
                           {h}
                         </th>
@@ -76,19 +80,32 @@ export default function TrainingPlayer({
                     </tr>
                   </thead>
                   <tbody>
-                    {section.table.rows.map((row) => (
+                    {section.table.rows.map((row, r) => (
                       <tr key={row[0]} className="border-t border-border align-top">
-                        {row.map((cell, i) =>
-                          i === 0 ? (
-                            <th key={i} scope="row" className="px-4 py-2.5 font-semibold text-primary-dark">
-                              {cell}
-                            </th>
-                          ) : (
-                            <td key={i} className="px-4 py-2.5 text-ink-soft">
-                              {cell}
+                        <th scope="row" className="px-4 py-2.5 font-semibold text-primary-dark">
+                          {row[0]}
+                        </th>
+                        {section.table?.pictures?.map((c) => {
+                          const src = c.srcs[r];
+                          return (
+                            <td key={c.header} className="px-2 py-2">
+                              {src && (
+                                // eslint-disable-next-line @next/next/no-img-element
+                                <img
+                                  src={src}
+                                  alt={`${row[0]} ${c.alt}`}
+                                  loading="lazy"
+                                  className="h-16 w-28 max-w-none rounded border border-border object-cover"
+                                />
+                              )}
                             </td>
-                          )
-                        )}
+                          );
+                        })}
+                        {row.slice(1).map((cell, i) => (
+                          <td key={i} className="px-4 py-2.5 text-ink-soft">
+                            {cell}
+                          </td>
+                        ))}
                       </tr>
                     ))}
                   </tbody>

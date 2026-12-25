@@ -167,7 +167,13 @@ export const machines: Machine[] = [
       { label: "Mulch and No-Till Planting (technique)", href: "/resources/mulch-and-no-till" },
       { label: "Raised Bed Shaper", href: "/machines/raised-bed-shaper" },
     ],
-    furtherReading: [{ label: "The Evolution of Seed Placement", href: "/papers/the-evolution-of-seed-placement" }],
+    furtherReading: [
+      { label: "The Evolution of Seed Placement", href: "/papers/the-evolution-of-seed-placement" },
+      {
+        label: "Field Training 4: SIPP sowing and adjustment, with the seed roller chart",
+        href: "/farmers-training/field-training-4-sipp-planter-sowing-and-adjustment",
+      },
+    ],
   },
   {
     slug: "vipp-planter",

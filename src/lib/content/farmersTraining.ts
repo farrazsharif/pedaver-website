@@ -14,7 +14,13 @@ export type TrainingSection = {
   heading: string;
   paragraphs: string[];
   /** Optional table shown after the paragraphs (real text, so it can be translated and read aloud). */
-  table?: { caption: string; headers: string[]; rows: string[][] };
+  table?: {
+    caption: string;
+    headers: string[];
+    rows: string[][];
+    /** Picture columns shown after the first column, one picture per row (null where there is none). */
+    pictures?: { header: string; alt: string; srcs: (string | null)[] }[];
+  };
 };
 
 export type TrainingSession = {
@@ -512,7 +518,97 @@ export const trainingSessions: TrainingSession[] = [
           "The distance between the holes in the seed spool sets where the next seed falls as the spool turns.",
           "(Explanation by Asif Sharif: the seed spool determines the distance at which the seed drops, and whether one seed or more falls at each place. Select the right spool, and check the seed dropping before planting.)",
           "(Clean the seed as well: remove broken and shriveled seed, and grade it, so that the planter drops it accurately.)",
+          "(The chart shows the best seed roller, or spool, for each vegetable seed. In the roller code, the first number is the size of the hole in millimetres and the second is the number of holes on the roller. For example, Φ6.5-12 has 12 holes of 6.5 mm.)",
         ],
+        table: {
+          caption: "Which Seed Roller for Which Seed?",
+          headers: ["Seed", "Roller code", "Seeds in each hole", "Plant spacing"],
+          rows: [
+            ["Spinach", "Φ6.5-12", "2 to 3", "2 to 3 in. (5 to 8 cm)"],
+            ["Rape", "Φ3.5-12", "2 to 3", "2 in. (5 cm)"],
+            ["Parsley", "Φ6.5-30", "2 to 3", "Not given"],
+            ["Chinese cabbage", "Φ4.5-3", "3 to 5", "14 to 18 in. (35 to 45 cm)"],
+            ["Celery", "Φ2.5-8", "2 to 3", "3 to 4 in. (8 to 10 cm)"],
+            ["Fennel", "Φ7-10", "3 to 5", "2 in. (5 cm)"],
+            ["Leeks", "Φ6.5-30", "2 to 3", "0.5 to 0.75 in. (1 to 2 cm)"],
+            ["Cabbage", "Φ4-4", "2 to 3", "10 to 12 in. (25 to 30 cm)"],
+            ["Baby cabbage", "Φ4-6", "2", "8 in. (20 cm)"],
+            ["Flowering cabbage", "Φ3.5-10", "2 to 3", "4 in. (10 cm)"],
+            ["Water spinach", "Φ9.5-12", "2", "6 to 8 in. (15 to 20 cm)"],
+            ["Crown daisy", "Φ5.5-20", "2 to 3", "1 to 2 in. (3 to 5 cm)"],
+            ["Amaranth", "Φ2.5-6", "2 to 3", "6 to 10 in. (15 to 25 cm)"],
+            ["Onion (bulbs)", "Φ3.5-10", "2 to 3", "8 to 14 in. (20 to 35 cm)"],
+            ["Onion (green)", "Φ4.5-20", "2 to 3", "1 to 2 in. (3 to 5 cm)"],
+            ["Kidney bean", "Φ13.5-8", "2 to 3", "4 to 6 in. (10 to 15 cm)"],
+            ["Green radish", "Φ5.5-6", "2", "6 to 8 in. (15 to 20 cm)"],
+            ["Carrot", "Φ4-8", "2 to 3", "3 to 5 in. (8 to 12 cm)"],
+            ["Summer radish", "Φ4.5-8", "1 to 2", "4 in. (10 cm)"],
+            ["Cherry radish", "Φ4-10", "1 to 2", "3 in. (8 cm)"],
+            ["White radish", "Φ5-6", "1 to 2", "7 in. (18 cm)"],
+            ["Beets", "Φ6.5-4", "1 to 2", "8 to 10 in. (20 to 25 cm)"],
+            ["Turnips", "Φ5.5-4", "1 to 2", "10 to 12 in. (25 to 30 cm)"],
+          ],
+          pictures: [
+            {
+              header: "Seed photo",
+              alt: "seed",
+              srcs: [
+                "/images/farmers-training/seed-rollers/01-seed.jpg",
+                "/images/farmers-training/seed-rollers/02-seed.jpg",
+                "/images/farmers-training/seed-rollers/03-seed.jpg",
+                "/images/farmers-training/seed-rollers/04-seed.jpg",
+                "/images/farmers-training/seed-rollers/05-seed.jpg",
+                "/images/farmers-training/seed-rollers/06-seed.jpg",
+                "/images/farmers-training/seed-rollers/07-seed.jpg",
+                "/images/farmers-training/seed-rollers/08-seed.jpg",
+                "/images/farmers-training/seed-rollers/09-seed.jpg",
+                "/images/farmers-training/seed-rollers/10-seed.jpg",
+                "/images/farmers-training/seed-rollers/11-seed.jpg",
+                "/images/farmers-training/seed-rollers/12-seed.jpg",
+                "/images/farmers-training/seed-rollers/13-seed.jpg",
+                "/images/farmers-training/seed-rollers/14-seed.jpg",
+                "/images/farmers-training/seed-rollers/15-seed.jpg",
+                "/images/farmers-training/seed-rollers/16-seed.jpg",
+                "/images/farmers-training/seed-rollers/17-seed.jpg",
+                "/images/farmers-training/seed-rollers/18-seed.jpg",
+                "/images/farmers-training/seed-rollers/19-seed.jpg",
+                "/images/farmers-training/seed-rollers/20-seed.jpg",
+                "/images/farmers-training/seed-rollers/21-seed.jpg",
+                "/images/farmers-training/seed-rollers/22-seed.jpg",
+                "/images/farmers-training/seed-rollers/23-seed.jpg",
+              ],
+            },
+            {
+              header: "Best roller",
+              alt: "seed roller",
+              srcs: [
+                "/images/farmers-training/seed-rollers/01-roller.jpg",
+                "/images/farmers-training/seed-rollers/02-roller.jpg",
+                "/images/farmers-training/seed-rollers/03-roller.jpg",
+                "/images/farmers-training/seed-rollers/04-roller.jpg",
+                "/images/farmers-training/seed-rollers/05-roller.jpg",
+                "/images/farmers-training/seed-rollers/06-roller.jpg",
+                "/images/farmers-training/seed-rollers/07-roller.jpg",
+                "/images/farmers-training/seed-rollers/08-roller.jpg",
+                "/images/farmers-training/seed-rollers/09-roller.jpg",
+                "/images/farmers-training/seed-rollers/10-roller.jpg",
+                "/images/farmers-training/seed-rollers/11-roller.jpg",
+                "/images/farmers-training/seed-rollers/12-roller.jpg",
+                "/images/farmers-training/seed-rollers/13-roller.jpg",
+                "/images/farmers-training/seed-rollers/14-roller.jpg",
+                "/images/farmers-training/seed-rollers/15-roller.jpg",
+                "/images/farmers-training/seed-rollers/16-roller.jpg",
+                "/images/farmers-training/seed-rollers/17-roller.jpg",
+                "/images/farmers-training/seed-rollers/18-roller.jpg",
+                "/images/farmers-training/seed-rollers/19-roller.jpg",
+                "/images/farmers-training/seed-rollers/20-roller.jpg",
+                "/images/farmers-training/seed-rollers/21-roller.jpg",
+                "/images/farmers-training/seed-rollers/22-roller.jpg",
+                null,
+              ],
+            },
+          ],
+        },
       },
       {
         time: "02:09",
