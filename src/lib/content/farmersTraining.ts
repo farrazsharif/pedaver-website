@@ -13,12 +13,19 @@ export type TrainingSection = {
   time: string;
   heading: string;
   paragraphs: string[];
+  /** Optional table shown after the paragraphs (real text, so it can be translated and read aloud). */
+  table?: { caption: string; headers: string[]; rows: string[][] };
 };
 
 export type TrainingSession = {
   slug: string;
   /** The author's session number, e.g. "6.4". */
   number: string;
+  /**
+   * Field training films (added 2026-12-25): filmed on a farm with a guest trainer, for every hands-on farmer. They are listed in
+   * their own group, are called "Field Training 1" and so on, and carry their own byline instead of the author's.
+   */
+  field?: { byline: string; language: string };
   title: string;
   summary: string;
   videoId: string;
@@ -196,7 +203,117 @@ export const trainingSessions: TrainingSession[] = [
       { label: "KP-217: The PQNK Water System: Receive, Retain, Use", href: "/papers/the-pqnk-water-system/" },
     ],
   },
+  {
+    slug: "field-training-1-hitching-gears-and-engine-speed",
+    number: "1",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish. Host: Zafar.",
+      language: "Urdu and Punjabi",
+    },
+    title: "Hitching the Implement, Gears and Engine Speed",
+    summary:
+      "For every farmer who drives their own tractor or manages those who do. The trainer shows the right order for attaching an implement, how to level it, how to choose the gear by the condition of the soil, why the engine should run at its rated speed on hard ground, and two habits that protect the tractor: fix the hand throttle in the field, and never rest a foot on the clutch.",
+    videoId: "-AoN9o8eb1g",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "7:46",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "Why we are here today",
+        paragraphs: [
+          "Zafar (host): We asked Nawazish Sahib to come specially from Karachi, and this will not happen every day. So whatever questions you have, ask them today. Listen to what is being explained, understand it, and then ask.",
+          "For now, set aside the way you have been doing things. Even if you already know how to run the machines and drive the tractor, keep that knowledge to yourself today and learn from our guest. If you cannot hear or see, raise your hand and come forward, so that everyone understands how to operate the machinery, how to drive the tractor and what each function does.",
+        ],
+      },
+      {
+        time: "00:56",
+        heading: "Attach the left side first",
+        paragraphs: [
+          "Nawazish (trainer): In the name of Allah, the Most Gracious, the Most Merciful. Drivers and supervisors, please come forward. First, tell me how you attach an implement. Which link do you put on first?",
+          "(One answer is the lower link, without saying which side.) That is not complete. First put on the left lower link. Then put on the right one, because the right side has the levelling box. With the levelling box you can raise or lower that side until the pin slides in easily.",
+          "If you put the right side on first, you lose this help. So remember the order: the left link, then the right link with the levelling box, and last of all the top link.",
+        ],
+      },
+      {
+        time: "01:49",
+        heading: "Level it on flat ground",
+        paragraphs: [
+          "Now take the tractor to a flat place and lower the implement. Step back and look at it. Is one side low and the other high? Level it, so that it is balanced on both sides.",
+          "Then look at the tines. All of them should touch the ground. When they all touch, tighten the top link. The tip of the tines should be tilted slightly forward.",
+          "Run it a short distance, look again, and then start work.",
+          "If the implement is not level, the tractor has to pull harder, it burns more diesel, and it will not run straight.",
+          "(PQNK does not plough. The same order of hitching and levelling applies to every tractor-mounted implement, including the PQNK bed maker, mulcher and planters.)",
+          "(Explanation by Asif Sharif: it is the tip of the tine, on the subsoiler especially, that must be tilted forward, not the top of the implement, where the top link is fixed. The table shows the effect of the tine angle. Draft is the pull the tractor needs.)",
+        ],
+        table: {
+          caption: "Effect of Tine Angle",
+          headers: ["Tine Angle", "Typical Draft", "Soil Fracture Pattern", "Comments"],
+          rows: [
+            ["90° (Vertical)", "Very high", "Big clods, narrow crack", "Cuts downward, less lifting force; acts like a knife. Soil lifts abruptly, increasing resistance."],
+            ["60° (Forward Inclined)", "Moderate", "Fine cracking, wider shatter zone", "Lifts and fractures soil gradually, reducing draft and producing better tilth."],
+            ["Less than 45° (Too Flat)", "Low initially", "Incomplete subsoil lift", "May fail to break hardpan effectively; just slips under it."],
+          ],
+        },
+      },
+      {
+        time: "02:50",
+        heading: "Choose the gear by the soil",
+        paragraphs: [
+          "Now you are in the field. Which gear do you use? (Answer: first high.)",
+          "If the soil is soft, you can also use second high. Watch the condition: if the tractor pulls well in second high, why drive in first? In second you cover more ground, the work finishes sooner and you save diesel.",
+          "But when the soil is hard, you use first high, and when it is soft, you still use first high. Why? The tractor has eight gears, four high and four low. If one gear were enough for everything, the makers would have given you only two, one high and one low.",
+          "So look at the soil. If it is hard, you may need the fourth or the third low gear. Change the gear to suit the condition of the soil. If the tractor pulls well in second, stay in second. If it does not, come back to first.",
+        ],
+      },
+      {
+        time: "04:12",
+        heading: "Watch the engine speed",
+        paragraphs: [
+          "There is a large meter on the tractor. Let me show you. What engine speed do you work at? (Answers: 1,500, 1,400, 1,300 revolutions per minute.) Why 1,300?",
+          "If you set the speed at 1,500, it should stay at 1,500. It should not fall to 1,400 under load. On hard soil, keep the engine at 1,800.",
+          "This is an 85 horsepower tractor. The engine gives its full 85 horsepower only at 1,800 revolutions per minute. If you run it slower, you no longer have 85 horsepower; the power falls.",
+          "So where the soil is hard and you need all the power, run at 1,800. Where it is soft, 1,500 will do. Do not work at 1,300, because then the load falls on the engine.",
+        ],
+      },
+      {
+        time: "05:49",
+        heading: "Fix the hand throttle in the field",
+        paragraphs: [
+          "Which throttle do you use in the field, the hand or the foot? When you are working with an implement, do not use the foot throttle at all. Set the speed with the hand throttle and leave it fixed.",
+          "The field is rough and the tractor jerks. With each jerk your foot moves, and the engine speed goes up and down.",
+          "The rule is this: on the road, for example with a trolley, use the foot throttle. In the field, set the engine speed by hand, fix it, and then drive.",
+        ],
+      },
+      {
+        time: "06:38",
+        heading: "Never rest your foot on the clutch",
+        paragraphs: [
+          "And never keep your foot resting on the clutch pedal. If your foot is there, the pedal is partly pressed. With every jerk the clutch opens and closes, opens and closes. The clutch fingers break, and the back of the engine takes the shocks. Then the clutch plate wears out. Never do this.",
+        ],
+      },
+      {
+        time: "07:11",
+        heading: "Other implements, and a practical test",
+        paragraphs: [
+          "What else do you use the tractor for? (Answers include the trolley, the front fork lift and the ridger.)",
+          "Good. Now attach the implement and show me, and we will adjust it together.",
+        ],
+      },
+    ],
+    related: [
+      { label: "PQNK Machines", href: "/machines/" },
+      { label: "KP-104: The Farm You Only Have to Build Once", href: "/papers/farm-design-and-conversion-to-pqnk/" },
+      { label: "KP-187: Production Architecture: Engineering the Farm So the Living System Never Has to Be Rebuilt", href: "/papers/production-architecture-engineering-the-farm/" },
+    ],
+  },
 ];
+
+/** "Farmers Training 6.4" for Asif Sharif's own sessions, "Field Training 1" for the field films. */
+export function sessionLabel(s: TrainingSession) {
+  return `${s.field ? "Field Training" : "Farmers Training"} ${s.number}`;
+}
 
 export function getTrainingSession(slug: string) {
   return trainingSessions.find((s) => s.slug === slug);

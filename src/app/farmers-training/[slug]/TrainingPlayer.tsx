@@ -11,10 +11,13 @@ import { timeToSeconds } from "@/lib/content/farmersTraining";
 export default function TrainingPlayer({
   videoId,
   title,
+  language,
   sections,
 }: {
   videoId: string;
   title: string;
+  /** Language spoken in the video. */
+  language: string;
   sections: TrainingSection[];
 }) {
   const [src, setSrc] = useState(`https://www.youtube.com/embed/${videoId}?rel=0`);
@@ -37,7 +40,7 @@ export default function TrainingPlayer({
             allowFullScreen
           />
         </div>
-        <p className="mt-2 text-sm text-ink-soft">The talk is in Urdu. Press a time mark in the transcript to play the video from that point.</p>
+        <p className="mt-2 text-sm text-ink-soft">The talk is in {language}. Press a time mark in the transcript to play the video from that point.</p>
       </div>
 
       <div id="transcript" className="mt-10 scroll-mt-24 [overflow-wrap:anywhere]">
@@ -59,6 +62,39 @@ export default function TrainingPlayer({
                 {p}
               </p>
             ))}
+            {section.table && (
+              <div className="mt-5 overflow-x-auto rounded-xl border border-border [overflow-wrap:normal]">
+                <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
+                  <caption className="bg-primary-dark px-4 py-2.5 text-base font-bold text-cream">{section.table.caption}</caption>
+                  <thead>
+                    <tr className="bg-primary/10">
+                      {section.table.headers.map((h) => (
+                        <th key={h} scope="col" className="border-b border-border px-4 py-2.5 font-bold text-primary-dark">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr key={row[0]} className="border-t border-border align-top">
+                        {row.map((cell, i) =>
+                          i === 0 ? (
+                            <th key={i} scope="row" className="px-4 py-2.5 font-semibold text-primary-dark">
+                              {cell}
+                            </th>
+                          ) : (
+                            <td key={i} className="px-4 py-2.5 text-ink-soft">
+                              {cell}
+                            </td>
+                          )
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </section>
         ))}
       </div>
