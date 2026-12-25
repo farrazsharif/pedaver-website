@@ -416,6 +416,57 @@ export const trainingSessions: TrainingSession[] = [
       { label: "KP-104: The Farm You Only Have to Build Once", href: "/papers/farm-design-and-conversion-to-pqnk/" },
     ],
   },
+  {
+    slug: "field-training-3-rotavator-for-strip-till",
+    number: "3",
+    field: {
+      byline: "Field training at Maxim Farm, Haroonabad, 14 December 2026. Trainer: Nawazish.",
+      language: "Urdu",
+    },
+    title: "The Rotavator for Strip-Till, Where Weeds Are Intense",
+    summary:
+      "PQNK does not plough. In some fields where weeds are intense, strips only 2 inches (5 cm) wide and 2 inches deep are opened for the seed, and the rest of the bed stays undisturbed. With the weeds held back in the strip, the new plants establish without competition. This short film shows how the rotavator is prepared for that work: it is made to turn in reverse, so that the soil stays in its place on the bed.",
+    videoId: "VNgHvcp7KVw",
+    channelName: "Asif Sharif",
+    channelUrl: "https://www.youtube.com/@aasifsharif",
+    duration: "1:37",
+    publishedDate: "2026-12-25",
+    sections: [
+      {
+        time: "00:04",
+        heading: "Why the rotavator must turn in reverse",
+        paragraphs: [
+          "Nawazish (trainer): A rotavator normally turns forward. To make it turn the other way, the drive inside is opened and set in reverse.",
+          "When a rotavator turns forward, it disturbs your bed. It gathers the soil, throws it and keeps shifting it ahead. That is why Asif Sahib told us to turn it in reverse. Then the soil falls back in the same place.",
+          "(Explanation by Asif Sharif: the rotor of a rotavator is normally set to turn in the same direction as the tractor moves. When its motion is reversed, it works better, and this is what we recommend for strip-till.)",
+          "(We suggest strip-till where the beds are not well covered with mulch, and the live mulch, the weeds, is thick and dominates the bed. Strips 2 inches (5 cm) wide and 2 inches deep are made only where the seed rows are going to be planted. The rest of the bed is not tilled.)",
+        ],
+      },
+      {
+        time: "00:34",
+        heading: "Turn the blades around too",
+        paragraphs: [
+          "Question: The direction becomes reversed. Then what about the direction of the blades? We were told that the blades must be reversed as well. Please confirm.",
+          "Trainer: Yes. Two things change. First, the rotavator turns the other way. Second, the blades must be fitted the other way round. The cutting edge that is now at the bottom will come to the top, because the shaft is turning in reverse. Only then will it work properly.",
+          "(Which blades stay on? Asif Sharif: keep only the rows of blades that stand where the seed lines are going to be planted. Remove all the other blades.)",
+        ],
+      },
+      {
+        time: "01:12",
+        heading: "Let a rotavator mechanic do it",
+        paragraphs: [
+          "Trainer: This is the gearbox. It is better to call the people who repair rotavators and such implements, and let them do it. Do not do it yourself. (Answer: we have them here. They can come and do it on the farm.)",
+          "Nothing else needs to be opened.",
+          "(Safety: before anyone touches the blades, switch off the engine, take the tractor out of PTO and rest the rotavator firmly on supports.)",
+        ],
+      },
+    ],
+    related: [
+      { label: "Field Training 2: Tractor Driving and Maintenance", href: "/farmers-training/field-training-2-tractor-driving-and-maintenance/" },
+      { label: "Field Training 1: Hitching the Implement, Gears and Engine Speed", href: "/farmers-training/field-training-1-hitching-gears-and-engine-speed/" },
+      { label: "PQNK Machines", href: "/machines/" },
+    ],
+  },
 ];
 
 /** "Farmers Training 6.4" for Asif Sharif's own sessions, "Field Training 1" for the field films. */
