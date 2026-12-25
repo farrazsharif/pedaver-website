@@ -526,7 +526,7 @@ export const trainingSessions: TrainingSession[] = [
           rows: [
             ["Spinach", "Φ6.5-12", "2 to 3", "2 to 3 in. (5 to 8 cm)"],
             ["Rape", "Φ3.5-12", "2 to 3", "2 in. (5 cm)"],
-            ["Parsley", "Φ6.5-30", "2 to 3", "Not given"],
+            ["Coriander", "Φ6.5-30", "2 to 3", "Not given"],
             ["Chinese cabbage", "Φ4.5-3", "3 to 5", "14 to 18 in. (35 to 45 cm)"],
             ["Celery", "Φ2.5-8", "2 to 3", "3 to 4 in. (8 to 10 cm)"],
             ["Fennel", "Φ7-10", "3 to 5", "2 in. (5 cm)"],
