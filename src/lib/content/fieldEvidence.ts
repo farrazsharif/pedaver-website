@@ -1572,6 +1572,27 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "onion-garlic",
     tags: ["garlic", "five lines", "42-inch bed", "raised beds", "mulch", "mulching by hand", "leftover fodder", "animal fodder", "farm waste", "December planting", "birds", "drongo", "natural pest control", "insects", "biodiversity", "no spray", "farmer testimony", "Yogesh Rajput", "Mumbai", "India", "Hindi"],
   },
+  {
+    feNumber: 100,
+    title: "“How Well You Understand and Operate It”: A Farmer Takes the Tractor Seat for the First Season",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Wheat on raised beds in India, sown by the farmer without a hired driver, and what the tractor tire does to the bed",
+    year: 2026,
+    date: "2026-12-26",
+    summary:
+      "A farmer in India sowed this year's wheat without a hired driver at the wheel, in a first season on the tractor. The biggest lesson, the farmer writes, is that “while money can buy equipment, the operator's understanding of and connection with the machine are equally important.” Work that was not satisfactory until last year shows “remarkable improvement and efficiency this season”. This is what PQNK training teaches: farmers are the production managers of their own fields, and machinery operators. The photograph shows the result, young wheat in clear, even lines on raised beds. The hardpan has been broken and this is a strong start. The next step is to cover the bare soil with chopped, evenly spread crop residue as mulch. The tire has also pressed the sides of the beds. It is most likely 16 inches (41 cm) wide or more, while the workable range is 9 to 13 inches (23 to 33 cm), so that it runs in the bottom of the furrow. Asif Sharif urges stakeholders to learn tractor and machine operation, to adjust the planters themselves and, better still, to plant the crops themselves. “Consider the tractor as a gun and the operator as the gunman,” he says. The gun may be precise, but a gunman who does not know how to hold it and aim it cannot protect. “Mastering machines is 80 percent of the success.”",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-100-farmer-takes-the-tractor-seat.pdf",
+    clippingImage: "/field-evidence/ke-100-wheat-on-raised-beds.jpg",
+    transcriptPdfsLabel: "Learn more:",
+    transcriptPdfs: [
+      { label: "Field Training 2, Tractor Driving and Maintenance", href: "/farmers-training/field-training-2-tractor-driving-and-maintenance/", lang: "en" },
+      { label: "KP-250, Tractor Traction in the Field", href: "/papers/tractor-traction-from-engine-to-soil/", lang: "en" },
+    ],
+    relatedKpSlug: "tractor-traction-from-engine-to-soil",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "tractor", "tractor operation", "machine calibration", "planter adjustment", "hired driver", "farmer as operator", "production manager", "raised beds", "bed planter", "tractor tire", "tire width", "furrow", "mulch", "hardpan", "farmer testimony", "India"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
