@@ -1607,14 +1607,14 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "Other",
     sourceUrl: "/field-evidence/ke-101-soil-clinging-to-the-roots.pdf",
     clippingImage: "/field-evidence/ke-101-wheat-roots-with-soil.jpg",
-    transcriptPdfsLabel: "Learn more:",
+    transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "PQNK book, Chapter 2: Rock, Dirt, Soil, Life", href: "/books/natural-ecosystem-science/rock-dirt-soil-life/", lang: "en" },
-      { label: "KP-173, Reading Roots, Sap, and Pest Risk", href: "/papers/field-diagnostic-guide-roots-sap-and-pests/", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-101-soil-clinging-to-the-roots-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-101-soil-clinging-to-the-roots-hindi.pdf", lang: "hi" },
     ],
     relatedKpSlug: "what-this-uprooted-wheat-plant-is-telling-us",
     relatedCropSlug: "wheat",
-    tags: ["wheat", "roots", "soil clinging to roots", "rhizosphere", "root test", "one-plant test", "living soil", "soil structure", "crumb structure", "hardpan", "tillers", "raised beds", "cover crop", "mulch", "rice", "clay soil", "earthworms", "nut sedge", "SRI", "Claywick", "Jubilee Justice", "Mark Fulford", "Matthew Blackburn", "Vasudha Sardar", "Maharashtra", "India", "Louisiana", "USA"],
+    tags: ["wheat", "roots", "soil clinging to roots", "rhizosphere", "root test", "one-plant test", "living soil", "soil structure", "crumb structure", "hardpan", "tillers", "raised beds", "cover crop", "mulch", "rice", "clay soil", "earthworms", "nut sedge", "SRI", "Claywick", "Jubilee Justice", "Mark Fulford", "Matthew Blackburn", "Vasudha Sardar", "Maharashtra", "India", "Louisiana", "USA", "Urdu", "Hindi"],
   },
 ];
 
