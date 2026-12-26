@@ -1593,6 +1593,29 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "wheat",
     tags: ["wheat", "tractor", "tractor operation", "machine calibration", "planter adjustment", "hired driver", "farmer as operator", "production manager", "raised beds", "bed planter", "tractor tire", "tire width", "furrow", "mulch", "hardpan", "farmer testimony", "India", "Urdu", "Hindi"],
   },
+  {
+    feNumber: 101,
+    title: "Soil Clinging to the Roots: What a Pulled Wheat Plant Tells the Farmer",
+    evidenceTypes: ["Field Evidence", "Farmer Testimony"],
+    cropOrTopic: "Wheat roots coated in living soil in India, and hard clay beginning to crumble on rice plots in Louisiana, USA",
+    year: 2026,
+    date: "2026-12-26",
+    farmer: "Vasudha Sardar",
+    location: "Maharashtra, India, and Louisiana, USA",
+    summary:
+      "Pull one plant and look at its roots. If the soil holds on to them, the soil is alive. Farmers in Maharashtra, India, pulled wheat plants from their PQNK beds and photographed the roots; farmer Vasudha Sardar, in the centre picture, holds one of them. One plant has come up with a whole ball of dark, crumbly soil. On another the loose soil has fallen away, but every root still wears a thick sleeve of soil. On the last the roots have been washed, and they are pale, long and many. The record explains why the soil holds on, and gives a five-step test that any farmer can do in a minute: choose a day when the soil is moist, not wet, pull one plant, shake it gently, then look at the soil and the shape of the roots, and smell the soil. It then turns to the rice plots of Jubilee Justice at Inglewood Farms, Alexandria, Louisiana, managed by Matthew Blackburn. Mark Fulford, who shared the pictures, writes that the soil in some of the plots has begun “developing a nice crumbly texture with good worm activity”, “a big shift from the iron hard clay conditions previously dominant across most of the farm”. The two fields are far apart, but the sign to look for is the same: crumbs instead of clods, and soil that holds on to the roots.",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-101-soil-clinging-to-the-roots.pdf",
+    clippingImage: "/field-evidence/ke-101-wheat-roots-with-soil.jpg",
+    transcriptPdfsLabel: "Learn more:",
+    transcriptPdfs: [
+      { label: "PQNK book, Chapter 2: Rock, Dirt, Soil, Life", href: "/books/natural-ecosystem-science/rock-dirt-soil-life/", lang: "en" },
+      { label: "KP-173, Reading Roots, Sap, and Pest Risk", href: "/papers/field-diagnostic-guide-roots-sap-and-pests/", lang: "en" },
+    ],
+    relatedKpSlug: "what-this-uprooted-wheat-plant-is-telling-us",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "roots", "soil clinging to roots", "rhizosphere", "root test", "one-plant test", "living soil", "soil structure", "crumb structure", "hardpan", "tillers", "raised beds", "cover crop", "mulch", "rice", "clay soil", "earthworms", "nut sedge", "SRI", "Claywick", "Jubilee Justice", "Mark Fulford", "Matthew Blackburn", "Vasudha Sardar", "Maharashtra", "India", "Louisiana", "USA"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
