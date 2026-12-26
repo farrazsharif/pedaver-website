@@ -1584,14 +1584,14 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "Other",
     sourceUrl: "/field-evidence/ke-100-farmer-takes-the-tractor-seat.pdf",
     clippingImage: "/field-evidence/ke-100-wheat-on-raised-beds.jpg",
-    transcriptPdfsLabel: "Learn more:",
+    transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "Field Training 2, Tractor Driving and Maintenance", href: "/farmers-training/field-training-2-tractor-driving-and-maintenance/", lang: "en" },
-      { label: "KP-250, Tractor Traction in the Field", href: "/papers/tractor-traction-from-engine-to-soil/", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-100-farmer-takes-the-tractor-seat-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-100-farmer-takes-the-tractor-seat-hindi.pdf", lang: "hi" },
     ],
     relatedKpSlug: "tractor-traction-from-engine-to-soil",
     relatedCropSlug: "wheat",
-    tags: ["wheat", "tractor", "tractor operation", "machine calibration", "planter adjustment", "hired driver", "farmer as operator", "production manager", "raised beds", "bed planter", "tractor tire", "tire width", "furrow", "mulch", "hardpan", "farmer testimony", "India"],
+    tags: ["wheat", "tractor", "tractor operation", "machine calibration", "planter adjustment", "hired driver", "farmer as operator", "production manager", "raised beds", "bed planter", "tractor tire", "tire width", "furrow", "mulch", "hardpan", "farmer testimony", "India", "Urdu", "Hindi"],
   },
 ];
 
