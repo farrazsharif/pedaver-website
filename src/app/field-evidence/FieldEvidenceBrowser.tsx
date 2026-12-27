@@ -64,7 +64,7 @@ function writeStateToURL(filters: Filters, sort: SortMode) {
 
 export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; recordLink?: boolean }) {
   const thumbnail = youTubeThumbnail(fe);
-  const isPdf = fe.sourceUrl?.endsWith(".pdf") ?? false;
+  const isPdf = /\.pdf(\?|$)/.test(fe.sourceUrl ?? "");
   const isAudio = fe.sourceUrl?.endsWith(".m4a") ?? false;
   return (
     <div className="flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm">
