@@ -83,6 +83,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           src={fe.clippingImage}
           alt={`${isPdf || isAudio ? "Photo" : "Print clipping"}: ${fe.title}`}
           className="mt-3 w-full rounded-lg border border-border object-cover"
+          loading="lazy"
         />
       )}
       {thumbnail && (
@@ -92,6 +93,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
             src={thumbnail}
             alt={`Video thumbnail: ${fe.title}`}
             className="w-full rounded-lg border border-border object-cover"
+            loading="lazy"
           />
         </a>
       )}

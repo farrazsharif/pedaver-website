@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import dict from "@/lib/dictionaries";
 import { crops, getCropBySlug } from "@/lib/content/crops";
 import { getCropImage } from "@/lib/content/cropImages";
+import { cropWebImage } from "@/lib/cropWebImage";
 import { cropSeo } from "@/lib/content/cropSeo";
 import { getRelatedPapers } from "@/lib/content/crossLinks";
 import { notFound } from "next/navigation";
@@ -137,7 +138,7 @@ export default async function CropDetailPage({
 
       {bannerImage && (
         <div className="h-56 w-full overflow-hidden sm:h-72 lg:h-80">
-          <img src={bannerImage} alt={`${crop.name} grown under PQNK`} className="h-full w-full object-cover" />
+          <img src={cropWebImage(bannerImage, "banner")} alt={`${crop.name} grown under PQNK`} className="h-full w-full object-cover" />
         </div>
       )}
 

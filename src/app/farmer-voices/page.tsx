@@ -44,7 +44,7 @@ export default function FarmerVoicesPage() {
                 rel="noopener noreferrer"
                 className="mb-6 block break-inside-avoid overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
-                <img src={src} alt="A farmer's message from a PQNK WhatsApp learning group" className="w-full" />
+                <img src={src} alt="A farmer's message from a PQNK WhatsApp learning group" className="w-full" loading="lazy" />
               </a>
             ))}
           </div>

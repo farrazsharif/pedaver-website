@@ -43,9 +43,12 @@ export default function Footer({ dict }: { dict: Dictionary }) {
         <div>
           <div className="inline-flex rounded-lg bg-cream px-4 py-3">
             <img
-              src="/images/pedaver-logo-glow.png"
+              src="/images/web/pedaver-logo-glow.webp"
               alt={dict.meta.siteName}
+              width={105}
+              height={36}
               className="h-9 w-auto"
+              loading="lazy"
             />
           </div>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream/70">{dict.footer.tagline}</p>

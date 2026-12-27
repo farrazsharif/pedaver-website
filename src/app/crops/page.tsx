@@ -2,6 +2,7 @@ import Link from "next/link";
 import dict from "@/lib/dictionaries";
 import { crops, flagshipCrops, otherCrops } from "@/lib/content/crops";
 import { cropImages } from "@/lib/content/cropImages";
+import { cropWebImage } from "@/lib/cropWebImage";
 import Section from "@/components/Section";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 
@@ -69,9 +70,10 @@ export default function CropsPage() {
             >
               <div className="h-44 w-full overflow-hidden">
                 <img
-                  src={cropImages[crop.slug]}
+                  src={cropWebImage(cropImages[crop.slug], "card")}
                   alt={crop.name}
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                  loading="lazy"
                 />
               </div>
               <div className="p-6">

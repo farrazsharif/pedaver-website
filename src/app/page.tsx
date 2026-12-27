@@ -5,6 +5,7 @@ import Link from "next/link";
 import dict from "@/lib/dictionaries";
 import { flagshipCrops } from "@/lib/content/crops";
 import { cropImages } from "@/lib/content/cropImages";
+import { cropWebImage } from "@/lib/cropWebImage";
 import { videos } from "@/lib/content/videos";
 import { papers, formatKpNumber } from "@/lib/content/papers";
 import { fieldEvidence, formatFeNumber } from "@/lib/content/fieldEvidence";
@@ -135,7 +136,10 @@ export default function HomePage() {
       {/* 1. HERO — establishes what PQNK is, not a crop-promotion carousel */}
       <section className="relative flex min-h-[520px] items-center overflow-hidden text-cream sm:min-h-[600px]">
         <img
-          src="/images/wheat-field-sunrise.jpg"
+          src="/images/web/wheat-field-sunrise.webp"
+          srcSet="/images/web/wheat-field-sunrise-1100.webp 1100w, /images/web/wheat-field-sunrise.webp 1564w"
+          sizes="100vw"
+          fetchPriority="high"
           alt="A lush green PQNK wheat field at sunrise"
           className="absolute inset-0 h-full w-full object-cover brightness-110 saturate-125"
         />
@@ -173,7 +177,7 @@ export default function HomePage() {
       <section id="ask-pqnk" className="border-b-4 border-[#7cbf3f] bg-[#1c1c1e] text-cream">
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 px-4 py-10 text-center sm:flex-row sm:gap-8 sm:px-6 sm:text-left">
           <Link href="/ask" className="flex-none" aria-label={dict.nav.ask}>
-            <img src="/images/pqnk-bot-logo-320.png" alt="PQNK Bot" width={160} height={160} className="h-32 w-32 sm:h-40 sm:w-40" />
+            <img src="/images/web/pqnk-bot-logo-320.webp" alt="PQNK Bot" width={160} height={160} loading="lazy" className="h-32 w-32 sm:h-40 sm:w-40" />
           </Link>
           <div>
             <h2 className="text-2xl font-bold text-[#a8e06a] sm:text-3xl">{dict.ask.homeTitle}</h2>
@@ -592,7 +596,7 @@ export default function HomePage() {
                   href="/farmer-voices"
                   className="block overflow-hidden rounded-xl border border-border bg-card shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
                 >
-                  <img src={src} alt="A farmer's message from a PQNK WhatsApp learning group" className="h-40 w-full object-cover sm:h-48" />
+                  <img src={src} alt="A farmer's message from a PQNK WhatsApp learning group" className="h-40 w-full object-cover sm:h-48" loading="lazy" />
                 </Link>
               ))}
             </div>
@@ -625,9 +629,10 @@ export default function HomePage() {
             >
               <div className="h-44 w-full overflow-hidden">
                 <img
-                  src={cropImages[crop.slug]}
+                  src={cropWebImage(cropImages[crop.slug], "card")}
                   alt={crop.name}
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                  loading="lazy"
                 />
               </div>
               <div className="p-6">
@@ -648,7 +653,7 @@ export default function HomePage() {
       {/* 9. STAY CONNECTED */}
       <Section id="stay-connected" className="!py-0">
         <div className="relative overflow-hidden rounded-3xl px-6 py-14 text-cream sm:px-12">
-          <img src="/images/cereal-green.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <img src="/images/web/cereal-green.webp" alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
           <div className="absolute inset-0 bg-primary-dark/90" />
           <div className="relative flex flex-col items-center text-center">
             <div className="grid grid-cols-2 gap-6 border-b border-cream/15 pb-10 md:grid-cols-4">

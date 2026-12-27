@@ -76,7 +76,9 @@ export default function Header({ dict }: { dict: Dictionary }) {
           <div className="flex min-w-0 items-center gap-2 sm:gap-4">
             <Link href="/" className="flex flex-none items-center" aria-label={`${dict.meta.siteName} home`}>
               <img
-                src="/images/pedaver-logo-white.png"
+                src="/images/web/pedaver-logo-white.webp"
+                width={373}
+                height={128}
                 alt={`${dict.meta.siteName}: The Transformative Producer`}
                 className="h-8 w-auto sm:h-14 min-[1000px]:h-16"
               />
@@ -84,7 +86,9 @@ export default function Header({ dict }: { dict: Dictionary }) {
             <span className="h-6 w-px flex-none bg-white/15 sm:h-12" aria-hidden="true" />
             <Link href="/" className="flex flex-none items-center" aria-label="PQNK: The Science of Natural Farming">
               <img
-                src="/images/pqnk-logo.png"
+                src="/images/web/pqnk-logo.webp"
+                width={367}
+                height={128}
                 alt="PQNK: The Science of Natural Farming"
                 className="h-8 w-auto sm:h-14 min-[1000px]:h-16"
               />
@@ -103,7 +107,7 @@ export default function Header({ dict }: { dict: Dictionary }) {
             >
               <span className="flex h-10 w-10 items-center justify-center rounded-full transition group-hover:bg-white/10">
                 <img
-                  src="/images/pqnk-bot-logo-128.png"
+                  src="/images/web/pqnk-bot-logo-128.webp"
                   alt=""
                   width={32}
                   height={32}
