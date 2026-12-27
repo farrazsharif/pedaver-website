@@ -6748,6 +6748,10 @@ export const papers: Paper[] = [
     publishedDate: "2026-12-27",
     pdfPath: "/papers/circular-production-vegetable-cropping-plan-on-pqnk.pdf",
     videoIds: ["872QI1q6kxo"],
+    translationPdfs: [
+      { label: "Read in Urdu (PDF)", href: "/papers/circular-production-vegetable-cropping-plan-on-pqnk-urdu.pdf", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/circular-production-vegetable-cropping-plan-on-pqnk-hindi.pdf", lang: "hi" },
+    ],
     abstract: [
       "Circular Production means that when one crop leaves the bed, the next one enters it. The plan rests on one closed loop: soil life feeds the crop, all crop residue stays on top as mulch, and the next crop goes in through that mulch. The soil is never ploughed, never flooded and never left bare, and the same crop can follow itself.",
       "The paper describes the permanent bed, how to protect crops in heat and cold, and how to fit the plan to hot, four-season and cold regions. It then profiles radish, turnip, carrot, beetroot, lettuce, spinach, fenugreek, coriander, cabbage, cauliflower, potato and okra, and shows how to count the crops one bed can give in a year. The places named are examples from Pakistan and India; the principles work in every climate.",
