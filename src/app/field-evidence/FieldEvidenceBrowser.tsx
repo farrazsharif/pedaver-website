@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { FieldEvidence, EvidenceType } from "@/lib/content/fieldEvidence";
 import { formatFeNumber, youTubeThumbnail } from "@/lib/content/fieldEvidence";
 import { searchFieldEvidence } from "@/lib/content/fieldEvidenceSearch";
+import { KE_WITH_FULL_TEXT } from "@/lib/content/keFullText";
 
 interface Filters {
   q: string;
@@ -66,6 +67,9 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
   const thumbnail = youTubeThumbnail(fe);
   const isPdf = /\.pdf(\?|$)/.test(fe.sourceUrl ?? "");
   const isAudio = fe.sourceUrl?.endsWith(".m4a") ?? false;
+  // The full text is on the record's own page, where it can be listened to; a PDF cannot (2026-12-27).
+  const hasFullText = KE_WITH_FULL_TEXT.includes(fe.feNumber);
+  const fullTextHref = `${recordLink ? `/field-evidence/${formatFeNumber(fe.feNumber).toLowerCase()}/` : ""}#full-text`;
   return (
     <div className="flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm">
       <p className="text-xs font-semibold uppercase tracking-wide text-accent">
@@ -107,6 +111,25 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           </audio>
         </div>
       )}
+      {fe.audioClips && (
+        <div className="no-print mt-4 flex flex-col gap-3">
+          <p className="text-sm font-semibold text-primary-dark">Listen to the voice messages (Punjabi)</p>
+          {fe.audioClips.map((clip) => (
+            <div key={clip.src}>
+              <p className="mb-1 text-sm text-foreground/80">{clip.label}</p>
+              <audio controls preload="none" src={clip.src} aria-label={clip.label} className="w-full max-w-md" />
+            </div>
+          ))}
+        </div>
+      )}
+      {hasFullText && (
+        <a
+          href={fullTextHref}
+          className="no-print mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+        >
+          Read or listen to the full text →
+        </a>
+      )}
       {fe.translationPdf && (
         <a
           href={fe.translationPdf}
@@ -136,7 +159,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           ))}
         </p>
       )}
-      {fe.sourceUrl && !isAudio && (
+      {fe.sourceUrl && !isAudio && !(isPdf && hasFullText) && (
         <a
           href={fe.sourceUrl}
           target="_blank"

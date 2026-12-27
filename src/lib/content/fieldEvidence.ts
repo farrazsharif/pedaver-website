@@ -112,6 +112,8 @@ export interface FieldEvidence {
   translationPdf?: string;
   /** Transcript PDFs of a talk, one per language (KE-090: English, Urdu, Hindi). Paths under /public. */
   transcriptPdfs?: { label: string; href: string; lang: string }[];
+  /** Voice messages behind a record whose source is a PDF, one player each (KE-103). */
+  audioClips?: { label: string; src: string }[];
   /** Lead-in for the transcriptPdfs links when they are not a transcript (e.g. KE-092's explanatory note); default "Read the transcript (PDF):". */
   transcriptPdfsLabel?: string;
   /** A saved copy of the video's own thumbnail, used instead of YouTube's when its CDN keeps serving a broken image (2026-10-18, KE-043). */
@@ -1649,6 +1651,18 @@ export const fieldEvidence: FieldEvidence[] = [
       "Harjinder Singh grows a desi (local) papaya on PQNK beds and asks why some of the fruit is now less sweet. Is it the season, and does the taste improve as the soil improves? Asif Sharif, Researcher and Developer of PQNK, answers with a factory: the one that makes 50 tons needs far more raw material, of better quality, than the one that makes 10. A plant with a high output needs more sunlight in the same way. Sunlight is the fuel that starts photosynthesis; in winter the days are short, the plant cannot make as much sugar as it needs, and papaya is a tropical plant from places where the weather hardly changes. The season cannot be changed, but the soil can: “As the soil improves, the quality of the fruit improves with it.” The farmer adds that visitors from another town ate the papaya, were very happy, and could not believe that the crop needs no water at the end of December. “The first income is the ecological income. When that comes, the financial income will follow.”",
     sourcePlatform: "Other",
     sourceUrl: "/field-evidence/ke-103-papaya-less-sweet-in-winter.pdf",
+    transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
+    transcriptPdfs: [
+      { label: "اردو", href: "/field-evidence/ke-103-papaya-less-sweet-in-winter-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-103-papaya-less-sweet-in-winter-hindi.pdf", lang: "hi" },
+    ],
+    audioClips: [
+      { label: "1. The farmer: learn first, then begin (1 min)", src: "https://files.pedaver.com/field-evidence/ke-103-voice-1-farmer-learn-first.m4a" },
+      { label: "2. The farmer’s question (1 min)", src: "https://files.pedaver.com/field-evidence/ke-103-voice-2-farmer-question.m4a" },
+      { label: "3. Asif Sharif’s answer (2 min)", src: "https://files.pedaver.com/field-evidence/ke-103-voice-3-asif-sharif-answer.m4a" },
+      { label: "4. The farmer’s reply (2 min 18 s)", src: "https://files.pedaver.com/field-evidence/ke-103-voice-4-farmer-reply.m4a" },
+      { label: "5. The farmer: what the visitors said (2 min 19 s)", src: "https://files.pedaver.com/field-evidence/ke-103-voice-5-farmer-visitors.m4a" },
+    ],
     clippingImage: "/field-evidence/ke-103-papaya-and-guava-farm.jpg",
     relatedKpSlug: "comparing-food-quality-pqnk-vs-aci",
     tags: ["papaya", "taste", "sweetness", "sugar", "winter", "sunlight", "photosynthesis", "fruit quality", "nutrition density", "desi variety", "guava", "banana", "no irrigation", "ecological income", "farmer testimony", "voice messages", "Q&A", "Harjinder Singh", "Chhattisgarh", "India"],

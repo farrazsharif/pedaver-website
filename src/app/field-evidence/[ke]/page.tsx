@@ -7,6 +7,10 @@ import ShareButton from "@/components/ShareButton";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { EvidenceCard } from "../FieldEvidenceBrowser";
 import PageReadAloud from "@/components/PageReadAloud";
+import ChapterBody from "@/app/books/[bookId]/[chapterId]/ChapterBody";
+import ReadAloud from "@/app/books/[bookId]/[chapterId]/ReadAloud";
+import { buildChapterSpeech } from "@/lib/content/chapterSpeech";
+import { KE_BODIES } from "@/lib/content/keBodies";
 
 // One page per Knowledge Exchange record (2026-11-25), e.g. /field-evidence/ke-067/.
 // Its reason to exist is the shared link: WhatsApp and other apps show the record's own
@@ -45,6 +49,8 @@ export default async function KnowledgeExchangeRecordPage({ params }: { params: 
   const fe = find(ke);
   if (!fe) notFound();
   const title = `${formatFeNumber(fe.feNumber)}: ${fe.title}`;
+  // Records published as a PDF also carry their full text here, with Listen (keBodies.ts); the rest read the summary.
+  const body = KE_BODIES[fe.feNumber];
   return (
     <Section>
       <div className="mx-auto max-w-2xl">
@@ -53,10 +59,19 @@ export default async function KnowledgeExchangeRecordPage({ params }: { params: 
             ← Knowledge Exchange
           </Link>
         </p>
-        <PageReadAloud align="start" />
+        {!body && <PageReadAloud align="start" />}
         <div className="mt-6">
           <EvidenceCard fe={fe} recordLink={false} />
         </div>
+        {body && (
+          <div id="full-text" className="mt-10 scroll-mt-24 border-t border-border pt-8 [overflow-wrap:anywhere]">
+            <h2 className="text-xl font-bold text-primary-dark">Full Text</h2>
+            <div className="no-print mt-4 mb-6">
+              <ReadAloud segments={buildChapterSpeech({ title: fe.title, body })} noun="page" />
+            </div>
+            <ChapterBody blocks={body} imageBase="/field-evidence" />
+          </div>
+        )}
         <div className="no-print mt-6 flex flex-wrap gap-3">
           <ShareButton
             title={title}

@@ -1,3 +1,4 @@
+import { KE_WITH_FULL_TEXT } from "@/lib/content/keFullText";
 import fs from "fs";
 import path from "path";
 import Link from "next/link";
@@ -77,8 +78,10 @@ function getNewArrivalGroups(): NewArrivalGroup[] {
       key: `fe-${f.feNumber}`,
       badge: formatFeNumber(f.feNumber),
       title: f.title,
-      href: f.sourceUrl!,
-      external: true,
+      // Records with their full text open on their own page (Listen works there); the rest open the video or PDF.
+      ...(KE_WITH_FULL_TEXT.includes(f.feNumber)
+        ? { href: `/field-evidence/${formatFeNumber(f.feNumber).toLowerCase()}/` }
+        : { href: f.sourceUrl!, external: true }),
     }));
   if (latestFieldEvidence.length > 0) {
     groups.push({ key: "field-evidence", label: "Knowledge Exchange", href: "/field-evidence", items: latestFieldEvidence });

@@ -21,6 +21,7 @@ import FarmerQuestionBlock from "@/components/papers/FarmerQuestionBlock";
 import { PAPER_BODIES } from "@/lib/content/paperBodies";
 import { buildChapterSpeech } from "@/lib/content/chapterSpeech";
 import ChapterBody from "@/app/books/[bookId]/[chapterId]/ChapterBody";
+import PageReadAloud from "@/components/PageReadAloud";
 import ReadAloud from "@/app/books/[bookId]/[chapterId]/ReadAloud";
 
 const SCIENCE_PAGE_LABELS: Record<string, string> = {
@@ -186,6 +187,8 @@ export default async function PaperDetailPage({
         <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1.6fr_1fr]">
           <div>
             <h2 className="text-xl font-bold text-primary-dark">Abstract</h2>
+            {/* Papers without the full text on the page (PDF only): Listen reads the summary and abstract. */}
+            {!body && <PageReadAloud align="start" />}
             <div className="mt-3 flex flex-col gap-4">
               {paper.abstract.map((paragraph, i) => (
                 <p key={i} className="leading-relaxed text-ink-soft">
