@@ -1628,8 +1628,13 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "Other",
     sourceUrl: "/field-evidence/ke-102-frost-damage-on-papaya.pdf?v=2",
     clippingImage: "/field-evidence/ke-102-papaya-after-frost.jpg",
+    transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
+    transcriptPdfs: [
+      { label: "اردو", href: "/field-evidence/ke-102-frost-damage-on-papaya-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-102-frost-damage-on-papaya-hindi.pdf", lang: "hi" },
+    ],
     relatedKpSlug: "pqnk-advisory-frost-cold-weather-irrigation",
-    tags: ["papaya", "frost", "frost damage", "kora", "cold", "winter", "burnt leaves", "ethanol spray", "antifreeze", "follow-up", "sprayed and unsprayed", "weather forecast", "no extra irrigation", "mulch", "living soil", "heat", "advisory", "Q&A"],
+    tags: ["papaya", "frost", "frost damage", "kora", "cold", "winter", "burnt leaves", "ethanol spray", "antifreeze", "follow-up", "sprayed and unsprayed", "weather forecast", "no extra irrigation", "mulch", "living soil", "heat", "advisory", "Q&A", "Urdu", "Hindi"],
   },
 ];
 
