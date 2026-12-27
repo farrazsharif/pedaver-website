@@ -19478,5 +19478,108 @@
 "why":"why rain, air and roots must pass below the old plough layer"
 }
 ]
+},
+{
+"slug":"circular-production-vegetable-cropping-plan-on-pqnk",
+"primarySubject":"Year-round vegetable cropping plan on permanent PQNK beds: closed loop, bed, heat and cold care, seasons by region, and twelve crop profiles with days to harvest and crops a year",
+"questionsAnswered":[
+"How can I grow vegetables all year on the same bed?",
+"How many crops of radish can I grow in a year?",
+"Do I need to rotate vegetable crops?",
+"How many days does carrot take to harvest?",
+"Which vegetables can I grow in winter, summer and monsoon?",
+"How do I protect vegetables from frost and heat?",
+"How much ethanol should I spray on vegetables before frost?",
+"What spacing should I use for radish and carrot?",
+"How many crops of potato can I grow in a year?",
+"What is Circular Production?"
+],
+"keywords":[
+"circular production",
+"vegetable cropping plan",
+"year-round vegetables",
+"cropping calendar",
+"crops per year",
+"days to harvest",
+"permanent bed",
+"crop after crop",
+"no crop rotation",
+"ethanol spray",
+"frost protection",
+"heat stress",
+"turnip",
+"beetroot",
+"fenugreek",
+"cabbage",
+"cauliflower",
+"radish",
+"carrot",
+"one acre prosperity"
+],
+"geography":"Universal; Pakistan and India as cases",
+"crops":[
+"Radish",
+"Carrot",
+"Lettuce",
+"Spinach",
+"Coriander",
+"Potato",
+"Okra",
+"Leafy Vegetables (crop group)",
+"Root Vegetables (crop group)"
+],
+"fieldProblems":[
+"Cold / Frost Damage",
+"Heat Stress on Crop",
+"External Input Dependency",
+"Bare / Exposed Soil"
+],
+"problemFamily":[
+"Plant Growth & Nutrition",
+"Heat, Weather & Climate",
+"Cost, Profit & Markets"
+],
+"fieldPractices":[
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Staggered / Continuous Planting Schedule",
+"Soil Moisture Ball/Field Test",
+"Transplanting"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[
+"Cold / Frost-Prone",
+"Heat / Heatwave-Prone",
+"Monsoon / High Rainfall"
+],
+"scientificDomains":[
+"Production Architecture",
+"Plants",
+"Climate"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Planting",
+"Vegetative Growth",
+"Harvest"
+],
+"evidenceType":"Demonstration",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/production-architecture",
+"why":"the permanent bed that carries every crop in the plan"
+},
+{
+"page":"/science/plants",
+"why":"how roots, spacing and temperature shape each crop"
+}
+]
 }
 ]

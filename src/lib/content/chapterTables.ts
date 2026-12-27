@@ -2182,4 +2182,18 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["5", "Natural/ PQNK", "Crop production from within the functioning ecosystems - no purchased input is applied", "PQNK is Natural process of vegetation which relies on natural process of soil fertility. Process is most productive and profitable while produce is high quality, far better than organic", "Practitioners of PQNK move from stage 4 to 5 by the second crop in rotation"],
     ["Side labels: levels 1 to 4, \"None of these production process levels is scientifically based\"; level 5, \"Scientific\". Footer: PQNK is the only science-based agricultural production process ever developed.", "", "", "", ""],
   ] },
+  "kp254-table-01.png": { headers: ["Crop", "Season", "Days to harvest", "Crops a year", "Ethanol spray"], rows: [
+    ["Radish", "Spring, autumn, winter in cool regions", "35 to 45", "Up to 8", "Below 10°C"],
+    ["Turnip", "Autumn, winter, early spring", "40 to 60", "2 to 3", "Below 10°C"],
+    ["Carrot", "Autumn, winter, early spring", "60 to 80", "Up to 6", "Below 10°C"],
+    ["Beetroot", "Autumn, winter, early spring", "50 to 70", "2 to 3", "Below 10°C"],
+    ["Lettuce (Salad)", "Spring, autumn, winter in cool regions", "40 to 60", "2 to 3", "Below 10°C and above 35°C"],
+    ["Spinach", "Spring, autumn, winter in cool regions", "30 to 45", "3 to 4", "Below 10°C and above 35°C"],
+    ["Fenugreek", "Spring, autumn, winter in cool regions", "30 to 40", "3 to 4", "Above 35°C"],
+    ["Coriander", "Spring, autumn, winter in cool regions", "30 to 45", "3 to 4", "Above 35°C"],
+    ["Cabbage", "Autumn, winter, early spring", "60 to 90", "2", "Below 10°C"],
+    ["Cauliflower", "Autumn, winter, early spring", "60 to 90", "2", "Below 10°C"],
+    ["Potato", "Spring, autumn, winter in cool regions", "70 to 100", "2, with 3 as the target", "Below 10°C and above 35°C"],
+    ["Okra", "Summer and monsoon", "Flowers from day 50 to 65", "2 to 3", "Not needed"],
+  ] },
 };

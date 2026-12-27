@@ -961,4 +961,8 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Photo of a tall green wall of large-leaved vines climbing a support beside a mulched path.",
   "kp174-img-03.jpg":
     "Photo of climbing gourd vines with lobed leaves and yellow flowers covering a bamboo support beside a mulched path.",
+  "kp254-img-01.jpg":
+    "Cut-away picture of a PQNK permanent raised bed between the wheels of a tractor: green maize plants stand in straw mulch, their roots spread deep through the soil below. Labels: 42-inch bed top; 18-inch furrow; 8 inches deep; 60-inch bed centres; Wheels and water stay in the furrow.",
+  "kp254-img-02.png":
+    "Bar chart of days from planting to harvest, with crops a year. Fenugreek 30 to 40 days, 3 to 4 crops; spinach and coriander 30 to 45 days, 3 to 4 crops; radish 35 to 45 days, up to 8; turnip and lettuce 40 to 60 days, 2 to 3; okra first flowers at 50 to 65 days, 2 to 3; beetroot 50 to 70 days, 2 to 3; carrot 60 to 80 days, up to 6; cabbage and cauliflower 60 to 90 days, 2; potato 70 to 100 days, 2 with 3 as the target.",
 };

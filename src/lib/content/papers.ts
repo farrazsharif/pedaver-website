@@ -6737,6 +6737,30 @@ export const papers: Paper[] = [
       "A small farmer hires a tractor only once, to break the hardpan and form the beds. After that, one person can sow the farm by hand.",
     ],
   },
+  {
+    slug: "circular-production-vegetable-cropping-plan-on-pqnk",
+    kpNumber: 254,
+    libraryDate: "2026-12-27",
+    category: "Crop-Specific Guides",
+    title: "Circular Production: Vegetable Cropping Plan on PQNK",
+    summary:
+      "How one permanent PQNK bed can keep producing vegetables through the year, crop after crop, with the soil always covered. The plan gives season, days to harvest, crops a year and heat or cold care for twelve vegetables, from radish to okra. With a narrated video and the slides as a PDF.",
+    publishedDate: "2026-12-27",
+    pdfPath: "/papers/circular-production-vegetable-cropping-plan-on-pqnk.pdf",
+    videoIds: ["vKaOfDRktiI"],
+    abstract: [
+      "Circular Production means that when one crop leaves the bed, the next one enters it. The plan rests on one closed loop: soil life feeds the crop, all crop residue stays on top as mulch, and the next crop goes in through that mulch. The soil is never ploughed, never flooded and never left bare, and the same crop can follow itself.",
+      "The paper describes the permanent bed, how to protect crops in heat and cold, and how to fit the plan to hot, four-season and cold regions. It then profiles radish, turnip, carrot, beetroot, lettuce, spinach, fenugreek, coriander, cabbage, cauliflower, potato and okra, and shows how to count the crops one bed can give in a year. The places named are examples from Pakistan and India; the principles work in every climate.",
+    ],
+    keyTakeaways: [
+      "When one crop leaves the bed, the next one enters it. The same crop can follow itself; there is no need to rotate plant families.",
+      "Break the hardpan once with a subsoiler, shape the bed once, and keep at least 3 inches (7.5 cm) of mulch on it all year.",
+      "Mature soil needs no fertilizer, no compost and no legume crop.",
+      "Mature beds need no irrigation where rain is 16 inches (400 mm) a year or more. In transition, irrigate only when the ball test shows the soil is dry.",
+      "In extreme heat or cold, a light spray of 1 to 2 percent food-grade ethanol helps the leaves. The covered bed is the real protection.",
+      "Divide 365 days by the days to harvest to count your crops: a 45-day radish can give 8 crops a year on the same land.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

@@ -159,21 +159,25 @@ export default async function PaperDetailPage({
         return (
           <Section>
             <div className="mx-auto max-w-5xl">
-              <h2 className="text-xl font-bold text-primary-dark">Watch the Full Story</h2>
-              <p className="mt-2 text-sm text-ink-soft">
-                The same record, narrated in {videoIds.length} parts.
-              </p>
-              <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <h2 className="text-xl font-bold text-primary-dark">{videoIds.length === 1 ? "Watch the Video" : "Watch the Full Story"}</h2>
+              {videoIds.length > 1 && (
+                <p className="mt-2 text-sm text-ink-soft">
+                  The same record, narrated in {videoIds.length} parts.
+                </p>
+              )}
+              <div className={videoIds.length === 1 ? "mt-5 max-w-3xl" : "mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"}>
                 {videoIds.map((videoId, i) => (
                   <div key={videoId} className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
                     <VideoEmbed
                       videoId={videoId}
-                      title={`${paper.title}: Part ${i + 1}`}
+                      title={videoIds.length === 1 ? paper.title : `${paper.title}: Part ${i + 1}`}
                       context="paper"
                       contextId={slug}
                       className="aspect-video w-full"
                     />
-                    <p className="p-3 text-center text-xs font-semibold text-ink-soft">Part {i + 1} of {videoIds.length}</p>
+                    {videoIds.length > 1 && (
+                      <p className="p-3 text-center text-xs font-semibold text-ink-soft">Part {i + 1} of {videoIds.length}</p>
+                    )}
                   </div>
                 ))}
               </div>
