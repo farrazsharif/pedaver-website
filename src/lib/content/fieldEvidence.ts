@@ -1616,6 +1616,21 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "wheat",
     tags: ["wheat", "roots", "soil clinging to roots", "rhizosphere", "root test", "one-plant test", "living soil", "soil structure", "crumb structure", "hardpan", "tillers", "raised beds", "cover crop", "mulch", "rice", "clay soil", "earthworms", "nut sedge", "SRI", "Claywick", "Jubilee Justice", "Mark Fulford", "Matthew Blackburn", "Vasudha Sardar", "Maharashtra", "India", "Louisiana", "USA", "Urdu", "Hindi"],
   },
+  {
+    feNumber: 102,
+    title: "Frost Damage on Papaya: The Time to Act Is Before the Frost",
+    evidenceTypes: ["Field Evidence", "Q&A", "Advisory"],
+    cropOrTopic: "Papaya leaves burnt by a night of frost: why water does not help, and an ethanol spray before the frost",
+    year: 2026,
+    date: "2026-12-27",
+    summary:
+      "Frost (kora) fell on a papaya field during the night, and in the morning the farmer found the leaves burning. The new growth in the middle was saved. “Should we give the field water now?” the farmer asked. “Water has no connection with this,” Asif Sharif, Researcher and Developer of PQNK, replies. “When you apply it, it will be cold in ten minutes.” When the water inside a leaf freezes, it expands and tears the fine channels that carry it, so the leaf hangs down and dries as if burnt. The time to act is before the frost: watch the forecast and spray 1 to 2 percent food-grade ethanol, 10 to 20 ml in one litre of clean water, in the cooler part of the day, and repeat every third, fourth or fifth day while the frost period lasts. The lower the temperature, the higher the dose within that range and the more often it is sprayed; in summer heat, a 1 percent solution every 8 to 10 days. After the damage, do not flood the field; look after the new growth, the green leaves below and the fruit. The lasting protection is a thick mulch and a living soil.",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-102-frost-damage-on-papaya.pdf",
+    clippingImage: "/field-evidence/ke-102-papaya-after-frost.jpg",
+    relatedKpSlug: "pqnk-advisory-frost-cold-weather-irrigation",
+    tags: ["papaya", "frost", "frost damage", "kora", "cold", "winter", "burnt leaves", "ethanol spray", "antifreeze", "weather forecast", "no extra irrigation", "mulch", "living soil", "heat", "advisory", "Q&A"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
