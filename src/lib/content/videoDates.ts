@@ -63,5 +63,5 @@ export const VIDEO_DATES: Record<string, string> = {
   "xG-jr7Yxf98": "2021-02-07",
   "xXiyIQmhOdo": "2024-07-05",
   "xzORUOK79v4": "2026-04-27",
-  "vKaOfDRktiI": "2026-12-27",
+  "872QI1q6kxo": "2026-12-28",
 };

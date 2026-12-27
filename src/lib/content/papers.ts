@@ -6747,7 +6747,7 @@ export const papers: Paper[] = [
       "How one permanent PQNK bed can keep producing vegetables through the year, crop after crop, with the soil always covered. The plan gives season, days to harvest, crops a year and heat or cold care for twelve vegetables, from radish to okra. With a narrated video and the slides as a PDF.",
     publishedDate: "2026-12-27",
     pdfPath: "/papers/circular-production-vegetable-cropping-plan-on-pqnk.pdf",
-    videoIds: ["vKaOfDRktiI"],
+    videoIds: ["872QI1q6kxo"],
     abstract: [
       "Circular Production means that when one crop leaves the bed, the next one enters it. The plan rests on one closed loop: soil life feeds the crop, all crop residue stays on top as mulch, and the next crop goes in through that mulch. The soil is never ploughed, never flooded and never left bare, and the same crop can follow itself.",
       "The paper describes the permanent bed, how to protect crops in heat and cold, and how to fit the plan to hot, four-season and cold regions. It then profiles radish, turnip, carrot, beetroot, lettuce, spinach, fenugreek, coriander, cabbage, cauliflower, potato and okra, and shows how to count the crops one bed can give in a year. The places named are examples from Pakistan and India; the principles work in every climate.",

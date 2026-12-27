@@ -119,7 +119,7 @@ export const videos: VideoEntry[] = [
       "A short introduction to Asif Sharif's book. Most farming books tell farmers what to add; PQNK asks how nature grows a forest with no one feeding it. The book is a complete, field-proven system in which the soil comes alive again, crops feed themselves through the life around their roots, pests settle on their own, and costs fall while yields hold or rise. All 65 chapters are free to read, listen to or download on pedaver.com.",
   },
   {
-    videoId: "vKaOfDRktiI",
+    videoId: "872QI1q6kxo",
     title: "Circular Production: Vegetable Cropping Plan on PQNK",
     channel: "founder",
     description:
