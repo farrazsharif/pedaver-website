@@ -1667,6 +1667,28 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedKpSlug: "comparing-food-quality-pqnk-vs-aci",
     tags: ["papaya", "taste", "sweetness", "sugar", "winter", "sunlight", "photosynthesis", "fruit quality", "nutrition density", "desi variety", "guava", "banana", "no irrigation", "ecological income", "farmer testimony", "voice messages", "Q&A", "Harjinder Singh", "Chhattisgarh", "India"],
   },
+  {
+    feNumber: 104,
+    title: "Mango with No Fertilizer and No Spray: Two-Year-Old Trees at Maxim Farm, Haroonabad",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Young Azeem Chaunsa mango on mulched permanent beds: no fertilizer, no spray, no plough, and fruit within two years",
+    year: 2026,
+    date: "2026-12-27",
+    farmer: "Abdul Basit (farm manager)",
+    location: "Maxim Organic Farm, Chak No. 92, Haroonabad, District Bahawalnagar, Pakistan",
+    summary:
+      "In this video (Punjabi, 5 minutes) Abdul Basit, manager of the 230-acre Maxim Organic Farm at Haroonabad, stands in the mango orchard and answers a visitor’s questions. What does the farm spend on spray and fertilizer? Zero. Most of the expense is the running of the tractor; weeds are removed by labour, not sprayed. The PQNK beds, 42 inches wide, were made two years ago and have not been ploughed since. A mulcher cuts the grass, weeds and tall Jantar above the ground and leaves everything on the bed, and the beds are now as soft as foam. The Azeem Chaunsa trees came from the nursery two years ago. Some gave fruit last year, and he expects fruit on many more this season. “We are not using any kind of poison. We are not polluting the soil, and we are not playing with human health.”",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/VG7WLbj29wY",
+    videoId: "VG7WLbj29wY",
+    transcriptPdfsLabel: "Read the record (PDF):",
+    transcriptPdfs: [
+      { label: "English", href: "/field-evidence/ke-104-mango-no-fertilizer-no-spray.pdf", lang: "en" },
+    ],
+    relatedKpSlug: "optimizing-mango-pruning-within-a-pqnk-ecosystem",
+    relatedCropSlug: "mango",
+    tags: ["mango", "Azeem Chaunsa", "young trees", "no fertilizer", "no spray", "no-till", "permanent raised beds", "mulch", "mulcher", "Jantar", "cover crop", "labour", "farm expenses", "organic farm", "citrus", "Dhakki dates", "sugarcane", "farmer testimony", "Abdul Basit", "Maxim Farm", "Haroonabad", "Bahawalnagar", "Punjabi", "KP-009", "KE-038"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
