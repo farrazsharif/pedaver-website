@@ -939,4 +939,26 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Photo of the SIPP, the Slit Insertion Precision Planter, mounted behind a tractor: a dark green frame with five clear seed boxes and five planting units, sowing over a thick layer of cut green cover, with tall green plants standing on both sides. Words on the picture read SIPP No-Till Planter, PQNK the Pristine Organic.",
   "kp253-img-03.jpg":
     "Three green PQNK planters side by side on a white background: the tractor-mounted five-row VIPP with clear seed boxes, chain drive and a large rubber wheel; the hand-pushed five-row VIPP, a four-wheeled frame with two push handles and five spring-loaded planting units; and the hand-pushed single-row VIPP, an upright frame on one wheel with one seed box and a lever handle.",
+  "kp53-img-01.jpg":
+    "Painting of an old tree in a misty field, lit by low rays of sun through the haze, its roots spreading through dark soil under a thick layer of straw and leaves, with fine white threads of fungi around the roots.",
+  "kp74-img-01.jpg":
+    "An open hand made of soil, with roots hanging from the wrist, holds a young green plant; behind it are bare ploughed rows on the left and green crop rows on the right.",
+  "kp74-img-02.jpg":
+    "Painting of a tree with bare branches and a wide spread of roots reaching down to one glowing golden seed; the ground on the left is grey and cracked, the ground on the right is green and full of flowers.",
+  "kp74-img-03.jpg":
+    "Permanent raised beds with rows of leafy green crops growing through straw mulch, a tractor with a planter behind, and a cut through the soil showing white roots and fungal threads. Labels read Mycelial Network, Mulch Layer, Living Soil, Permanent Raised Bed.",
+  "kp84-img-01.jpg":
+    "Drawing of a green wheat plant with the sun rising behind it, and below the ground a wide net of golden roots and blue fungal threads in dark living soil.",
+  "kp123-img-01.jpg":
+    "Photo of raised beds covered with freshly cut green Jantar, with tall uncut Jantar standing on both sides.",
+  "kp129-img-01.jpg":
+    "Drawing of the castor bed under PQNK: two rows of castor plants with red seed heads on a mulched raised bed, a farmer with a tablet on the left and a blue tractor on the right. Labels show a furrow 18 inches wide at the top, 8 inches deep and 8 inches wide at the bottom, 30 inches between the plant rows, and a bed top of 42 inches.",
+  "kp148-img-01.jpg":
+    "Photo of a wide field of leafy green plants in long rows on raised beds covered with straw mulch, with trees on the horizon.",
+  "kp174-img-01.jpg":
+    "Photo of tomato plants tied upright along a line of posts, with green and red tomatoes hanging low over straw mulch.",
+  "kp174-img-02.jpg":
+    "Photo of a tall green wall of large-leaved vines climbing a support beside a mulched path.",
+  "kp174-img-03.jpg":
+    "Photo of climbing gourd vines with lobed leaves and yellow flowers covering a bamboo support beside a mulched path.",
 };

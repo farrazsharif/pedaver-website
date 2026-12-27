@@ -2165,4 +2165,21 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Smallest farm it suits", "Built around a herd and wide pasture", "Any size, from a kitchen garden to broad acres"],
     ["End of the road", "Regeneration that goes on", "The sustained state, a closed loop"],
   ] },
+  "kp123-table-01.png": { headers: ["Priority", "Mulch Type", "When to Use"], rows: [
+    ["1st choice", "Live mulch", "Whenever a living cover crop (e.g. clover, pea) will not compete with the cash crop for sunlight"],
+    ["2nd choice", "Dead / organic mulch", "The adaptable default — texture and depth matched to the crop and planting method (hand-dribbling, no- till, transplanting)"],
+    ["Last resort", "Plastic mulch", "Only as a transitional stopgap when live or dead mulch is genuinely unavailable — favors winter use, not recommended for summer crops"],
+  ] },
+  "kp129-table-01.png": { headers: ["Row × Plant Spacing", "Plants / Acre"], rows: [
+    ["30” × 18 in", "≈ 11,616 (Extra high density)"],
+    ["30” × 24 in", "≈ 8,712 (High density)"],
+  ] },
+  "kp84-img-02.jpg": { title: "Five levels of crop production: Comparative Analysis of Crop Production Methods", headers: ["Sr.", "Methodology", "Application", "Remarks", "Status - stage"], rows: [
+    ["1", "Orthodox", "Resource dependent input application", "Majority of resourceless farmers are sustaining because of low living standards by following ACI Ancient Conventional/Industrial agriculture", "Over 70% farmers in Pakistan are left alone to follow combination of ACI practices"],
+    ["2", "Conventional/ Industrial", "Excessive use of plowing and purchased inorganic inputs", "Resourceful farmers follow it, however, due to excessive use of inputs, cost of production is high and profitability low", "Less than 30% resourceful farmers in Pakistan and all in other countries follow it."],
+    ["3", "Organic/ Industrial", "Excessive use of purchased organic inputs - a new form of industrial agriculture", "Health consciousness motivated farmers to produce crops without inorganic agrochemicals, organic inputs are applied for certified organic produce", "Only few farmers are venturing in Pakistan. However, many farmers converted to organic in Dev. Countries"],
+    ["4", "Optimized", "Inorganic/organic input optimisation", "Technically sounds farmers and crop production companies are optimising crop production to reduce cost of prod", "Professionally advance & PQNK farmers are optimising crop production"],
+    ["5", "Natural/ PQNK", "Crop production from within the functioning ecosystems - no purchased input is applied", "PQNK is Natural process of vegetation which relies on natural process of soil fertility. Process is most productive and profitable while produce is high quality, far better than organic", "Practitioners of PQNK move from stage 4 to 5 by the second crop in rotation"],
+    ["Side labels: levels 1 to 4, \"None of these production process levels is scientifically based\"; level 5, \"Scientific\". Footer: PQNK is the only science-based agricultural production process ever developed.", "", "", "", ""],
+  ] },
 };
