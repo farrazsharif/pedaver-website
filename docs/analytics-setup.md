@@ -130,6 +130,8 @@ How this is enforced, not just intended:
   on the name/email/message inputs in `ContactForm.tsx` and the name/email
   inputs in `NewsletterForm.tsx`, on top of the account-wide "mask by
   default" setting from §2.
+- **Ask PQNK chat masking** (2026-12-28): the whole chat box carries `data-clarity-mask="true"`, so farmers' questions and
+  the answers are never sent to Clarity.
 - **IP anonymization**: `anonymize_ip: true` is set in the GA4 config call
   (`GoogleAnalyticsScripts.tsx`).
 - **Enquiry events measure intent, not delivery.** Both forms build a
@@ -189,7 +191,7 @@ added later, reuse the `pdf_download` shape.
 
 `src/lib/analytics/aiReferrers.ts` checks `document.referrer`'s hostname
 against a small list of known AI-tool domains (ChatGPT, Claude, Perplexity,
-Gemini, Copilot, You.com, Poe) on the first `page_view` of a session. A
+Gemini, Copilot, DeepSeek, Grok, Meta AI, You.com, Poe; since 2026-12-28 no longer www.bing.com, which is ordinary search) on the first `page_view` of a session. A
 match adds `traffic_source_category: "ai_referral"` and `ai_referrer:
 "<tool>"` to that event — filterable in GA4 as a custom dimension/segment
 without hand-building a referrer regex.

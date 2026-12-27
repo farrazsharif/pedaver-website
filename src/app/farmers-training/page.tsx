@@ -62,7 +62,7 @@ export default function FarmersTrainingPage() {
                       className="aspect-video w-full object-cover"
                     />
                     <div className="flex flex-1 flex-col p-5">
-                      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">{s.field ? sessionLabel(s) : `Session ${s.number}`}</p>
+                      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-dark">{s.field ? sessionLabel(s) : `Session ${s.number}`}</p>
                       <h3 className="mt-2 text-lg font-bold leading-snug text-primary-dark group-hover:text-primary">{s.title}</h3>
                       <p className="mt-2 line-clamp-4 text-sm text-ink-soft">{s.summary}</p>
                       <p className="mt-auto pt-4 text-sm font-semibold text-primary">Watch and read the transcript →</p>

@@ -199,7 +199,7 @@ export default function HomePage() {
       {newArrivalGroups.length > 0 && (
         <Section id="new-arrivals" className="!py-8">
           <div className="mx-auto max-w-4xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">New on Pedaver</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">New on Pedaver</p>
             <div className="mt-4 space-y-6">
               {newArrivalGroups.map((group) => (
                 <div key={group.key}>
@@ -247,7 +247,7 @@ export default function HomePage() {
                   </svg>
                   <span>
                     <span className="block text-base font-bold leading-snug">Videos: Lectures & Testimonials</span>
-                    <span className="block text-sm text-cream/85">Knowledge videos, machines and farmer stories</span>
+                    <span className="block text-sm text-cream">Knowledge videos, machines and farmer stories</span>
                   </span>
                 </span>
                 <span className="flex-none text-lg font-bold" aria-hidden="true">→</span>
@@ -262,7 +262,7 @@ export default function HomePage() {
                   </svg>
                   <span>
                     <span className="block text-base font-bold leading-snug">Video Library (Urdu)</span>
-                    <span className="block text-sm text-cream/85">Lectures and field guidance by topic</span>
+                    <span className="block text-sm text-cream">Lectures and field guidance by topic</span>
                   </span>
                 </span>
                 <span className="flex-none text-lg font-bold" aria-hidden="true">→</span>
@@ -280,7 +280,7 @@ export default function HomePage() {
                   </svg>
                   <span>
                     <span className="block text-base font-bold leading-snug">PQNK Farmers Training</span>
-                    <span className="block text-sm text-cream/85">
+                    <span className="block text-sm text-cream">
                       Asif Sharif&apos;s training sessions in the language of the field, with English transcripts
                     </span>
                   </span>
@@ -301,7 +301,7 @@ export default function HomePage() {
                   </svg>
                   <span>
                     <span className="block text-base font-bold leading-snug">Crop Prices: Today&apos;s Mandi Rates</span>
-                    <span className="block text-sm text-cream/85">
+                    <span className="block text-sm text-cream">
                       Wholesale and retail rates in Punjab markets, price trends and the year&apos;s top 10, in English and Urdu
                     </span>
                   </span>
@@ -321,7 +321,7 @@ export default function HomePage() {
                   </svg>
                   <span>
                     <span className="block text-base font-bold leading-snug">Crop Yield Calculator</span>
-                    <span className="block text-sm text-cream/85">
+                    <span className="block text-sm text-cream">
                       Count across the bed and estimate your yield per acre and for the whole field, for any crop
                     </span>
                   </span>
@@ -337,7 +337,7 @@ export default function HomePage() {
       {storyVideo && (
         <Section id="watch-the-story">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.story.eyebrow}</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.story.eyebrow}</p>
             <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.story.title}</h2>
             <p className="mt-4 text-lg text-ink-soft">{h.story.body}</p>
           </div>
@@ -358,7 +358,7 @@ export default function HomePage() {
           past eight other sections. */}
       <Section id="knowledge-pathways" muted>
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.pathways.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.pathways.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.pathways.title}</h2>
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -368,7 +368,7 @@ export default function HomePage() {
               href={card.href}
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
-              <span className="text-sm font-semibold uppercase tracking-wide text-accent">{card.audience}</span>
+              <span className="text-sm font-semibold uppercase tracking-wide text-accent-dark">{card.audience}</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">{card.label}</h3>
               <p className="mt-2 flex-1 text-base leading-relaxed text-ink-soft">
                 {card.body.replace("{count}", String(papers.length))}
@@ -390,7 +390,7 @@ export default function HomePage() {
       {/* 3. WHY PQNK WAS NECESSARY */}
       <Section id="why-necessary">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.whyNecessary.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.whyNecessary.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark sm:text-4xl">{h.whyNecessary.title}</h2>
           <p className="mt-4 text-lg text-ink-soft">{h.whyNecessary.intro}</p>
         </div>
@@ -444,7 +444,7 @@ export default function HomePage() {
       {/* 5. THE PQNK JOURNEY */}
       <Section id="pqnk-journey" muted>
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.journey.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.journey.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.journey.title}</h2>
         </div>
         <div className="mt-12 grid gap-6 lg:grid-cols-4">
@@ -454,7 +454,7 @@ export default function HomePage() {
                 <div className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-primary text-sm font-bold text-cream">
                   {i + 1}
                 </div>
-                <p className="text-sm font-semibold uppercase tracking-wide text-accent">{stage.label}</p>
+                <p className="text-sm font-semibold uppercase tracking-wide text-accent-dark">{stage.label}</p>
               </div>
               <h3 className="mt-4 text-lg font-bold text-primary-dark">{stage.title}</h3>
               <p className="mt-2 text-base leading-relaxed text-ink-soft">{stage.body}</p>
@@ -481,7 +481,7 @@ export default function HomePage() {
       {/* 6. WHAT PQNK CHANGES */}
       <Section id="what-changes">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.changes.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.changes.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.changes.title}</h2>
         </div>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
@@ -511,7 +511,7 @@ export default function HomePage() {
       {/* 7. FIELD EVIDENCE */}
       <Section id="field-evidence" muted>
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.evidence.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.evidence.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.evidence.title}</h2>
           <p className="mt-4 text-lg text-ink-soft">{h.evidence.subtitle}</p>
         </div>
@@ -526,7 +526,7 @@ export default function HomePage() {
             <p className="mt-2 text-base leading-relaxed text-ink-soft">{h.evidence.quantifiedLabel}</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-8">
-            <span className="inline-block rounded-full bg-accent/15 px-3 py-1 text-sm font-semibold uppercase tracking-wide text-accent">
+            <span className="inline-block rounded-full bg-accent/15 px-3 py-1 text-sm font-semibold uppercase tracking-wide text-accent-dark">
               {h.evidence.testimonyType}
             </span>
             <blockquote className="mt-4 text-lg font-medium leading-snug text-primary-dark">
@@ -581,7 +581,7 @@ export default function HomePage() {
             <div className="mb-4 flex items-center justify-between">
               <h3 className="flex items-center gap-3 text-base font-semibold uppercase tracking-wide text-ink-soft">
                 {h.evidence.farmerVoicesTitle}
-                <span className="rounded-full bg-accent/15 px-2.5 py-0.5 text-sm font-semibold text-accent">
+                <span className="rounded-full bg-accent/15 px-2.5 py-0.5 text-sm font-semibold text-accent-dark">
                   {h.evidence.farmerVoicesType}
                 </span>
               </h3>
@@ -616,7 +616,7 @@ export default function HomePage() {
       {/* 8. ONE PQNK SYSTEM, EVERY CROP */}
       <Section id="every-crop">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">{h.everyCrop.eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">{h.everyCrop.eyebrow}</p>
           <h2 className="mt-3 text-3xl font-bold text-primary-dark">{h.everyCrop.title}</h2>
           <p className="mt-4 text-lg text-ink-soft">{h.everyCrop.body}</p>
         </div>
@@ -670,7 +670,7 @@ export default function HomePage() {
             <TrackedExternalChannelLink
               href="https://wa.me/923250064442"
               label="WhatsApp: PQNK Learning Groups"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-accent px-8 py-3 text-sm font-semibold text-ink transition hover:bg-accent-light"
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-accent px-8 py-3 text-sm font-semibold text-cream transition hover:bg-accent-light hover:text-ink"
             >
               {h.stayConnected.whatsappButton}
             </TrackedExternalChannelLink>

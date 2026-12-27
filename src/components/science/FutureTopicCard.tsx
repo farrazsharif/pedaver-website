@@ -14,7 +14,7 @@ export default function FutureTopicCard({
 }) {
   return (
     <div className="rounded-2xl border border-border bg-card p-6">
-      <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft/70">Science page coming soon</p>
+      <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Science page coming soon</p>
       <h3 className="mt-2 text-lg font-bold text-primary-dark">{name}</h3>
       {tagline && <p className="mt-1 text-sm font-medium italic text-ink-soft">{tagline}</p>}
       <p className="mt-3 text-sm leading-relaxed text-ink-soft">{summary}</p>

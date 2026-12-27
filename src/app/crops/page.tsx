@@ -77,10 +77,10 @@ export default function CropsPage() {
                 />
               </div>
               <div className="p-6">
-                <span className="text-xs font-semibold uppercase tracking-wide text-accent">{crop.category}</span>
+                <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">{crop.category}</span>
                 <h3 className="mt-1 text-xl font-bold text-primary-dark group-hover:text-primary">{crop.name}</h3>
                 <p className="mt-2 text-sm text-ink-soft">{crop.blurb}</p>
-                <span className="mt-4 inline-block text-sm font-semibold text-accent">{dict.crops.viewGuide} →</span>
+                <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">{dict.crops.viewGuide} →</span>
               </div>
             </Link>
           ))}
@@ -96,7 +96,7 @@ export default function CropsPage() {
               href={`/crops/${crop.slug}`}
               className="rounded-xl border border-border bg-cream p-5 transition hover:border-primary/40 hover:shadow-sm"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">{crop.category}</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">{crop.category}</span>
               <h3 className="mt-1 font-bold text-primary-dark">{crop.name}</h3>
               <p className="mt-1 text-sm text-ink-soft">{crop.blurb}</p>
             </Link>

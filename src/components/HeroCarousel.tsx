@@ -37,7 +37,7 @@ export default function HeroCarousel() {
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight sm:text-5xl">{slide.title}</h1>
             <Link
               href={slide.href}
-              className="mt-6 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink shadow transition hover:bg-accent-light"
+              className="mt-6 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-cream shadow transition hover:bg-accent-light hover:text-ink"
             >
               {slide.cta}
             </Link>

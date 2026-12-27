@@ -72,7 +72,7 @@ export default async function TrainingSessionPage({ params }: { params: Promise<
           <Link href="/farmers-training" className="no-print text-sm font-semibold text-primary hover:underline">
             ← All training sessions
           </Link>
-          <p className="mt-4 text-sm font-semibold uppercase tracking-[0.2em] text-accent">PQNK {sessionLabel(session)}</p>
+          <p className="mt-4 text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">PQNK {sessionLabel(session)}</p>
           <h1 className="mt-2 text-3xl font-extrabold text-primary-dark sm:text-4xl">{session.title}</h1>
           <p className="mt-4 text-lg text-ink-soft">{session.summary}</p>
           <p className="mt-3 text-sm text-ink-soft">
@@ -106,7 +106,7 @@ export default async function TrainingSessionPage({ params }: { params: Promise<
               Watch on YouTube ({session.channelName})
             </a>
             <div className="rounded-xl border border-border bg-card p-5">
-              <h2 className="text-sm font-bold uppercase tracking-wide text-accent">In this session</h2>
+              <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">In this session</h2>
               <ol className="mt-3 flex flex-col gap-2 text-sm">
                 {session.sections.map((s) => (
                   <li key={s.time} className="flex gap-2">
@@ -118,7 +118,7 @@ export default async function TrainingSessionPage({ params }: { params: Promise<
             </div>
             {session.related.length > 0 && (
               <div className="rounded-xl border border-border bg-card p-5">
-                <h2 className="text-sm font-bold uppercase tracking-wide text-accent">Related on pedaver.com</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">Related on pedaver.com</h2>
                 <ul className="mt-3 flex flex-col gap-2 text-sm">
                   {session.related.map((r) => (
                     <li key={r.href}>

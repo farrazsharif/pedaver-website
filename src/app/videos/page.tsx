@@ -140,7 +140,7 @@ export default function VideosPage() {
                   href={fe.sourceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-2 inline-block text-xs font-semibold text-accent hover:text-accent-light"
+                  className="mt-2 inline-block text-xs font-semibold text-accent-dark hover:text-accent-light"
                 >
                   Watch Video →
                 </a>

@@ -66,7 +66,7 @@ export default function PapersPage() {
             {sortedPapers.map((paper) => (
               <li key={paper.slug} className="mb-2 break-inside-avoid text-sm leading-snug">
                 <Link href={`/papers/${paper.slug}`} className="text-ink-soft hover:text-accent">
-                  <span className="text-ink-soft/60">{formatKpNumber(paper.kpNumber)}</span> · {paper.title}
+                  <span className="text-ink-soft">{formatKpNumber(paper.kpNumber)}</span> · {paper.title}
                 </Link>
               </li>
             ))}

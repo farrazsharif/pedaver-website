@@ -69,7 +69,7 @@ export default function SciencePage() {
       {/* HERO */}
       <section className="border-b border-border bg-primary-light/10">
         <div className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6 sm:py-20">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent">{hero.eyebrow}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">{hero.eyebrow}</p>
           <h1 className="mt-3 text-3xl font-extrabold text-primary-dark sm:text-4xl">{hero.title}</h1>
           <PageReadAloud />
           <div className="mx-auto mt-6 flex max-w-2xl flex-col gap-4 text-start text-lg leading-relaxed text-ink-soft sm:text-center">
@@ -204,11 +204,11 @@ export default function SciencePage() {
                   href={c.futureRoute}
                   className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
                 >
-                  <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+                  <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
                   <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">{c.name}</h3>
                   <p className="mt-1 text-sm font-medium italic text-ink-soft">{c.exploreTitle}</p>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-soft">{c.exploreSummary}</p>
-                  <span className="mt-4 inline-block text-sm font-semibold text-accent">{cta}</span>
+                  <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">{cta}</span>
                 </Link>
               ) : (
                 <FutureTopicCard key={c.slug} name={c.name} tagline={c.exploreTitle} summary={c.exploreSummary} />
@@ -238,11 +238,11 @@ export default function SciencePage() {
                   href={t.futureRoute}
                   className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
                 >
-                  <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+                  <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
                   <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">{t.name}</h3>
                   <p className="mt-1 text-sm font-medium italic text-ink-soft">{t.tagline}</p>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-soft">{t.summary}</p>
-                  <span className="mt-4 inline-block text-sm font-semibold text-accent">{cta}</span>
+                  <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">{cta}</span>
                 </Link>
               ) : (
                 <FutureTopicCard key={t.slug} name={t.name} tagline={t.tagline} summary={t.summary} />
@@ -255,7 +255,7 @@ export default function SciencePage() {
       {/* RESTORING A DEGRADED FIELD — TRANSITION */}
       <Section>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">{transition.name}</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">{transition.name}</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{transition.title}</h2>
           <p className="mt-4 leading-relaxed text-ink-soft">{transition.intro}</p>
 
@@ -290,7 +290,7 @@ export default function SciencePage() {
       {/* ENGINEERING THE SCIENCE — PRODUCTION ARCHITECTURE */}
       <Section muted>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">{productionArchitecture.name}</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">{productionArchitecture.name}</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{productionArchitecture.title}</h2>
           <p className="mt-4 leading-relaxed text-ink-soft">{productionArchitecture.intro}</p>
           <p className="mt-3 leading-relaxed text-ink-soft">{productionArchitecture.body}</p>
@@ -327,11 +327,11 @@ export default function SciencePage() {
                   href={t.futureRoute}
                   className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
                 >
-                  <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+                  <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
                   <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">{t.name}</h3>
                   <p className="mt-1 text-sm font-medium italic text-ink-soft">{t.tagline}</p>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-soft">{t.summary}</p>
-                  <span className="mt-4 inline-block text-sm font-semibold text-accent">{cta}</span>
+                  <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">{cta}</span>
                 </Link>
               ) : (
                 <FutureTopicCard key={t.slug} name={t.name} tagline={t.tagline} summary={t.summary} />
@@ -351,7 +351,7 @@ export default function SciencePage() {
               <p className="mt-1 text-sm text-ink-soft">{scienceAndEvidence.mechanismLabel}</p>
             </div>
             <div className="rounded-xl border border-border bg-card p-5">
-              <p className="text-xs font-bold uppercase tracking-wide text-accent">Evidence</p>
+              <p className="text-xs font-bold uppercase tracking-wide text-accent-dark">Evidence</p>
               <p className="mt-1 text-sm text-ink-soft">{scienceAndEvidence.evidenceLabel}</p>
             </div>
           </div>

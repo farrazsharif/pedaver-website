@@ -47,7 +47,7 @@ export default function RelatedKnowledgeModule({ domainSlug }: { domainSlug: str
       <div className="mx-auto max-w-5xl">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Related Knowledge</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">Related Knowledge</p>
             <h2 className="mt-1 text-2xl font-bold text-primary-dark sm:text-3xl">Related Knowledge Papers</h2>
           </div>
           <Link

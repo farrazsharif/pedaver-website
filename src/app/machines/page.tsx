@@ -116,7 +116,7 @@ export default function MachinesPage() {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/papers/the-evolution-of-seed-placement"
-              className="inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink shadow transition hover:bg-accent-light"
+              className="inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-cream shadow transition hover:bg-accent-light hover:text-ink"
             >
               {dict.machines.paperButton}
             </Link>

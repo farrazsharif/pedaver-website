@@ -34,7 +34,7 @@ export default function ProductionLoop({ steps, closingLabel }: { steps: string[
           </marker>
         </defs>
       </svg>
-      <p className="text-center text-xs font-semibold uppercase tracking-wide text-accent">loops back to the start</p>
+      <p className="text-center text-xs font-semibold uppercase tracking-wide text-accent-dark">loops back to the start</p>
     </div>
   );
 }

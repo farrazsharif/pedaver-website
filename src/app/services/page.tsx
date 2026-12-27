@@ -84,7 +84,7 @@ export default function ServicesPage() {
                 <TrackedExternalChannelLink
                   href={channel.href}
                   label={channel.label}
-                  className="text-sm font-semibold text-accent hover:text-accent-light"
+                  className="text-sm font-semibold text-accent-dark hover:text-accent-light"
                 >
                   {channel.label} →
                 </TrackedExternalChannelLink>
@@ -149,7 +149,7 @@ export default function ServicesPage() {
             </p>
             <Link
               href="/contact"
-              className="mt-5 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink shadow transition hover:bg-accent-light"
+              className="mt-5 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-cream shadow transition hover:bg-accent-light hover:text-ink"
             >
               Discuss a Partnership
             </Link>
@@ -217,7 +217,7 @@ export default function ServicesPage() {
             <p className="mx-auto mt-2 max-w-xl text-ink-soft">{dict.services.ctaBody}</p>
             <Link
               href="/contact"
-              className="mt-5 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink shadow transition hover:bg-accent-light"
+              className="mt-5 inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-cream shadow transition hover:bg-accent-light hover:text-ink"
             >
               {dict.services.ctaButton}
             </Link>

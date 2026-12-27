@@ -42,8 +42,9 @@ export default function ContactForm({
       <h2 className="text-xl font-bold text-primary-dark">{dict.formTitle}</h2>
       <p className="text-sm text-ink-soft">{dict.formNote}</p>
       <div>
-        <label className="mb-1 block text-sm font-medium text-ink">{dict.nameLabel}</label>
+        <label htmlFor="contact-name" className="mb-1 block text-sm font-medium text-ink">{dict.nameLabel}</label>
         <input
+          id="contact-name"
           type="text"
           required
           value={name}
@@ -53,8 +54,9 @@ export default function ContactForm({
         />
       </div>
       <div>
-        <label className="mb-1 block text-sm font-medium text-ink">{dict.emailFieldLabel}</label>
+        <label htmlFor="contact-email" className="mb-1 block text-sm font-medium text-ink">{dict.emailFieldLabel}</label>
         <input
+          id="contact-email"
           type="email"
           required
           value={email}
@@ -64,8 +66,9 @@ export default function ContactForm({
         />
       </div>
       <div>
-        <label className="mb-1 block text-sm font-medium text-ink">{dict.messageLabel}</label>
+        <label htmlFor="contact-message" className="mb-1 block text-sm font-medium text-ink">{dict.messageLabel}</label>
         <textarea
+          id="contact-message"
           required
           rows={5}
           value={message}

@@ -73,7 +73,7 @@ export default async function MachineDetailPage({
           <Link href="/machines" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← All PQNK Machines
           </Link>
-          <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+          <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-accent-dark">
             {CATEGORY_LABEL[machine.category]}
           </p>
           <h1 className="mt-2 text-4xl font-extrabold text-primary-dark">{machine.title}</h1>
@@ -190,7 +190,7 @@ export default async function MachineDetailPage({
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={model.image} alt={model.imageAlt} className="mx-auto h-44 w-full object-contain" loading="lazy" />
                     <h3 className="mt-3 text-lg font-bold text-primary-dark">{model.name}</h3>
-                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-accent">{model.tag}</p>
+                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-accent-dark">{model.tag}</p>
                     <p className="mt-2 text-sm text-ink-soft">
                       <span className="font-semibold text-primary-dark">For: </span>
                       {model.forWho}

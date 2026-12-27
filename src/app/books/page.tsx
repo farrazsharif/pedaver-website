@@ -42,7 +42,7 @@ export default function BooksPage() {
                 >
                   <BookCoverImage book={book} className="w-32 sm:w-36" />
                   <div className="min-w-0 text-center sm:text-left">
-                    <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent">
+                    <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent-dark">
                       {book.status === "complete" ? dict.books.statusComplete : dict.books.statusInProgress}
                     </span>
                     <h2 className="mt-3 text-2xl font-bold text-primary-dark group-hover:text-primary">

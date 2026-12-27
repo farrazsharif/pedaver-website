@@ -82,7 +82,7 @@ export default function ScienceWaterPage() {
           <Link href="/science" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← PQNK Science
           </Link>
-          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent">{hero.eyebrow}</p>
+          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">{hero.eyebrow}</p>
           <h1 className="mt-3 text-3xl font-extrabold text-primary-dark sm:text-4xl">{hero.title}</h1>
           <PageReadAloud />
           <div className="mx-auto mt-6 flex max-w-2xl flex-col gap-4 text-start text-lg leading-relaxed text-ink-soft">
@@ -118,7 +118,7 @@ export default function ScienceWaterPage() {
           </div>
 
           <div className="mt-10 rounded-xl border border-border bg-card p-6 text-center">
-            <p className="text-sm font-bold uppercase tracking-wide text-accent">{waterCycle.branch.title}</p>
+            <p className="text-sm font-bold uppercase tracking-wide text-accent-dark">{waterCycle.branch.title}</p>
             <div className="mt-4">
               <FlowSequence steps={waterCycle.branch.steps} />
             </div>
@@ -218,7 +218,7 @@ export default function ScienceWaterPage() {
           <p className="mt-4 text-center leading-relaxed text-ink-soft">{evapVsTranspiration.intro}</p>
 
           <div className="mt-8">
-            <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft/70">
+            <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft">
               {evapVsTranspiration.unproductive.label}
             </p>
             <div className="mt-3">
@@ -227,7 +227,7 @@ export default function ScienceWaterPage() {
           </div>
 
           <div className="mt-8">
-            <p className="text-center text-sm font-bold uppercase tracking-wide text-accent">
+            <p className="text-center text-sm font-bold uppercase tracking-wide text-accent-dark">
               {evapVsTranspiration.productive.label}
             </p>
             <div className="mt-3">
@@ -300,7 +300,7 @@ export default function ScienceWaterPage() {
           <h2 className="text-2xl font-bold text-primary-dark sm:text-3xl">{irrigationSupplementary.title}</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             <div className="rounded-xl border border-border bg-card p-5">
-              <p className="text-xs font-bold uppercase tracking-wide text-ink-soft/70">{irrigationSupplementary.conventional.label}</p>
+              <p className="text-xs font-bold uppercase tracking-wide text-ink-soft">{irrigationSupplementary.conventional.label}</p>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{irrigationSupplementary.conventional.body}</p>
             </div>
             <div className="rounded-xl border border-accent/30 bg-accent/5 p-5">
@@ -351,7 +351,7 @@ export default function ScienceWaterPage() {
 
           <div className="mt-8 grid gap-6 sm:grid-cols-2">
             <div>
-              <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft/70">
+              <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft">
                 {rainfallEffectiveness.degraded.label}
               </p>
               <div className="mt-3">
@@ -359,7 +359,7 @@ export default function ScienceWaterPage() {
               </div>
             </div>
             <div>
-              <p className="text-center text-sm font-bold uppercase tracking-wide text-accent">
+              <p className="text-center text-sm font-bold uppercase tracking-wide text-accent-dark">
                 {rainfallEffectiveness.functioning.label}
               </p>
               <div className="mt-3">
@@ -528,7 +528,7 @@ export default function ScienceWaterPage() {
       <Section>
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center text-2xl font-bold text-primary-dark sm:text-3xl">Continue the Science</h2>
-          <p className="mx-auto mt-2 max-w-xl text-center text-sm font-semibold uppercase tracking-wide text-ink-soft/70">
+          <p className="mx-auto mt-2 max-w-xl text-center text-sm font-semibold uppercase tracking-wide text-ink-soft">
             {continueScience.closingLine}
           </p>
 
@@ -537,20 +537,20 @@ export default function ScienceWaterPage() {
               href="/science/soil"
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Soil</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">The Living Production System</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link
               href="/science/plants"
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Plants</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">The Biological Production Engine</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <div className="flex flex-col rounded-2xl border-2 border-primary bg-primary/5 p-6">
@@ -569,10 +569,10 @@ export default function ScienceWaterPage() {
               href="/science/transition"
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md sm:col-span-2"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Transition</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">From Degraded Soil to a Sustained Closed Loop</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
           </div>
 

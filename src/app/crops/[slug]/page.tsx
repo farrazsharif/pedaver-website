@@ -129,7 +129,7 @@ export default async function CropDetailPage({
           >
             ← {dict.crops.backToAll}
           </Link>
-          <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-accent">{crop.category}</p>
+          <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-accent-dark">{crop.category}</p>
           <h1 className="mt-1 text-4xl font-extrabold text-primary-dark">{crop.name}</h1>
           <PageReadAloud align="start" />
           <p className="mt-4 max-w-2xl text-lg text-ink-soft">{crop.blurb}</p>
@@ -177,7 +177,7 @@ export default async function CropDetailPage({
                 )}
                 {crop.results && (
                   <div className="rounded-xl border border-border bg-card p-5">
-                    <h2 className="text-sm font-bold uppercase tracking-wide text-accent">
+                    <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">
                       {crop.resultsLocation
                         ? `${dict.crops.documentedResultLabel}: ${crop.resultsLocation}`
                         : dict.cropDetail.resultsTitle}

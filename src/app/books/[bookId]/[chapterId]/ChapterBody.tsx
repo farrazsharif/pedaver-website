@@ -25,7 +25,7 @@ const COLOR = {
   ink: "#1C1C1C",
   quoteGray: "#3D3D3D",
   terracotta: "#6B4226",
-  transitionGray: "#888888",
+  transitionGray: "#666666",
   qaHeaderGreen: "#1B4A2B",
   qaTint: "#E8F5E9",
 } as const;
@@ -193,7 +193,7 @@ export default function ChapterBody({
             // The author's closing signature, styled as in the author's draft: left-aligned, letter-spaced mark.
             return (
               <div key={i} className="mt-8" style={{ fontFamily: "Georgia, serif" }}>
-                <p className="text-lg leading-none" style={{ color: "#52B788" }} aria-hidden="true">
+                <p className="text-lg leading-none" style={{ color: "#237048" }} aria-hidden="true">
                   ⁂
                 </p>
                 <p className="mt-2 text-3xl font-bold tracking-[0.35em]" style={{ color: COLOR.deepGreen }}>

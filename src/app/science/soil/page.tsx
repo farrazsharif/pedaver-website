@@ -82,7 +82,7 @@ function VerticalChain({ steps, closingLabel }: { steps: string[]; closingLabel?
           <div className="w-full max-w-md rounded-lg border-2 border-accent bg-accent/10 px-5 py-3 text-center text-sm font-bold text-primary-dark">
             {closingLabel}
           </div>
-          <p className="mt-2 text-center text-xs font-semibold uppercase tracking-wide text-accent">
+          <p className="mt-2 text-center text-xs font-semibold uppercase tracking-wide text-accent-dark">
             completes the cycle
           </p>
         </>
@@ -102,7 +102,7 @@ export default function ScienceSoilPage() {
           <Link href="/science" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← PQNK Science
           </Link>
-          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent">{hero.eyebrow}</p>
+          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">{hero.eyebrow}</p>
           <h1 className="mt-3 text-3xl font-extrabold text-primary-dark sm:text-4xl">{hero.title}</h1>
           <PageReadAloud />
           <div className="mx-auto mt-6 flex max-w-2xl flex-col gap-4 text-start text-lg leading-relaxed text-ink-soft">
@@ -187,7 +187,7 @@ export default function ScienceSoilPage() {
           <p className="mt-4 leading-relaxed text-ink-soft">{waterAir.intro}</p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2">
             <div className="rounded-xl border border-border bg-card p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-accent">{waterAir.gradient.title}</p>
+              <p className="text-sm font-bold uppercase tracking-wide text-accent-dark">{waterAir.gradient.title}</p>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{waterAir.gradient.body}</p>
             </div>
             <div className="rounded-xl border border-accent/30 bg-accent/5 p-5">
@@ -467,7 +467,7 @@ export default function ScienceSoilPage() {
             ))}
           </div>
 
-          <p className="mt-6 text-center text-sm font-bold uppercase tracking-wide text-accent">{biologicalCover.label}</p>
+          <p className="mt-6 text-center text-sm font-bold uppercase tracking-wide text-accent-dark">{biologicalCover.label}</p>
           <p className="mt-2 text-center text-ink-soft">{biologicalCover.concept}</p>
           <p className="mt-6 rounded-xl border border-border bg-card p-5 leading-relaxed text-ink-soft">
             {biologicalCover.caveat}
@@ -549,7 +549,7 @@ export default function ScienceSoilPage() {
             {notReplacement.substitutions.map((s) => (
               <div key={s.weak} className="flex items-center gap-3 text-sm">
                 <span className="flex-1 rounded-lg border border-border bg-card px-3 py-2 text-ink-soft">{s.weak}</span>
-                <span aria-hidden="true" className="text-ink-soft/50">→</span>
+                <span aria-hidden="true" className="text-ink-soft">→</span>
                 <span className="flex-1 rounded-lg border border-accent/30 bg-accent/5 px-3 py-2 text-ink-soft">{s.substitute}</span>
               </div>
             ))}
@@ -655,12 +655,12 @@ export default function ScienceSoilPage() {
               href="/science/transition"
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Transition</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">
                 From Degraded Soil to a Sustained Closed Loop
               </p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
           </div>
           <div className="mt-8 text-center">

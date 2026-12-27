@@ -107,7 +107,7 @@ export default async function PaperDetailPage({
           <Link href="/papers" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← {dict.papers.backToAll}
           </Link>
-          <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-accent">
+          <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-accent-dark">
             {formatKpNumber(paper.kpNumber)} · {paper.category}
           </p>
           <h1 className="mt-2 text-4xl font-extrabold text-primary-dark">{paper.title}</h1>
@@ -254,7 +254,7 @@ export default async function PaperDetailPage({
 
             {meta && (
               <div className="rounded-xl border border-border bg-card p-5">
-                <h2 className="text-sm font-bold uppercase tracking-wide text-accent">About This Paper</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">About This Paper</h2>
                 <dl className="mt-3 flex flex-col gap-3 text-sm">
                   {meta.crops.length > 0 && (
                     <div>
@@ -288,7 +288,7 @@ export default async function PaperDetailPage({
 
             {meta && meta.scienceLinks.length > 0 && (
               <div className="rounded-xl border border-border bg-card p-5">
-                <h2 className="text-sm font-bold uppercase tracking-wide text-accent">Related PQNK Science</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">Related PQNK Science</h2>
                 <ul className="mt-3 flex flex-col gap-2">
                   {meta.scienceLinks.map((link) => (
                     <li key={link.page}>
@@ -310,7 +310,7 @@ export default async function PaperDetailPage({
 
             {paper.keyTakeaways.length > 0 && (
               <div className="rounded-xl border border-border bg-card p-5">
-                <h2 className="text-sm font-bold uppercase tracking-wide text-accent">{dict.papers.keyTakeawaysTitle}</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">{dict.papers.keyTakeawaysTitle}</h2>
                 <ul className="mt-3 flex flex-col gap-2">
                   {paper.keyTakeaways.map((point, i) => (
                     <li key={i} className="flex gap-2 text-sm text-ink-soft">
@@ -324,7 +324,7 @@ export default async function PaperDetailPage({
 
             {relatedCrops.length > 0 && (
               <div className="rounded-xl border border-border bg-card p-5">
-                <h2 className="text-sm font-bold uppercase tracking-wide text-accent">Related Crops</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">Related Crops</h2>
                 <ul className="mt-3 flex flex-col gap-2">
                   {relatedCrops.map((crop) => (
                     <li key={crop.slug}>

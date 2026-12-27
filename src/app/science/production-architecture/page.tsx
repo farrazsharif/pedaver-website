@@ -105,7 +105,7 @@ export default function ScienceProductionArchitecturePage() {
           <Link href="/science" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← PQNK Science
           </Link>
-          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent">{hero.eyebrow}</p>
+          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">{hero.eyebrow}</p>
           <h1 className="mt-3 text-3xl font-extrabold text-primary-dark sm:text-4xl">{hero.title}</h1>
           <PageReadAloud />
           <p className="mt-2 text-lg font-medium italic text-ink-soft">{hero.subtitle}</p>
@@ -195,13 +195,13 @@ export default function ScienceProductionArchitecturePage() {
           <h2 className="text-center text-2xl font-bold text-primary-dark sm:text-3xl">{correctOnceProtect.title}</h2>
           <div className="mt-8 grid gap-8 sm:grid-cols-2">
             <div>
-              <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft/70">{correctOnceProtect.conventional.label}</p>
+              <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-soft">{correctOnceProtect.conventional.label}</p>
               <div className="mt-4">
                 <VerticalChain steps={correctOnceProtect.conventional.chain} />
               </div>
             </div>
             <div>
-              <p className="text-center text-sm font-bold uppercase tracking-wide text-accent">{correctOnceProtect.pqnk.label}</p>
+              <p className="text-center text-sm font-bold uppercase tracking-wide text-accent-dark">{correctOnceProtect.pqnk.label}</p>
               <div className="mt-4">
                 <VerticalChain steps={correctOnceProtect.pqnk.chain} />
               </div>
@@ -224,7 +224,7 @@ export default function ScienceProductionArchitecturePage() {
           <div className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-4">
             {bedGeometry.dims.map((d) => (
               <div key={d.label} className="rounded-lg border border-border bg-card p-3 text-center">
-                <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft/70">{d.label}</p>
+                <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">{d.label}</p>
                 <p className="mt-1 text-sm font-bold text-primary-dark">{d.value}</p>
               </div>
             ))}
@@ -512,7 +512,7 @@ export default function ScienceProductionArchitecturePage() {
           <div className="mt-8 flex flex-col gap-2">
             {conversionSequence.map((s, i) => (
               <div key={s.step} className="rounded-xl border border-border bg-card p-4">
-                <p className="text-xs font-bold text-accent">STEP {i + 1}</p>
+                <p className="text-xs font-bold text-accent-dark">STEP {i + 1}</p>
                 <p className="mt-1 font-bold text-primary-dark">{s.step}</p>
                 <p className="mt-1 text-sm text-ink-soft">{s.body}</p>
               </div>
@@ -686,14 +686,14 @@ export default function ScienceProductionArchitecturePage() {
             <VerticalChain steps={integratedSystemChain} />
           </div>
 
-          <p className="mx-auto mt-10 max-w-xl text-center text-sm font-semibold uppercase tracking-wide text-ink-soft/70">
+          <p className="mx-auto mt-10 max-w-xl text-center text-sm font-semibold uppercase tracking-wide text-ink-soft">
             Surrounding Functional Relationships
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
             {surroundingRelationships.map((r, i) => (
               <span key={r} className="flex items-center gap-2">
                 <span className="rounded-full border border-accent/30 bg-accent/5 px-3 py-1.5 text-sm font-medium text-primary-dark">{r}</span>
-                {i < surroundingRelationships.length - 1 && <span aria-hidden="true" className="text-ink-soft/50">↔</span>}
+                {i < surroundingRelationships.length - 1 && <span aria-hidden="true" className="text-ink-soft">↔</span>}
               </span>
             ))}
           </div>
@@ -747,59 +747,59 @@ export default function ScienceProductionArchitecturePage() {
           <h2 className="text-center text-2xl font-bold text-primary-dark sm:text-3xl">Continue the Science</h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             <Link href="/science/soil" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Soil</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">The Living Production System</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/plants" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Plants</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">The Biological Production Engine</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/water" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Water</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">Restoring the Natural Water Cycle</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/biodiversity" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Biodiversity</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">The Stability Engine of the Living Production System</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/nutrition" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Nutrition</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">From Mineral Presence to Biological Availability</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/crop-protection" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Crop Protection</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">Biological Regulation Instead of Routine Suppression</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/climate" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Climate</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">Restoring the Climate Function of Living Land</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <Link href="/science/food-quality" className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Food Quality</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">From Living Soil to the Food We Eat</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
 
             <div className="flex flex-col rounded-2xl border-2 border-primary bg-primary/5 p-6">
@@ -812,10 +812,10 @@ export default function ScienceProductionArchitecturePage() {
               href="/science/transition"
               className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
-              <span className="text-xs font-semibold uppercase tracking-wide text-accent">Read now</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-accent-dark">Read now</span>
               <h3 className="mt-2 text-lg font-bold text-primary-dark group-hover:text-primary">Transition</h3>
               <p className="mt-1 text-sm font-medium italic text-ink-soft">From Degraded Soil to a Sustained Closed Loop</p>
-              <span className="mt-4 inline-block text-sm font-semibold text-accent">Read the Science →</span>
+              <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">Read the Science →</span>
             </Link>
           </div>
 

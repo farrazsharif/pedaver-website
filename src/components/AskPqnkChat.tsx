@@ -138,7 +138,7 @@ export default function AskPqnkChat({ labels }: { labels: Labels }) {
   }
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+    <div data-clarity-mask="true" className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
       <div className="flex items-center justify-between bg-primary-dark px-4 py-3 text-cream">
         <span className="font-semibold">Ask PQNK</span>
         {messages.length > 0 && (

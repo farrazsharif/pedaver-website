@@ -79,7 +79,7 @@ export default async function ResourceDetailPage({
           <Link href="/resources" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← All Core PQNK Techniques
           </Link>
-          <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+          <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-accent-dark">
             {CATEGORY_LABEL[resource.category]}
           </p>
           <h1 className="mt-2 text-4xl font-extrabold text-primary-dark">{resource.title}</h1>
@@ -115,7 +115,7 @@ export default async function ResourceDetailPage({
           </div>
 
           <div className="rounded-xl border border-accent/30 bg-accent/5 p-5">
-            <h2 className="text-sm font-bold uppercase tracking-wide text-accent">One-Time or Permanent?</h2>
+            <h2 className="text-sm font-bold uppercase tracking-wide text-accent-dark">One-Time or Permanent?</h2>
             <p className="mt-2 leading-relaxed text-ink-soft">{resource.oneTimeOrPermanent}</p>
           </div>
 

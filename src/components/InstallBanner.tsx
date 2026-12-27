@@ -34,14 +34,14 @@ export default function InstallBanner({ dict }: { dict: Dictionary }) {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-2 px-4 py-2.5 text-center sm:px-6">
         <p className="text-sm font-medium text-primary-dark">📱 {dict.install.bannerText}</p>
         <div className="flex items-center gap-4">
-          <Link href="/install" className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light">
+          <Link href="/install" className="text-sm font-semibold text-accent-dark underline underline-offset-4 hover:text-accent-light">
             {dict.install.bannerCta}
           </Link>
           <button
             type="button"
             onClick={dismiss}
             aria-label={dict.install.bannerDismiss}
-            className="text-ink-soft/70 hover:text-ink-soft"
+            className="text-ink-soft hover:text-ink-soft"
           >
             ✕
           </button>

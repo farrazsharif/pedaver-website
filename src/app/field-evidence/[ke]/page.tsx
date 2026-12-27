@@ -51,8 +51,22 @@ export default async function KnowledgeExchangeRecordPage({ params }: { params: 
   const title = `${formatFeNumber(fe.feNumber)}: ${fe.title}`;
   // Records published as a PDF also carry their full text here, with Listen (keBodies.ts); the rest read the summary.
   const body = KE_BODIES[fe.feNumber];
+  const pic = fe.clippingImage ?? youTubeThumbnail(fe) ?? undefined;
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: fe.title,
+    description: fe.summary,
+    identifier: formatFeNumber(fe.feNumber),
+    about: { "@id": `${SITE_URL}/#pqnk` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    url: `${SITE_URL}/field-evidence/${ke}/`,
+    ...(pic ? { image: pic.startsWith("/") ? `${SITE_URL}${pic}` : pic } : {}),
+    ...(fe.date ? { datePublished: fe.date } : {}),
+  };
   return (
     <Section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <div className="mx-auto max-w-2xl">
         <p className="text-sm">
           <Link href="/field-evidence" className="font-semibold text-primary underline underline-offset-4">

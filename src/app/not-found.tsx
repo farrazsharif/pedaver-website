@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <Section>
       <div className="mx-auto max-w-xl text-center">
-        <p className="text-sm font-semibold uppercase tracking-wide text-accent">404</p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-accent-dark">404</p>
         <h1 className="mt-2 text-3xl font-extrabold text-primary-dark sm:text-4xl">Page Not Found</h1>
         <p className="mx-auto mt-4 max-w-md text-ink-soft">
           The page you’re looking for doesn’t exist, or may have moved. Here are a few places to pick back up.

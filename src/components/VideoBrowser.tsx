@@ -66,7 +66,7 @@ function VideoCard({ v, showDate, onPlay }: { v: BrowserVideo; showDate: boolean
         </span>
       </button>
       {showDate && date && (
-        <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-accent">{formatDate(date)}</p>
+        <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-accent-dark">{formatDate(date)}</p>
       )}
       <p className={`${showDate && date ? "mt-1" : "mt-3"} text-sm font-medium text-ink`}>{v.title}</p>
       {v.description && <p className="mt-1 text-sm text-ink-soft">{v.description}</p>}
@@ -75,7 +75,7 @@ function VideoCard({ v, showDate, onPlay }: { v: BrowserVideo; showDate: boolean
           href={v.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-1 inline-block text-xs font-semibold text-accent hover:text-accent-light"
+          className="mt-1 inline-block text-xs font-semibold text-accent-dark hover:text-accent-light"
         >
           Watch on {v.sourceName} →
         </a>
@@ -273,7 +273,7 @@ export default function VideoBrowser({
                       href={g.linkHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-semibold text-accent underline underline-offset-4"
+                      className="text-sm font-semibold text-accent-dark underline underline-offset-4"
                     >
                       {g.linkLabel} →
                     </a>

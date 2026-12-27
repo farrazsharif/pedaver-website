@@ -56,7 +56,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
 
         {/* Explore */}
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.exploreTitle}</h3>
+          <h2 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.exploreTitle}</h2>
           <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             {exploreLinks.map((link) => (
               <li key={link.href}>
@@ -70,7 +70,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
 
         {/* Our Work */}
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.workTitle}</h3>
+          <h2 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.workTitle}</h2>
           <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             {workLinks.map((link) => (
               <li key={link.href}>
@@ -84,7 +84,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
 
         {/* Follow */}
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.followTitle}</h3>
+          <h2 className="text-sm font-semibold uppercase tracking-wider text-accent-light">{dict.footer.followTitle}</h2>
           <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             <li>
               <a href="https://www.facebook.com/Pedaver" target="_blank" rel="noopener noreferrer" className="text-cream/80 transition hover:text-cream">

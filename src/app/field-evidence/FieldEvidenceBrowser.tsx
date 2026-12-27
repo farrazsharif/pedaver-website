@@ -72,7 +72,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
   const fullTextHref = `${recordLink ? `/field-evidence/${formatFeNumber(fe.feNumber).toLowerCase()}/` : ""}#full-text`;
   return (
     <div className="flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm">
-      <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">
         {formatFeNumber(fe.feNumber)} · {fe.evidenceTypes.join(" + ")}
         {fe.cropOrTopic ? ` · ${fe.cropOrTopic}` : ""}
       </p>
@@ -107,7 +107,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
       )}
       {isAudio && fe.sourceUrl && (
         <div className="mt-3">
-          <p className="text-sm font-semibold text-accent">Listen to the voice messages (Punjabi)</p>
+          <p className="text-sm font-semibold text-accent-dark">Listen to the voice messages (Punjabi)</p>
           <audio controls preload="none" src={fe.sourceUrl} className="mt-2 w-full">
             <a href={fe.sourceUrl}>Listen to the voice messages</a>
           </audio>
@@ -127,7 +127,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
       {hasFullText && (
         <a
           href={fullTextHref}
-          className="no-print mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+          className="no-print mt-3 inline-block text-sm font-semibold text-accent-dark underline underline-offset-4 hover:text-accent-light"
         >
           Read or listen to the full text →
         </a>
@@ -137,13 +137,13 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           href={fe.translationPdf}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+          className="mt-3 inline-block text-sm font-semibold text-accent-dark underline underline-offset-4 hover:text-accent-light"
         >
           Read the English translation (PDF) →
         </a>
       )}
       {fe.transcriptPdfs && fe.transcriptPdfs.length > 0 && (
-        <p className="mt-3 text-sm font-semibold text-accent">
+        <p className="mt-3 text-sm font-semibold text-accent-dark">
           {fe.transcriptPdfsLabel ?? "Read the transcript (PDF):"}{" "}
           {fe.transcriptPdfs.map((t, i) => (
             <span key={t.href}>
@@ -166,7 +166,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
           href={fe.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+          className="mt-3 inline-block text-sm font-semibold text-accent-dark underline underline-offset-4 hover:text-accent-light"
         >
           {isPdf ? "Read the full exchange (PDF) →" : "Watch Video →"}
         </a>
@@ -175,7 +175,7 @@ export function EvidenceCard({ fe, recordLink = true }: { fe: FieldEvidence; rec
         <a
           href={fe.sourceUrl}
           download
-          className="mt-2 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-light"
+          className="mt-2 inline-block text-sm font-semibold text-accent-dark underline underline-offset-4 hover:text-accent-light"
         >
           Download PDF ↓
         </a>
@@ -390,7 +390,7 @@ export default function FieldEvidenceBrowser({ records }: { records: FieldEviden
             <button
               type="button"
               onClick={clearAll}
-              className="text-xs font-semibold text-accent underline underline-offset-2 hover:text-accent/80"
+              className="text-xs font-semibold text-accent-dark underline underline-offset-2 hover:text-accent/80"
             >
               Clear all
             </button>

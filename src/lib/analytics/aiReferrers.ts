@@ -4,6 +4,7 @@
  * a visitor clicks a link — many chat interfaces strip it, and a
  * copy-pasted link carries no referrer at all. This under-counts; it is
  * not a complete picture of AI-driven traffic.
+ * www.bing.com is left out on purpose (2026-12-28): it is ordinary Bing search, not Copilot.
  */
 const AI_REFERRER_DOMAINS: Record<string, string> = {
   "chatgpt.com": "chatgpt",
@@ -14,7 +15,9 @@ const AI_REFERRER_DOMAINS: Record<string, string> = {
   "gemini.google.com": "gemini",
   "bard.google.com": "gemini",
   "copilot.microsoft.com": "copilot",
-  "www.bing.com": "copilot",
+  "chat.deepseek.com": "deepseek",
+  "grok.com": "grok",
+  "www.meta.ai": "meta",
   "you.com": "you",
   "poe.com": "poe",
 };

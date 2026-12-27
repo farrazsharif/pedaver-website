@@ -108,7 +108,7 @@ export default async function ChapterPage({
               (current manuscript position), never the chapter's permanent identity. */}
           <p
             className="mt-6 text-xs font-bold uppercase tracking-[0.15em]"
-            style={{ fontFamily: "Arial, sans-serif", color: "#52B788" }}
+            style={{ fontFamily: "Arial, sans-serif", color: "#237048" }}
           >
             {part?.title}
             {label ? ` · ${label}` : ""}

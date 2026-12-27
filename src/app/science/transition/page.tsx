@@ -63,7 +63,7 @@ export default function ScienceTransitionPage() {
           <Link href="/science" className="text-sm font-semibold text-primary underline underline-offset-4">
             ← PQNK Science
           </Link>
-          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent">{hero.eyebrow}</p>
+          <p className="mt-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">{hero.eyebrow}</p>
           <h1 className="mt-3 text-3xl font-extrabold text-primary-dark sm:text-4xl">{hero.title}</h1>
           <PageReadAloud />
           <div className="mx-auto mt-6 flex max-w-2xl flex-col gap-4 text-start text-lg leading-relaxed text-ink-soft">
@@ -101,7 +101,7 @@ export default function ScienceTransitionPage() {
       {/* STAGE ONE — DEGENERATIVE */}
       <Section>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">1 · Degenerative</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">1 · Degenerative</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{stageOne.title}</h2>
           <p className="mt-4 leading-relaxed text-ink-soft">{stageOne.intro}</p>
 
@@ -133,7 +133,7 @@ export default function ScienceTransitionPage() {
       {/* STAGE TWO — CORRECTIVE INTERVENTION */}
       <Section muted>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">2 · Corrective Intervention</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">2 · Corrective Intervention</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{stageTwo.title}</h2>
           <p className="mt-4 leading-relaxed text-ink-soft">{stageTwo.intro}</p>
           <p className="mt-4 leading-relaxed text-ink-soft">{stageTwo.explanation}</p>
@@ -198,7 +198,7 @@ export default function ScienceTransitionPage() {
       {/* STAGE THREE — REGENERATIVE */}
       <Section>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">3 · Regenerative</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">3 · Regenerative</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{stageThree.title}</h2>
           <p className="mt-4 leading-relaxed text-ink-soft">{stageThree.intro}</p>
           <ul className="mt-6 flex flex-col gap-2">
@@ -316,7 +316,7 @@ export default function ScienceTransitionPage() {
       {/* STAGE FOUR — SUSTAINED CLOSED LOOP */}
       <Section muted>
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">4 · Sustained Closed Loop</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">4 · Sustained Closed Loop</p>
           <h2 className="mt-2 text-2xl font-bold text-primary-dark sm:text-3xl">{stageFour.title}</h2>
           <p className="mt-4 rounded-xl border border-border bg-card p-5 text-ink">{stageFour.notIsolation}</p>
           <ul className="mt-4 flex flex-col gap-1">

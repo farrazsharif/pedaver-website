@@ -40,7 +40,7 @@ export default function AskPage() {
               href={askPqnk.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:brightness-95"
+              className="inline-block rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-[#1c1c1e] shadow-sm transition hover:brightness-95"
             >
               {a.whatsappButton}
             </a>

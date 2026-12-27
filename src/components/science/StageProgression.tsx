@@ -18,12 +18,12 @@ export default function StageProgression({ stages }: { stages: Stage[] }) {
         {stages.map((stage, i) => (
           <div key={stage.name} className="flex flex-1 items-center gap-2">
             <div className="flex-1 rounded-xl border border-border bg-card p-5 text-center">
-              <p className="text-xs font-bold text-accent">{stage.number}</p>
+              <p className="text-xs font-bold text-accent-dark">{stage.number}</p>
               <p className="mt-1 text-sm font-bold uppercase tracking-wide text-primary-dark">{stage.name}</p>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{stage.body}</p>
             </div>
             {i < stages.length - 1 && (
-              <svg width="20" height="16" viewBox="0 0 20 16" className="flex-none text-ink-soft/50" aria-hidden="true">
+              <svg width="20" height="16" viewBox="0 0 20 16" className="flex-none text-ink-soft" aria-hidden="true">
                 <path d="M0 8 L14 8 M9 2 L15 8 L9 14" fill="none" stroke="currentColor" strokeWidth="1.5" />
               </svg>
             )}
@@ -36,7 +36,7 @@ export default function StageProgression({ stages }: { stages: Stage[] }) {
         {stages.map((stage, i) => (
           <div key={stage.name} className="flex flex-col items-center">
             <div className="w-full rounded-xl border border-border bg-card p-5 text-center">
-              <p className="text-xs font-bold text-accent">{stage.number}</p>
+              <p className="text-xs font-bold text-accent-dark">{stage.number}</p>
               <p className="mt-1 text-sm font-bold uppercase tracking-wide text-primary-dark">{stage.name}</p>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{stage.body}</p>
             </div>

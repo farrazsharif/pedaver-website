@@ -12,6 +12,8 @@
      This shade holds the same terracotta hue at ~4.6:1. */
   --color-accent: #a1612d;
   --color-accent-light: #e0a868;
+  /* small terracotta text on tinted backgrounds: 4.5:1 or better (2026-12-28) */
+  --color-accent-dark: #854e22;
   --color-cream: #faf7f0;
   --color-card: #ffffff;
   --color-ink: #1b1f18;
@@ -27,6 +29,7 @@
   --color-primary-light: var(--color-primary-light);
   --color-accent: var(--color-accent);
   --color-accent-light: var(--color-accent-light);
+  --color-accent-dark: var(--color-accent-dark);
   --color-cream: var(--color-cream);
   --color-card: var(--color-card);
   --color-ink: var(--color-ink);

@@ -73,7 +73,7 @@ export default async function BookLandingPage({
           <div className="mt-6 flex flex-col items-center gap-8 sm:flex-row sm:items-start">
             <BookCoverImage book={book} className="w-44 sm:w-56" />
             <div className="min-w-0">
-              <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent">
+              <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent-dark">
                 {book.status === "complete" ? dict.books.statusComplete : dict.books.statusInProgress}
               </span>
               <h1 className="mt-4 text-4xl font-extrabold text-primary-dark">{book.title}</h1>
@@ -115,7 +115,7 @@ export default async function BookLandingPage({
             {allPartsWithPublishedChapters.map(({ part, chapters }) => (
               <div key={part.partId}>
                 <div className="flex items-baseline gap-2">
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-accent">{part.title}</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-accent-dark">{part.title}</h3>
                   {chapters.length === 0 && (
                     <span className="rounded-full bg-ink-soft/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
                       {dict.books.inPreparation}
@@ -131,7 +131,7 @@ export default async function BookLandingPage({
                       const short = chapter.label ? (/^Appendix\b/.test(chapter.label) ? "App." : "") : `Ch. ${number}`;
                       return (
                         <li key={chapter.chapterId} className="flex items-baseline gap-3 text-sm">
-                          <span className="w-14 flex-none text-ink-soft/60">{short}</span>
+                          <span className="w-14 flex-none text-ink-soft">{short}</span>
                           <Link
                             href={`/books/${book.bookId}/${chapter.chapterId}`}
                             className="font-semibold text-primary-dark hover:text-primary"

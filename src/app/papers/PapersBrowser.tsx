@@ -94,7 +94,7 @@ function PaperCard({ paper, sortMode }: { paper: Paper; sortMode: SortMode }) {
       <div className="h-1.5 w-full flex-none bg-accent" aria-hidden="true" />
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center gap-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-dark">
             {formatKpNumber(paper.kpNumber)} · {eyebrowDate ? formatLibraryDate(paper.libraryDate) : paper.category}
           </p>
           {meta && <AuthorityBadge status={meta.authorityStatus} />}
@@ -122,7 +122,7 @@ function PaperCard({ paper, sortMode }: { paper: Paper; sortMode: SortMode }) {
           </div>
         )}
 
-        <span className="mt-4 inline-block text-sm font-semibold text-accent">{dict.papers.readAbstract} →</span>
+        <span className="mt-4 inline-block text-sm font-semibold text-accent-dark">{dict.papers.readAbstract} →</span>
       </div>
     </Link>
   );
@@ -408,7 +408,7 @@ export default function PapersBrowser({ papers }: { papers: Paper[] }) {
                 </button>
               </span>
             ))}
-            <button type="button" onClick={clearAll} className="text-xs font-semibold text-accent underline underline-offset-2 hover:text-accent/80">
+            <button type="button" onClick={clearAll} className="text-xs font-semibold text-accent-dark underline underline-offset-2 hover:text-accent/80">
               Clear all
             </button>
           </div>
