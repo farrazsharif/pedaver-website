@@ -1,4 +1,5 @@
 import type { Book } from "@/lib/content/books";
+import { webPicture } from "@/lib/webPicture";
 
 /**
  * Renders a book's approved cover artwork at its exact aspect ratio (never
@@ -20,7 +21,7 @@ export default function BookCoverImage({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={src}
+      src={webPicture(src).src}
       alt={alt}
       width={width}
       height={height}

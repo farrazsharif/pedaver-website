@@ -1,6 +1,7 @@
 import type { ChapterBlock } from "@/lib/content/books";
 import { CHAPTER_TABLES } from "@/lib/content/chapterTables";
 import { IMAGE_DESCRIPTIONS } from "@/lib/content/imageDescriptions";
+import { webPicture } from "@/lib/webPicture";
 
 /**
  * Renders a published chapter's body blocks using the exact font/colour
@@ -38,6 +39,8 @@ export default function ChapterBody({
   /** Public path to this chapter's own image folder, e.g. "/books/{bookId}/{chapterId}" — every chapter's images live in its own folder, never shared with another chapter's. */
   imageBase: string;
 }) {
+  // The first picture loads with the page; the rest as the reader reaches them.
+  const firstLazy = blocks.findIndex((b) => b.type === "imageGroup") + 1;
   return (
     <div className="flex flex-col gap-5">
       {blocks.map((block, i) => {
@@ -101,7 +104,8 @@ export default function ChapterBody({
                     <div key={file} className="flex w-full min-w-0 flex-1">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
-                        src={`${imageBase}/${file}`}
+                        {...webPicture(`${imageBase}/${file}`)}
+                        loading={i < firstLazy ? undefined : "lazy"}
                         alt={IMAGE_DESCRIPTIONS[file] ?? ""}
                         aria-hidden={table ? true : undefined}
                         className="w-full min-w-0 flex-1 rounded-lg border border-border object-cover"
