@@ -1689,6 +1689,21 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedCropSlug: "mango",
     tags: ["mango", "Azeem Chaunsa", "young trees", "no fertilizer", "no spray", "no-till", "permanent raised beds", "mulch", "mulcher", "Jantar", "cover crop", "labour", "farm expenses", "organic farm", "citrus", "Dhakki dates", "sugarcane", "farmer testimony", "Abdul Basit", "Maxim Farm", "Haroonabad", "Bahawalnagar", "Punjabi", "KP-009", "KE-038"],
   },
+  {
+    feNumber: 105,
+    title: "Growing Waghya, a Spreading Native Peanut, on PQNK Beds",
+    evidenceTypes: ["Q&A", "Field Evidence"],
+    cropOrTopic: "Spreading native peanut (groundnut): rows and spacing, rolling at pegging, mulch, maturity and harvest",
+    year: 2026,
+    date: "2026-12-28",
+    farmer: "Kaushil Patel",
+    summary:
+      "Waghya is a native peanut (groundnut) with red and white seed whose branches creep about 2 feet on each side. Kaushil Patel grew it for the first time on 42-inch PQNK beds, in three lines; the plants were crowded and many pegs stayed empty. Asif Sharif, Researcher and Developer of PQNK, answers his six questions. Plant 2 staggered rows, 20 inches apart, with 16 inches from seed to seed. Do not prune; when the plants start pegging, pull an empty 220-litre drum of about 20 kg over them by hand, so the pegs come down to the soil. Keep the bed under loose mulch from sowing to harvest. The leaves stay green and are no guide, so from about 125 days open the pods of one plant: when about three out of four have full kernels, the crop is ready. Pull it by hand, with no blade, and do not add nitrogen.",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-105-waghya-spreading-peanut.pdf",
+    clippingImage: "/field-evidence/ke-105-waghya-peanut.jpg",
+    tags: ["peanut", "groundnut", "Waghya", "native variety", "spreading peanut", "runner peanut", "spacing", "two rows", "42-inch bed", "pegging", "rolling", "drum", "mulch", "maturity", "harvest by hand", "no nitrogen", "Q&A", "Kaushil Patel", "KE-046", "KE-016"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
