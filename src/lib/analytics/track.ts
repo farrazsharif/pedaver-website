@@ -9,6 +9,11 @@ import { clarityPush } from "./clarity";
  */
 export function track(eventName: string, params: Record<string, string | number | boolean> = {}) {
   gtagPush("event", eventName, params);
+  trackClarity(eventName, params);
+}
+
+/** The Clarity half on its own. */
+export function trackClarity(eventName: string, params: Record<string, string | number | boolean> = {}) {
   // Clarity's own "custom tags" concept doesn't take arbitrary parameter
   // objects the way GA4 does — set each param as a tag, and separately log
   // the event name so it appears in Clarity's event timeline.

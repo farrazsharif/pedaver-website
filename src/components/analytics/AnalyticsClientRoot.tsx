@@ -6,9 +6,9 @@ import { trackPageView } from "@/lib/analytics";
 import { useReadingDepth } from "@/hooks/useReadingDepth";
 
 /**
- * Mounted once in the root layout, alongside Header/Footer. Owns the
- * single page_view source (see GoogleAnalyticsScripts' send_page_view:
- * false) and global reading-depth tracking. Deliberately uses usePathname
+ * Mounted once in the root layout, alongside Header/Footer. Tells
+ * Clarity about page views (Google counts its own, see
+ * GoogleAnalyticsScripts) and owns global reading-depth tracking. Deliberately uses usePathname
  * alone, not useSearchParams — nothing on this site puts state in the
  * query string, so there's no Suspense-boundary requirement to work around.
  */

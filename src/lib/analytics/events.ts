@@ -1,13 +1,10 @@
-import { track } from "./track";
+import { track, trackClarity } from "./track";
 import { classifyAiReferrer } from "./aiReferrers";
 import type { ContentType, ScrollDepthMilestone, VideoContextType, VideoProgressMilestone, VideoSource } from "./types";
 
 /**
- * Fired once per pathname change (including the first load) by
- * AnalyticsClientRoot. This is the *only* source of page_view events —
- * GA's own automatic pageview is disabled (send_page_view: false in
- * GoogleAnalyticsScripts.tsx) specifically so there is exactly one place
- * responsible for this and nothing to double-fire against.
+ * Fired once per pathname change by AnalyticsClientRoot, for Clarity only. Google Analytics counts page views by itself
+ * (see GoogleAnalyticsScripts.tsx); sending page_view to it from here would count pages twice.
  */
 export function trackPageView(pathname: string) {
   const params: Record<string, string> = {
@@ -25,7 +22,7 @@ export function trackPageView(pathname: string) {
       params.ai_referrer = aiTool;
     }
   }
-  track("page_view", params);
+  trackClarity("page_view", params);
 }
 
 /** A paper or crop page being viewed (routed content — has its own URL). */

@@ -151,7 +151,7 @@ custom-event queue in one call). Source functions live in
 
 | Event | Fires from | Parameters | Notes |
 |---|---|---|---|
-| `page_view` | `AnalyticsClientRoot`, on every pathname change (first load included) | `page_path`, `page_location`, `page_title`, + `traffic_source_category`/`ai_referrer` when the referrer matches a known AI tool | The *only* source of pageviews — GA's own automatic pageview is disabled (`send_page_view: false`) so there's nothing to double-count against |
+| `page_view` | Google itself: the landing page through `gtag('config')`, later pages through Enhanced measurement ("page changes based on browser history events", keep it ON) | Google's own | The site must not send this one as well, or later pages count twice. **Before the fix of 2026-12-28 landing pages were never counted and no custom event below reached Google** (a plain array was pushed to `dataLayer`; gtag.js reads only `arguments`). Do not compare views or event counts from before that date |
 | `content_view` | `ContentViewTracker` (mount) on paper/crop pages; `SectionViewTracker` (IntersectionObserver, 50% visible) on machine/resource articles | `content_type` (`paper`\|`crop`\|`machine`\|`resource`), `content_id` (slug), `content_title` | Machines/resources have no per-item URL, so this is the only signal for which one someone actually viewed |
 | `pdf_download` | `TrackedPdfLink`, click | `content_id`, `content_title`, `file` (basename only, never a full path) | |
 | `paper_external_link_click` | `TrackedExternalLink`, click | `content_id`, `publisher` | Journal-hosted papers, not our own PDF |
@@ -252,7 +252,7 @@ extend this further):
 | Enquiries | GA4 → Events → `enquiry_submit_intent` / `newsletter_signup_intent` |
 | Language usage | GA4 → Events → `language_change`, secondary dimension "target_lang" (custom parameter — see note below) |
 | Reading depth | GA4 → Events → `scroll_depth`, secondary dimension "depth" |
-| AI referrals | GA4 → Events → `page_view`, filter where `traffic_source_category = ai_referral` |
+| AI referrals | GA4 → Acquisition → Traffic acquisition, by Session source / medium (chatgpt.com, perplexity.ai and so on) |
 | Session replays | Clarity → Recordings |
 | Rage clicks / dead clicks | Clarity → Dashboard (computed automatically) |
 
