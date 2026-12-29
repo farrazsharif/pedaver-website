@@ -1704,6 +1704,29 @@ export const fieldEvidence: FieldEvidence[] = [
     clippingImage: "/field-evidence/ke-105-waghya-peanut.jpg",
     tags: ["peanut", "groundnut", "Waghya", "native variety", "spreading peanut", "runner peanut", "spacing", "two rows", "42-inch bed", "pegging", "rolling", "drum", "mulch", "maturity", "harvest by hand", "no nitrogen", "Q&A", "Kaushil Patel", "KE-046", "KE-016"],
   },
+  {
+    feNumber: 106,
+    title: "The Sickness Begins in the Field, Not in the Factory",
+    evidenceTypes: ["Advisory"],
+    cropOrTopic: "Food and health: a response to Robert F. Kennedy Jr. on the health of American children, through the PQNK lens",
+    year: 2026,
+    date: "2026-12-29",
+    summary:
+      "In a speech in Phoenix, Arizona, on 23 August 2024, Robert F. Kennedy Jr., who became the United States Secretary of Health and Human Services in February 2025, asked why the children of America are falling ill. He named ultra-processed food and toxic chemicals. Asif Sharif, Researcher and Developer of PQNK, answers that the concern is well founded: 16 to 21 percent of American teenagers show signs of fatty liver disease, and children there take about 62 percent of their calories from ultra-processed food. But the factory does not grow food. It receives grain, oilseed and sugar from fields where ploughing, soluble fertilisers and pesticides have already weakened the crop. The chain runs from living soil to a well-fed plant, to whole food, to a healthy body and mind, and the repair has to begin at the first link. PQNK does not claim that its food cures disease, and no one should stop a prescribed medicine because of a video or a paper.",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-106-sickness-begins-in-the-field.pdf",
+    clippingImage: "/field-evidence/ke-106-potato-corn-three-crops.jpg",
+    transcriptPdfsLabel: "Sources and further reading:",
+    transcriptPdfs: [
+      { label: "[1] Kennedy's speech, 23 August 2024 (transcript by Rev)", href: "https://www.rev.com/transcripts/rfk-jr-suspends-2024-presidential-campaign", lang: "en" },
+      { label: "[2] Fatty liver disease in U.S. adolescents, 2017 to 2023", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12751582/", lang: "en" },
+      { label: "[3] CDC: ultra-processed food in the United States", href: "https://www.cdc.gov/nchs/products/databriefs/db536.htm", lang: "en" },
+      { label: "KP-179, The Nutritional Roots of Healthcare Expansion", href: "/papers/the-nutritional-roots-of-healthcare-expansion/", lang: "en" },
+      { label: "KP-222, Whole Food from a Living Soil", href: "/papers/whole-food-from-a-living-soil/", lang: "en" },
+    ],
+    relatedKpSlug: "the-nutritional-roots-of-healthcare-expansion",
+    tags: ["food and health", "ultra-processed food", "fatty liver disease", "children", "United States", "Robert F. Kennedy Jr.", "RFK Jr.", "pesticides", "chemical residue", "whole food", "nutrition", "living soil", "soil microbes", "ACI", "potato", "corn", "three crops a year", "mulch", "raised beds", "advisory", "KP-179", "KP-222"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {
