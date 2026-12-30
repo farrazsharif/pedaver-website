@@ -965,4 +965,10 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Cut-away picture of a PQNK permanent raised bed between the wheels of a tractor: green maize plants stand in straw mulch, their roots spread deep through the soil below. Labels: 42-inch bed top; 18-inch furrow; 8 inches deep; 60-inch bed centres; Wheels and water stay in the furrow.",
   "kp254-img-02.png":
     "Bar chart of days from planting to harvest, with crops a year. Fenugreek 30 to 40 days, 3 to 4 crops; spinach and coriander 30 to 45 days, 3 to 4 crops; radish 35 to 45 days, up to 8; turnip and lettuce 40 to 60 days, 2 to 3; okra first flowers at 50 to 65 days, 2 to 3; beetroot 50 to 70 days, 2 to 3; carrot 60 to 80 days, up to 6; cabbage and cauliflower 60 to 90 days, 2; potato 70 to 100 days, 2 with 3 as the target.",
+  "kp256-img-01.jpg":
+    "Infographic of the same red tractor on two farms, with the soil shown below. Left, The machine replaces nature: it pulls a plough over bare, cloddy soil; short roots stop above a grey hard layer, and bags stand in the field. Labels: Bare soil; Shallow roots; Hardpan; Inputs bought every season. Right, The machine protects nature: it pulls a planter along a straw-mulched raised bed, with its wheels in the furrows, green crops on the beds beside it, and deep roots and earthworms in dark soil. Labels: Wheels stay in the furrow; Mulch stays in place; Deep living roots; Hardpan broken once. Strip below: Repair once; Sow without ploughing; Harvest and leave the roots. Closing line: Judge a machine by the soil it leaves behind.",
+  "kp256-img-02.jpg":
+    "SIPP with the mulcher, a green tractor-mounted machine seen from the side. From left to right: a belt drive with the live mulch crimper below it, a covered mulcher with a row of bent tines, flat slit discs, clear seed boxes, and open steel wheels at the rear.",
+  "kp256-img-03.jpg":
+    "Three green PQNK planters side by side: a tractor-mounted five-row VIPP on rubber tyres, a hand-pushed five-row VIPP on four wheels, and a hand-pushed single-row VIPP on one wheel.",
 };

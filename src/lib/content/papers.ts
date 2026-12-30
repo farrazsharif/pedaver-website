@@ -6765,6 +6765,30 @@ export const papers: Paper[] = [
       "Divide 365 days by the days to harvest to count your crops: a 45-day radish can give 8 crops a year on the same land.",
     ],
   },
+  {
+    slug: "the-machine-in-the-service-of-nature",
+    kpNumber: 256,
+    libraryDate: "2026-12-30",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "The Machine in the Service of Nature: Why PQNK Needs Both",
+    summary:
+      "PQNK takes natural vegetation as its model, yet it uses a tractor, a subsoiler and precision planters. This paper explains why that is not a contradiction, what work the machine is given, and where industry belongs in a natural system of farming.",
+    publishedDate: "2026-12-30",
+    pdfPath: "/papers/the-machine-in-the-service-of-nature.pdf",
+    abstract: [
+      "People who love nature often distrust the machine, and people who love the machine often think that natural farming means a return to the hoe. PQNK accepts neither view. The harm came from the work the machine was given: to turn the soil, leave it bare, press it down and then make up for the damage with inputs. This paper calls that way of farming ACI (Ancient Conventional Industrial) agriculture.",
+      "PQNK gives the machine different work. First it repairs, once, the damage that ploughs and wheels have done. After that it sows and harvests without disturbing the soil. Nature does everything in between. The machine does not create the natural state and does not maintain it. It allows people to take their food from the field without breaking it.",
+    ],
+    keyTakeaways: [
+      "A forest was never ploughed and nobody harvests it to feed a city. A farm needs a repair at the beginning and a careful way to sow and harvest.",
+      "The subsoiler breaks the hardpan once, and living roots then keep the soil open.",
+      "SIPP and VIPP sow through the mulch on permanent beds, and the bed reaper leaves the roots in the soil.",
+      "After conversion a field needs only two passes for each crop, one to sow and one to harvest, each under 35 HP.",
+      "Nature maintains the field, not the machine. The machine’s task is to avoid interrupting it.",
+      "A test for any tool: after it has passed, is the soil still covered, are the roots still in place, and is the bed still unpressed?",
+      "Industry serves the farmer by making tools that last for years, and by storing and processing the produce.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

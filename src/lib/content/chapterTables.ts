@@ -2196,4 +2196,14 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Potato", "Spring, autumn, winter in cool regions", "70 to 100", "2, with 3 as the target", "Below 10°C and above 35°C"],
     ["Okra", "Summer and monsoon", "Flowers from day 50 to 65", "2 to 3", "Not needed"],
   ] },
+  "kp256-table-01.png": { headers: ["Question", "Machine in ACI farming", "Machine in PQNK"], rows: [
+    ["What is it for?", "To do the work that living soil once did", "To repair the soil once, then sow and harvest without harm"],
+    ["Hardpan", "Ploughs and wheels form it", "The subsoiler breaks it once"],
+    ["Soil surface", "Turned over and left bare", "Kept under mulch"],
+    ["Wheels", "Run anywhere in the field", "Stay in the furrows"],
+    ["Roots of the last crop", "Torn up", "Left in the soil"],
+    ["Heavy pulling", "Every season", "Once, during conversion"],
+    ["As the years pass", "More power and more inputs are needed", "Less work is left for the machine"],
+    ["What industry sells", "Tools, and inputs that must be bought every season", "Tools that last for years"],
+  ] },
 };

@@ -19581,5 +19581,89 @@
 "why":"how roots, spacing and temperature shape each crop"
 }
 ]
+},
+{
+"slug":"the-machine-in-the-service-of-nature",
+"primarySubject":"Why a natural farming system uses machines: the machine's two tasks in PQNK (repair the soil once, then sow and harvest without disturbing it), how this differs from ACI farming, who maintains the natural state, and the place of industry",
+"questionsAnswered":[
+"Why does PQNK use machines if it follows nature?",
+"Is it a contradiction to use a tractor in natural farming?",
+"What is the role of machinery in PQNK?",
+"Can the hardpan be broken without a machine?",
+"How do I know if a machine is good for my soil?",
+"What is the role of industry in natural farming?",
+"What does the SIPP with the mulcher do in one pass?",
+"Do small farmers need to own PQNK machines?"
+],
+"keywords":[
+"role of machinery",
+"natural farming and machines",
+"mechanisation",
+"tractor",
+"subsoiler",
+"SIPP",
+"VIPP",
+"mulcher",
+"live mulch crimper",
+"bed reaper",
+"hand-pushed planter",
+"industry and agriculture",
+"no-till machinery",
+"natural state"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"Hardpan",
+"Soil Compaction (General)",
+"External Input Dependency",
+"High Input / Production Cost"
+],
+"problemFamily":[
+"Machinery & Field Operations",
+"Soil & Roots",
+"Transition / Conversion"
+],
+"fieldPractices":[
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Precision Seed Placement (SIPP/VIPP-style)",
+"No-Till / Minimal-Disturbance Planting",
+"Controlled Traffic (Furrow-Confined)",
+"Surface Mulching (General)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"Raised Bed Shaper (PQNK machine)",
+"SIPP (PQNK machine)",
+"VIPP (PQNK machine)",
+"Mulcher & Bed Renovator (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Production Architecture",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Planting",
+"Harvest",
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/production-architecture",
+"why":"permanent beds and furrows, where each machine has its own lane"
+},
+{
+"page":"/science/soil",
+"why":"why the hard layer forms, and how living roots keep the soil open after it is broken"
+}
+]
 }
 ]
