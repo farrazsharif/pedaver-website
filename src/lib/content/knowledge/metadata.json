@@ -19581,5 +19581,84 @@
 "why":"how roots, spacing and temperature shape each crop"
 }
 ]
+},
+{
+"slug":"fifteen-years-to-restore-pakistans-soil",
+"primarySubject":"Policy note for Pakistan's 15-year National Agriculture Development Plan: one goal, a three-period roadmap for converting land to PQNK, retiring input subsidies on recovered land, and five yearly numbers to judge the plan",
+"questionsAnswered":[
+"What should Pakistan's 15-year agriculture plan aim for?",
+"How can Pakistan reduce fertiliser and pesticide imports?",
+"How long would it take to convert Pakistan's farmland to PQNK?",
+"What happens to fertiliser subsidies when soil recovers?",
+"How should the government train farmers?",
+"How can small farmers get a subsoiler, bed maker and planter?",
+"How can Parliament measure progress in agriculture?"
+],
+"keywords":[
+"National Agriculture Development Plan",
+"15-year plan",
+"agriculture policy",
+"National Assembly",
+"input subsidy",
+"fertiliser imports",
+"training farm",
+"machinery hire",
+"service providers",
+"groundwater",
+"provinces",
+"small farmers",
+"roadmap",
+"soil organic matter"
+],
+"geography":"Pakistan",
+"crops":[],
+"fieldProblems":[
+"Macro / Policy-Level Externalities",
+"External Input Dependency",
+"High Input / Production Cost",
+"Hardpan",
+"Groundwater / Aquifer Depletion"
+],
+"problemFamily":[
+"Cost, Profit & Markets",
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"PQNK Transition Protocol (Staged)",
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Permanent Raised Bed Formation",
+"Jantar (Sesbania) Cover Cropping",
+"Surface Mulching (General)"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker",
+"Raised Bed Shaper (PQNK machine)"
+],
+"climateType":[],
+"scientificDomains":[
+"Economics",
+"Transition",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/transition",
+"why":"the steps by which each field is converted, and why the repair comes first"
+},
+{
+"page":"/science/soil",
+"why":"why the hard layer and the lost soil life lie behind rising input costs"
+}
+]
 }
 ]
