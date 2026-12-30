@@ -6722,7 +6722,7 @@ export const papers: Paper[] = [
     summary:
       "Gabe Brown of North Dakota and PQNK both learned from nature: no plough, no bare soil, living roots. This paper compares what each asks the farmer to do. Brown gives six principles to adapt, with cattle on the field and the hardpan left to roots and time. PQNK gives eight steps in order, breaks the hardpan once, and has its own machines, tractor-mounted and hand-pushed.",
     publishedDate: "2026-12-24",
-    pdfPath: "/papers/gabe-brown-six-principles-and-pqnk.pdf",
+    pdfPath: "/papers/gabe-brown-six-principles-and-pqnk.pdf?v=2",
     abstract: [
       "Gabe Brown stopped ploughing in 1993 and rebuilt the soil of his ranch in North Dakota with cover crops, crop diversity and grazing cattle. His six principles of soil health are now taught across North America. PQNK reached many of the same truths from the farms of South Asia: soil must not be ploughed, must not lie bare, and must be kept alive by roots. The two are close in spirit, but they are different in method. Brown’s principles are adapted by each farmer to the farm, depend on livestock, and leave the hardpan to be opened slowly by roots.",
       "PQNK is a complete system with a fixed order of steps. The hardpan is broken once at the beginning, permanent raised beds are formed, and the soil stays under mulch. Livestock are not required, and it has its own machines, from tractor-mounted planters to hand-pushed ones for small plots. PQNK also names the end of the road. Regenerative is the third of four stages: degraded, transition, regenerative, and the final sustained state, a closed loop that needs nothing from outside the field.",
