@@ -6772,17 +6772,18 @@ export const papers: Paper[] = [
     category: "PQNK Philosophy, Framework & Economics",
     title: "Fifteen Years to Restore Pakistan’s Soil: A Roadmap for the National Agriculture Plan",
     summary:
-      "A note addressed to the National Assembly committee that recommended a 15-year National Agriculture Development Plan. It offers one goal, land that produces more each year and needs less from outside, with a roadmap in three periods, a target for each, and five numbers by which Parliament can judge the plan.",
+      "A note addressed to the National Assembly committee that recommended a 15-year National Agriculture Development Plan. It offers one goal, land that produces more each year and needs less from outside, with a roadmap in which farmers learn and apply together from the first day, a target for each period, and five numbers by which Parliament can judge the plan.",
     publishedDate: "2026-12-30",
-    pdfPath: "/papers/fifteen-years-to-restore-pakistans-soil.pdf?v=2",
+    pdfPath: "/papers/fifteen-years-to-restore-pakistans-soil.pdf?v=3",
     abstract: [
       "The Standing Committee on National Food Security asked for a long-term plan with a clear roadmap, specific targets and timelines, and for policy that does not change every year. This note answers with one goal, a roadmap in three periods, and five yearly numbers.",
-      "In the first period farmers learn on training farms and machines become available on hire. In the second, fields are converted union council by union council. In the third, conversion reaches the remaining districts and input subsidies are retired where the land has recovered. No subsidy is withdrawn from a farmer whose land has not yet been converted.",
+      "Learning and application go hand in hand from the first day: a farmer who trains also converts a piece of land in the same season. Training farms and machinery hire begin the work, converted farms become the next places of learning, and input subsidies are retired where the land has recovered. No subsidy is withdrawn from a farmer whose land has not yet been converted.",
     ],
     keyTakeaways: [
       "One goal for the plan: land that produces more each year and needs less from outside.",
-      "Years 1 to 3, learn: a working training farm and a machinery hire service in every tehsil.",
-      "Years 4 to 8, convert: one quarter of the cropped area, beginning where groundwater is falling fastest and with small farmers.",
+      "Learning and application go hand in hand from the first day. Every farmer who trains also converts a piece of land in the same season.",
+      "Years 1 to 3, begin: a working training farm and a machinery hire service in every tehsil, with converted fields around each one.",
+      "Years 4 to 8, spread: one quarter of the cropped area converted, beginning where groundwater is falling fastest and with small farmers.",
       "Years 9 to 15, sustain: three quarters of the cropped area converted, and input subsidies retired there.",
       "Support for conversion is given once for each field. An input subsidy must be found again every season.",
       "Five numbers judge the plan every year: net income per acre, cost per acre, water per maund, soil organic matter, and the import bill for fertiliser and pesticide.",

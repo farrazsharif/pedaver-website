@@ -2197,8 +2197,8 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Okra", "Summer and monsoon", "Flowers from day 50 to 65", "2 to 3", "Not needed"],
   ] },
   "kp255-table-01.png": { headers: ["Period", "What is done", "Target by the end of the period"], rows: [
-    ["Years 1 to 3: Learn", "Open a training farm in each main crop region, then one in every tehsil. Farmers learn there with their own hands, from other farmers, and no input company sells at the gate. Help private service providers to offer subsoilers, bed makers and planters on hire.", "A working training farm and a machinery hire service in every tehsil"],
-    ["Years 4 to 8: Convert", "Move union council by union council. Support each field once, for hardpan breaking, bed making and the first cover crop. Begin where groundwater is falling fastest and among farmers with less than 12.5 acres.", "One quarter of the cropped area converted"],
-    ["Years 9 to 15: Sustain", "Extend to the remaining districts. As each area recovers, withdraw the subsidies on fertiliser, pesticide and pumping, and use the money saved to convert the next area.", "Three quarters of the cropped area converted, and input subsidies retired there"],
+    ["Years 1 to 3: Begin", "Open a training farm in each main crop region, then one in every tehsil. From the first season, every farmer who trains there also converts a piece of land on the home farm, with machines on hire and a trainer beside the farmer. No input company sells at the gate.", "A working training farm and a machinery hire service in every tehsil, with converted fields around each one"],
+    ["Years 4 to 8: Spread", "The converted farms become the next places of learning. Move union council by union council, each new group learning and converting together. Support each field once, for hardpan breaking, bed making and the first cover crop. Begin where groundwater is falling fastest and among farmers with less than 12.5 acres.", "One quarter of the cropped area converted"],
+    ["Years 9 to 15: Sustain", "Learning and conversion reach the remaining districts together. As each area recovers, withdraw the subsidies on fertiliser, pesticide and pumping, and use the money saved to convert the next area.", "Three quarters of the cropped area converted, and input subsidies retired there"],
   ] },
 };

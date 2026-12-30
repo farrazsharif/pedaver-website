@@ -21650,8 +21650,6 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
   // BEGIN fifteen-years-to-restore-pakistans-soil
   "fifteen-years-to-restore-pakistans-soil": [
     { type: "pullParagraph", text: "One goal for the plan: land that produces more each year and needs less from outside." },
-    { type: "imageGroup", files: ["kp255-img-01.jpg"] },
-    { type: "caption", text: "Figure 1. The roadmap on the land: farmers learn, fields are converted, and the soil sustains itself. The strip below shows the five numbers that judge the plan." },
     { type: "heading", text: "1. Begin with the Goal" },
     { type: "paragraph", runs: [{ text: "Most plans begin with the shortage: more fertiliser, more water, more credit. Each answers this year’s need and leaves the farmer needing more the next year. The reason lies in the soil. Repeated ploughing has left a hard layer below the field that stops water, air and roots. The surface lies bare in the sun. The soil life that once fed the crop has been lost, and the farmer buys its work back by the bag." }] },
     { type: "paragraph", runs: [{ text: "We propose one goal for the plan: land that produces more each year and needs less from outside. Every scheme can then be tested by one question: does it bring the farm closer to that goal?" }] },
@@ -21659,6 +21657,7 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
     { type: "paragraph", runs: [{ text: "PQNK (Paedar Qudratti Nizam Kashatqari) is a sustainable natural farming system that grew out of fifty-three years of field research in Pakistan. Its steps are taken in order. The hardpan is broken once with a subsoiler. The soil is washed where its pH requires it. Permanent raised beds are formed and never ploughed again. A cover crop such as Jantar gives the first mulch. Each crop then follows the last through the mulch, with the old roots left in the soil and water given only when the soil needs it." }] },
     { type: "paragraph", runs: [{ text: "PQNK fields use 77 to 92 percent less irrigation water than flood irrigation, depending on the crop. Purchased fertiliser and pesticide come to an end as the soil recovers, which often happens around the third crop. The beds are sized for the ordinary tractors of 50 to 75 HP already on our farms, and small farmers can hire the machines." }] },
     { type: "heading", text: "3. A Fifteen-Year Roadmap" },
+    { type: "paragraph", runs: [{ text: "Learning and application go hand in hand from the first day. A farmer learns each step by doing it, on the training farm and on the home farm in the same season. No one waits for the training to finish before the work begins." }] },
     { type: "imageGroup", files: ["kp255-table-01.png"] },
     { type: "caption", text: "Table 1. The roadmap in three periods, with the target proposed for each." },
     { type: "paragraph", runs: [{ text: "Agriculture is a provincial subject. The federal plan can set the goal, the targets and the public report, while each province chooses its crops, regions and pace. No subsidy should be withdrawn from a farmer whose land has not yet been converted." }] },
@@ -21674,7 +21673,7 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
     { type: "paragraph", runs: [{ text: "If the first and fourth are rising and the other three are falling, the plan is working. If not, the Committee will know early." }] },
     { type: "heading", text: "6. What We Request" },
     { type: "paragraph", runs: [{ text: "1. That the plan adopt, in its first paragraph, the goal of land that produces more and needs less from outside." }] },
-    { type: "paragraph", runs: [{ text: "2. That one training farm be opened in each main crop region during 2027, in the area where the crop is grown, as the Committee has already advised for its centres." }] },
+    { type: "paragraph", runs: [{ text: "2. That one training farm be opened in each main crop region during 2027, in the area where the crop is grown, and that the farmers who train there begin converting their own land in the same season." }] },
     { type: "paragraph", runs: [{ text: "3. That the Committee hear farmers who practise PQNK, in their own words, before the plan is written. We are ready to bring them and to answer every question." }] },
     { type: "paragraph", runs: [{ text: "Asif Sharif, Founder, Pedaver, and Researcher and Developer of PQNK. Lahore, 30 December 2026." }] },
     { type: "heading", text: "Source" },
