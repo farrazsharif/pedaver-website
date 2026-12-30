@@ -21650,6 +21650,8 @@ export const PAPER_BODIES: Record<string, ChapterBlock[]> = {
   // BEGIN fifteen-years-to-restore-pakistans-soil
   "fifteen-years-to-restore-pakistans-soil": [
     { type: "pullParagraph", text: "One goal for the plan: land that produces more each year and needs less from outside." },
+    { type: "imageGroup", files: ["kp255-img-01.jpg"] },
+    { type: "caption", text: "Figure 1. The roadmap on the land: farmers learn, fields are converted, and the soil sustains itself. The strip below shows the five numbers that judge the plan." },
     { type: "heading", text: "1. Begin with the Goal" },
     { type: "paragraph", runs: [{ text: "Most plans begin with the shortage: more fertiliser, more water, more credit. Each answers this year’s need and leaves the farmer needing more the next year. The reason lies in the soil. Repeated ploughing has left a hard layer below the field that stops water, air and roots. The surface lies bare in the sun. The soil life that once fed the crop has been lost, and the farmer buys its work back by the bag." }] },
     { type: "paragraph", runs: [{ text: "We propose one goal for the plan: land that produces more each year and needs less from outside. Every scheme can then be tested by one question: does it bring the farm closer to that goal?" }] },

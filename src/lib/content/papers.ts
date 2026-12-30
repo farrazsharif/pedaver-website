@@ -6774,7 +6774,7 @@ export const papers: Paper[] = [
     summary:
       "A note addressed to the National Assembly committee that recommended a 15-year National Agriculture Development Plan. It offers one goal, land that produces more each year and needs less from outside, with a roadmap in three periods, a target for each, and five numbers by which Parliament can judge the plan.",
     publishedDate: "2026-12-30",
-    pdfPath: "/papers/fifteen-years-to-restore-pakistans-soil.pdf",
+    pdfPath: "/papers/fifteen-years-to-restore-pakistans-soil.pdf?v=2",
     abstract: [
       "The Standing Committee on National Food Security asked for a long-term plan with a clear roadmap, specific targets and timelines, and for policy that does not change every year. This note answers with one goal, a roadmap in three periods, and five yearly numbers.",
       "In the first period farmers learn on training farms and machines become available on hire. In the second, fields are converted union council by union council. In the third, conversion reaches the remaining districts and input subsidies are retired where the land has recovered. No subsidy is withdrawn from a farmer whose land has not yet been converted.",
