@@ -6837,6 +6837,31 @@ export const papers: Paper[] = [
       "Students of agriculture should meet the field on the first day, with learning and doing hand in hand.",
     ],
   },
+  {
+    slug: "which-field-paid",
+    kpNumber: 258,
+    libraryDate: "2027-01-01",
+    category: "Soil Science & PQNK System",
+    title: "Which Field Paid? Why Dung Returns Fertility but Does Not Create It",
+    summary:
+      "Dung is respected everywhere as a gift to the soil. This paper asks a simple question about it: where did the fertility in the dung come from? The answer explains why dung cannot be the foundation of farming, and what can.",
+    publishedDate: "2027-01-01",
+    pdfPath: "/papers/which-field-paid.pdf",
+    abstract: [
+      "Many farmers who leave chemical fertiliser turn to dung, and when their own animals do not give enough, they buy it. The field that receives the dung improves, and the dung is given the credit. But an animal creates no minerals. It can only give back part of what it has eaten, and what it has eaten was grown on some piece of land. When that land is another field, fertility has been moved and not created.",
+      "This paper follows the dung back to the fodder, shows with simple arithmetic how much land stands behind each manured acre, and recalls two places where whole landscapes paid the price. It then explains the PQNK position: fertility is built inside the field by roots, mulch and soil life, the crop residue belongs to the soil that grew it, and the dung of the farm’s own animals stays in the farm’s own circle.",
+    ],
+    keyTakeaways: [
+      "Dung returns what the animal has eaten. If the fodder came from another field, that field has lost what this one gains.",
+      "An animal adds no minerals. In three villages of Niger, livestock returned through their dung about half of the organic matter they had eaten.",
+      "To give one acre 20 tonnes of dung, about one more acre must give its whole year’s growth as fodder.",
+      "Where the fodder was grown with chemical fertiliser, the dung carries that fertiliser to a field that is called free of it.",
+      "The giving field loses more than minerals. It loses the roots, residue and cover that feed the soil life which releases the minerals in the soil’s reserve.",
+      "In PQNK every field feeds itself. On mature soil there is no need for fertiliser, compost or dung.",
+      "Livestock complete the circle of the farm: feed them from the farm’s own beds, leave straw on the grain field, and do not buy, sell or pile dung on the beds.",
+      "A test for any system: if the material stopped coming, would this field go on producing?",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

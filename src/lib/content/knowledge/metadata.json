@@ -19821,5 +19821,84 @@
 "why":"what to look for in the soil, the roots and the moisture"
 }
 ]
+},
+{
+"slug":"which-field-paid",
+"primarySubject":"Why dung moves fertility from one field to another and does not create it: nutrient return through livestock, the land behind each manured acre, historical examples, and how a PQNK field feeds itself",
+"questionsAnswered":[
+"Does dung create soil fertility?",
+"Should I buy dung or manure for my field?",
+"How many animals do I need to manure one acre?",
+"Is it better to leave straw on the field or feed it to animals?",
+"Can organic farming with dung feed everyone?",
+"Does PQNK use dung or compost?",
+"What should I do with the dung of my own animals?",
+"Why does the field that grows the fodder become poor?",
+"Can I bring in straw from outside for mulch?"
+],
+"keywords":[
+"dung",
+"cow dung",
+"farmyard manure",
+"manure",
+"compost",
+"fodder",
+"nutrient transfer",
+"soil fertility",
+"crop residue",
+"mulch",
+"livestock",
+"closed loop",
+"organic farming",
+"heathland",
+"Sahel",
+"soil minerals"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"General Soil Fertility / Land Degradation",
+"External Input Dependency",
+"Bare / Exposed Soil"
+],
+"problemFamily":[
+"Soil & Roots",
+"Plant Growth & Nutrition",
+"Cost, Profit & Markets"
+],
+"fieldPractices":[
+"Crop Residue Retention",
+"Closed-Loop Input Management",
+"Livestock/Aquaculture Integration",
+"Surface Mulching (General)",
+"Permanent Raised Bed Formation",
+"Mechanical Hardpan Breaking (Subsoiling)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Soil",
+"Production Architecture"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Harvest",
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/soil",
+"why":"how soil life releases minerals from the reserve when roots, residue and cover stay in place"
+},
+{
+"page":"/science/production-architecture",
+"why":"permanent, covered beds that feed themselves"
+}
+]
 }
 ]

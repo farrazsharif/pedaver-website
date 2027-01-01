@@ -2223,4 +2223,10 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["How much water does this crop need?", "To more irrigation on a soil that cannot hold it"],
     ["How does nature grow plants without any of these?", "To the living soil, and to PQNK"],
   ] },
+  "kp258-table-01.png": { headers: ["The field that receives", "The field that gives"], rows: [
+    ["Gains minerals and organic matter", "Loses the same minerals, and about twice the organic matter"],
+    ["Looks greener, and is shown to visitors", "Is seldom visited"],
+    ["Is called natural or organic", "May have been grown with urea and DAP"],
+    ["Needs the same load again next season", "Must be fertilised, or it declines"],
+  ] },
 };
