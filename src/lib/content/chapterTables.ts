@@ -2217,4 +2217,10 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["7. Rotate tomato and the onion family over four years", "Mature PQNK soil needs no rotation. The same crop can follow itself", "No"],
     ["8. Harvest on only two days a week", "Plant and harvest a little every day, to meet daily demand", "No"],
   ] },
+  "kp259-table-01.png": { headers: ["The question asked", "Where it leads"], rows: [
+    ["What is this soil short of?", "To a product that must be bought again next season"],
+    ["How do we kill this insect?", "To a spray, and then to a stronger one"],
+    ["How much water does this crop need?", "To more irrigation on a soil that cannot hold it"],
+    ["How does nature grow plants without any of these?", "To the living soil, and to PQNK"],
+  ] },
 };

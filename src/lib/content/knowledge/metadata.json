@@ -19752,5 +19752,74 @@
 "why":"how a covered, undisturbed bed becomes richer with every crop"
 }
 ]
+},
+{
+"slug":"what-is-science",
+"primarySubject":"What science is and where peer review fits: observation before publication, outsider discoveries, captured science that starts from theory, PQNK that started from nature, and how students and farmers can observe a field",
+"questionsAnswered":[
+"What is science?",
+"Is peer review the same as science?",
+"Has PQNK been peer-reviewed?",
+"What does Allan Savory say about universities and peer review?",
+"How is PQNK different from Allan Savory's grazing method?",
+"How did PQNK begin and how was it developed?",
+"Why has agriculture no science of natural production?",
+"How can a student or farmer learn to observe a field?"
+],
+"keywords":[
+"what is science",
+"peer review",
+"observation",
+"scientific method",
+"captured science",
+"Allan Savory",
+"holistic grazing",
+"university education",
+"agriculture students",
+"field learning",
+"natural algorithms",
+"Amazon forest",
+"Wegener",
+"stomach ulcer",
+"broad acre"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"External Input Dependency"
+],
+"problemFamily":[
+"Transition / Conversion",
+"Soil & Roots"
+],
+"fieldPractices":[
+"Soil Moisture Ball/Field Test",
+"Surface Mulching (General)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Production Architecture",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/production-architecture",
+"why":"the farm design that follows from observing natural vegetation"
+},
+{
+"page":"/science/soil",
+"why":"what to look for in the soil, the roots and the moisture"
+}
+]
 }
 ]

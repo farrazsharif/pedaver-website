@@ -6813,6 +6813,30 @@ export const papers: Paper[] = [
       "The article’s figure of $350,000 a year may be sales and not profit, and it belongs to its own market. OAP aims at a gross income of Rs. 1,000,000 or more from one acre each year once the system is established. It is an aim and not a guarantee.",
     ],
   },
+  {
+    slug: "what-is-science",
+    kpNumber: 259,
+    libraryDate: "2027-01-01",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "What Is Science? Observation Comes Before the Paper",
+    summary:
+      "Many students leave university believing that science is what has been printed in a journal. Science is older and simpler than that. It begins when a person looks carefully at nature and asks why. This paper explains the difference, and what it means for agriculture.",
+    publishedDate: "2027-01-01",
+    pdfPath: "/papers/what-is-science.pdf",
+    abstract: [
+      "Science is a systematic and logical way of discovering how the natural world works. It asks questions, forms possible answers, and tests them by observation and experiment. Publishing a result, and having it checked by other specialists, comes after this work and is useful. It is not the work itself. The ecologist Allan Savory has criticised universities for teaching young people to trust only the printed paper.",
+      "This paper agrees with the heart of his criticism, adds two cautions, and states where PQNK differs from his own method. It then asks why agriculture, of all subjects, never developed a science of natural production, and shows how a farmer or a student can begin to practise science in the field today.",
+    ],
+    keyTakeaways: [
+      "A paper can report what nature does. It cannot give nature permission to do it.",
+      "Science is to observe, ask, propose an answer, test it, and keep it only as long as nature agrees.",
+      "Peer review is useful for finding mistakes, but reviewers find it hard to judge a paper that says the accepted belief is wrong. Continental drift and the cause of stomach ulcers were both first rejected.",
+      "Being rejected does not prove that an idea is right. The last word belongs to nature, and this rule applies to PQNK as well.",
+      "Captured science usually forms the theory first and then tries to prove it on a small plot of damaged soil.",
+      "PQNK studied natural vegetation first, removed from ACI (Ancient Conventional Industrial) agriculture what went against nature’s rules on broad-acre farms, and then documented how nature had done its work.",
+      "Students of agriculture should meet the field on the first day, with learning and doing hand in hand.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
