@@ -19900,5 +19900,78 @@
 "why":"permanent, covered beds that feed themselves"
 }
 ]
+},
+{
+"slug":"frost-and-the-mulched-potato",
+"primarySubject":"Why frost can burn the leaves of mulched potato more than potato on bare soil, and how to protect them: keep the mulch and spray 2% food-grade ethanol before the frost, when the night is forecast below 7 °C",
+"questionsAnswered":[
+"Why did frost damage my mulched potato more than the conventional field?",
+"Does mulch protect potato from frost?",
+"Should I remove the mulch before a frost?",
+"How do I protect potato from frost?",
+"How much ethanol should I spray on potato for frost?",
+"When should I start the ethanol spray, and how often should I repeat it?",
+"Should I irrigate potato before a frost night?",
+"Will potato recover after frost burns the leaves?",
+"What should I do after frost damage in potato?"
+],
+"keywords":[
+"potato",
+"frost",
+"frost damage",
+"mulch",
+"straw mulch",
+"ethanol spray",
+"2% ethanol",
+"cold night",
+"7 °C",
+"canopy closure",
+"raised bed",
+"ridge planting",
+"tubers",
+"radiation frost",
+"winter"
+],
+"geography":"Universal",
+"crops":[
+"Potato"
+],
+"fieldProblems":[
+"Cold / Frost Damage"
+],
+"problemFamily":[
+"Heat, Weather & Climate"
+],
+"fieldPractices":[
+"Surface Mulching (General)",
+"Irrigation Reduction / Timing Restraint"
+],
+"machineryTools":[],
+"climateType":[
+"Cold / Frost-Prone"
+],
+"scientificDomains":[
+"Climate",
+"Plants",
+"Soil"
+],
+"pqnkPrinciples":[
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Vegetative Growth"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/climate",
+"why":"how soil cover changes the movement of heat on a clear, frosty night"
+},
+{
+"page":"/science/plants",
+"why":"how ethanol helps plant membranes to bear the cold"
+}
+]
 }
 ]

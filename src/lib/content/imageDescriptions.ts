@@ -977,4 +977,16 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Infographic in two panels with the same two students. Left, Only the paper: a young man and a young woman read at a library table among tall piles of papers, with a green field outside the window behind them. Labels: Is it in a paper?; The field is outside. Right, First the field, then the paper: the same students kneel with an older farmer in a straw-covered furrow beside a raised bed of wheat, looking at roots, holding moist soil and lifting the mulch, with a closed book beside them. Labels: Look; Touch; Ask why. Below, five steps joined by arrows: Observe, Ask, Propose an answer, Test, Write and share. Closing line: Look first, ask why, and let nature give the answer.",
   "kp258-img-01.jpg":
     "Infographic in two parts. Above, Dung moves fertility from one field to another: fodder goes from a dry, cracked field to a brown cow at a manger, and a smaller amount of dung goes on to a green field, where a farmer spreads it from a basket. Labels: Fodder; Dung; This field gave the fodder; The animal adds no minerals; This field gets the dung. Below, In PQNK every field feeds itself: two mulched raised beds of green crops with deep roots and white fungal threads, each with a circle of arrows joining plant, mulch and soil. Labels: Residue stays on the bed; Roots stay in the soil; Soil life feeds the next crop. Closing line: Before you praise the green field, ask which field paid.",
+  "kp260-img-01.jpg":
+    "Infographic. On a frosty night, mulch protects the roots. The leaves need their own protection. Above left, Bare, moist soil: soil warmth rises through the leaves; roots and tubers lose warmth. Above right, Soil under mulch: less warmth reaches the leaves; the top of the straw turns cold; warmth stays with the roots and tubers. Middle banner: Do not remove the mulch. Protect the leaves. Below, a farmer sprays a potato field, with four steps: Night forecast below 7 °C (45 °F); 2% food-grade ethanol, 20 ml in 1 litre of water; Spray before the frost, not after; Let the leaves cover the bed early. Closing line: The mulch protects what is under it. The farmer protects what is above it.",
+  "kp260-img-02.jpg":
+    "Potato plants standing in straw mulch after frost. The upper leaves are limp and grey, and lower leaves are still green.",
+  "kp260-img-03.jpg":
+    "Another mulched potato plant after frost, with blackened shoots above the straw and green leaves lower down.",
+  "kp260-img-04.jpg":
+    "Small potato plants standing apart in open straw, with limp leaves after frost.",
+  "kp260-img-05.jpg":
+    "Potato plants that have closed over the mulched bed, mostly green after the same frost.",
+  "kp260-img-06.jpg":
+    "Pedaver slide titled Crop condition PQNK vs Ridge planting. Left, raised bed with anti-frost measures using 2% ethanol spray: a green crop covers the beds. Right, ridge planting, the control: the crop is thinner and duller, with bare soil between the rows.",
 };

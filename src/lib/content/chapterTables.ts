@@ -2229,4 +2229,19 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Is called natural or organic", "May have been grown with urea and DAP"],
     ["Needs the same load again next season", "Must be fertilised, or it declines"],
   ] },
+  "kp260-table-01.png": { headers: ["On a clear, frosty night", "Bare, moist soil", "Soil under mulch"], rows: [
+    ["Warmth around roots and tubers", "Lost to the sky", "Kept"],
+    ["Warmth reaching the leaves", "More", "Less"],
+    ["Surface under the leaves", "Soil, warmed from below", "Straw, cold on top"],
+    ["Most likely to be hurt", "Roots and shallow tubers, when the cold is long", "Leaves and growing tips"],
+  ] },
+  "kp260-table-02.png": { headers: ["The spray", "What to do"], rows: [
+    ["Strength", "2%: 20 ml of food-grade ethanol in 1 litre of clean water, or 2 litres in 100 litres. Do not make it stronger, because it can burn the leaves."],
+    ["When to start", "When the forecast for the night is below 7 °C (45 °F), and always before the first frost."],
+    ["Time of day", "In the cooler part of the day, not in strong sun, and early enough for the leaves to dry before dark."],
+    ["How to spray", "A fine spray over the whole plant, especially the growing tips and the low leaves near the straw."],
+    ["How often", "Every 4 to 5 days while the cold lasts."],
+    ["Which plants first", "Small plants, open stands, field edges and low corners."],
+    ["Safety", "Ethanol burns easily. Keep it away from fire and cigarettes. Never use methylated spirit."],
+  ] },
 };

@@ -6862,6 +6862,31 @@ export const papers: Paper[] = [
       "A test for any system: if the material stopped coming, would this field go on producing?",
     ],
   },
+  {
+    slug: "frost-and-the-mulched-potato",
+    kpNumber: 260,
+    libraryDate: "2027-01-01",
+    category: "Water & Climate",
+    title: "Frost and the Mulched Potato: Why Leaves Above the Straw Need Their Own Protection",
+    summary:
+      "Some farmers report that frost burnt their mulched potato more than the bare field next door. The report deserves a straight answer. This paper explains the reason and gives the farmer a simple plan for the cold nights.",
+    publishedDate: "2027-01-01",
+    pdfPath: "/papers/frost-and-the-mulched-potato.pdf",
+    abstract: [
+      "Mulch protects what is under it. It holds the soil’s warmth around the roots, the stem base and the tubers. For the same reason, less warmth rises from the soil at night to the leaves above. On a clear, still, frosty night the air around low leaves over straw can therefore be a little colder than over bare, moist soil, and the cold can last longer. Field measurements in wheat found a difference of about half a degree Celsius. When the temperature is close to the point where potato leaves freeze, half a degree can decide whether a leaf lives or dies.",
+      "The answer is not to remove the mulch, which serves the crop on every day of the season. It is to protect the leaves. PQNK recommends a 2% solution of food-grade ethanol, started when night temperatures are forecast to fall below 7 °C (45 °F) and applied before the frost comes.",
+    ],
+    keyTakeaways: [
+      "On a frosty night mulch keeps the soil’s warmth with the roots and tubers, so less of it reaches the leaves above the straw.",
+      "The difference is small, about half a degree Celsius in wheat, but potato leaves freeze at about minus 1 to minus 3 °C and have little room for it.",
+      "Do not remove the mulch. It saves water, feeds the soil life, and protects the tubers, the stem base and the buds that can grow again.",
+      "Spray 2% food-grade ethanol, 20 ml in 1 litre of clean water, when the night is forecast below 7 °C (45 °F), and always before the first frost.",
+      "Repeat every 4 to 5 days while the cold lasts, and finish the whole field before the cold night.",
+      "Small plants in open straw suffer most. Plant early and close the canopy, so the leaves hide the straw from the sky.",
+      "Do not irrigate to fight a frost, and do not push soft growth late with nitrogen.",
+      "In an earlier field comparison, potato on mulched raised beds with the 2% ethanol spray stayed green while the ridge-planted control was thin and dull.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
