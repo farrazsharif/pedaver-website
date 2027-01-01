@@ -6789,6 +6789,30 @@ export const papers: Paper[] = [
       "Industry serves the farmer by making tools that last for years, and by storing and processing the produce.",
     ],
   },
+  {
+    slug: "small-is-not-the-problem",
+    kpNumber: 257,
+    libraryDate: "2027-01-01",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "Small Is Not the Problem: What an Acre and a Half Can Teach, and What PQNK Adds",
+    summary:
+      "A vegetable farm of 1.5 acres, never ploughed and run without a tractor, reports about $350,000 a year. This paper sets its working rules beside One Acre Prosperity, the PQNK plan for one family on one acre, and shows where the two agree, where they differ, and what the soil adds.",
+    publishedDate: "2027-01-01",
+    pdfPath: "/papers/small-is-not-the-problem.pdf",
+    abstract: [
+      "Small farmers are often told that their land is too small to support a family. In December 2026 the publication Farming Up described a market garden that points the other way: an acre and a half that has never been ploughed, has no tractor and replants its beds on the day they are harvested. Much of its discipline is also found in One Acre Prosperity (OAP), the PQNK plan for a household on one acre.",
+      "This paper compares the two. They agree on staying small, avoiding debt for equipment, permanent beds and keeping every bed at work. They differ on choosing land, crop rotation, the harvest week and hired labour. The largest difference is the soil. The article explains how to run a small farm well. PQNK also explains how to restore the soil on which the farm depends, so that the need for purchased inputs comes to an end.",
+    ],
+    keyTakeaways: [
+      "Small is not the problem. An empty, bare field is.",
+      "Both farms replant each bed on the day it is harvested. This is possible only on a permanent bed that is never ploughed.",
+      "PQNK goes one step further: where light, water and working space allow, the next crop is planted into the standing crop.",
+      "The article advises buying good soil. Most small farmers cannot choose their land, so PQNK restores the soil the family already has.",
+      "Mature PQNK soil needs no crop rotation. The same crop can follow itself.",
+      "A family without a cold store should plant and harvest a little every day, to meet daily demand.",
+      "The article’s figure of $350,000 a year may be sales and not profit, and it belongs to its own market. OAP aims at a gross income of Rs. 1,000,000 or more from one acre each year once the system is established. It is an aim and not a guarantee.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {

@@ -19665,5 +19665,92 @@
 "why":"why the hard layer forms, and how living roots keep the soil open after it is broken"
 }
 ]
+},
+{
+"slug":"small-is-not-the-problem",
+"primarySubject":"Small farm income and discipline: the working rules of a 1.5-acre no-till market garden compared with One Acre Prosperity, the PQNK plan for one family on one acre",
+"questionsAnswered":[
+"Can one acre support a family?",
+"Is my land too small to earn a living?",
+"How can I earn more from a small farm without buying more land?",
+"Can I replant a bed on the day I harvest it?",
+"Do I need to rotate vegetables on a small farm?",
+"Should I buy better land or restore the land I have?",
+"How much can one acre earn under One Acre Prosperity?",
+"How does a family begin PQNK on one acre?"
+],
+"keywords":[
+"small farm",
+"one acre prosperity",
+"OAP",
+"market garden",
+"no-till vegetables",
+"same-day replanting",
+"crop in crop",
+"circular production",
+"farm income per acre",
+"smallholder",
+"permanent beds",
+"daily harvest",
+"no crop rotation",
+"farming without debt"
+],
+"geography":"Universal",
+"crops":[
+"Radish",
+"Lettuce",
+"Common Bean",
+"Tomato",
+"Onion"
+],
+"fieldProblems":[
+"Bare / Exposed Soil",
+"External Input Dependency",
+"High Input / Production Cost",
+"Hardpan"
+],
+"problemFamily":[
+"Cost, Profit & Markets",
+"Soil & Roots",
+"Transition / Conversion"
+],
+"fieldPractices":[
+"Permanent Raised Bed Formation",
+"Surface Mulching (General)",
+"Mechanical Hardpan Breaking (Subsoiling)",
+"Staggered / Continuous Planting Schedule",
+"Intercropping / Companion Planting",
+"Soil Moisture Ball/Field Test"
+],
+"machineryTools":[
+"Subsoiler / Hardpan Breaker"
+],
+"climateType":[],
+"scientificDomains":[
+"Economics",
+"Production Architecture",
+"Soil"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover"
+],
+"productionStages":[
+"Planting",
+"Harvest",
+"Transition/Conversion"
+],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/production-architecture",
+"why":"permanent beds that can be replanted on the day of harvest"
+},
+{
+"page":"/science/soil",
+"why":"how a covered, undisturbed bed becomes richer with every crop"
+}
+]
 }
 ]

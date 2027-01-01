@@ -2206,4 +2206,15 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["As the years pass", "More power and more inputs are needed", "Less work is left for the machine"],
     ["What industry sells", "Tools, and inputs that must be bought every season", "Tools that last for years"],
   ] },
+  "kp257-table-01.png": { headers: ["Rule in the article", "In PQNK", "Do they agree?"], rows: [
+    ["1. Begin with one or two acres and stay small", "OAP is designed for one family on one acre", "Yes"],
+    ["2. Do not borrow for equipment", "The heavy machines are needed once and can be hired. On mature soil there are no inputs to borrow for", "Yes"],
+    ["3. Work a full year on another farm first", "Learning and application go together from the first day, on the farmer’s own land", "Partly"],
+    ["4. Buy good soil and water, and avoid heavy clay and very sandy land", "Restore the soil the family already has", "No"],
+    ["5. Draw the whole farm before building, with beds of one size", "Step One is to design the field. The beds are permanent", "Yes"],
+    ["6. Choose tools that fit the farm. No tractor", "Hand tools and hand-pushed planters suit one acre. A subsoiler is needed once where there is a hardpan", "Partly"],
+    ["7. Replant each bed on the day it is harvested", "Crop after crop, and also crop in crop: the next crop is planted into the standing one", "Yes"],
+    ["7. Rotate tomato and the onion family over four years", "Mature PQNK soil needs no rotation. The same crop can follow itself", "No"],
+    ["8. Harvest on only two days a week", "Plant and harvest a little every day, to meet daily demand", "No"],
+  ] },
 };

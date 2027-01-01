@@ -971,4 +971,6 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "SIPP with the mulcher, a green tractor-mounted machine seen from the side. From left to right: a belt drive with the live mulch crimper below it, a covered mulcher with a row of bent tines, flat slit discs, clear seed boxes, and open steel wheels at the rear.",
   "kp256-img-03.jpg":
     "Three green PQNK planters side by side: a tractor-mounted five-row VIPP on rubber tyres, a hand-pushed five-row VIPP on four wheels, and a hand-pushed single-row VIPP on one wheel.",
+  "kp257-img-01.jpg":
+    "Infographic of the same acre and the same family. Left, One acre, empty and bare: a farmer and his wife stand before cracked, bare soil. Labels: Nothing growing; No cover; Hardpan. Right, The same acre, planted and covered: the family works among mulched beds full of vegetables, with roots going deep into the soil. Labels: A crop on every bed; Mulch all year; Deep living roots. Below, three steps: Harvest, Plant the same day, The next crop grows. Closing line: Small is not the problem. An empty, bare field is.",
 };
