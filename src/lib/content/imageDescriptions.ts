@@ -989,4 +989,6 @@ export const IMAGE_DESCRIPTIONS: Record<string, string> = {
     "Potato plants that have closed over the mulched bed, mostly green after the same frost.",
   "kp260-img-06.jpg":
     "Pedaver slide titled Crop condition PQNK vs Ridge planting. Left, raised bed with anti-frost measures using 2% ethanol spray: a green crop covers the beds. Right, ridge planting, the control: the crop is thinner and duller, with bare soil between the rows.",
+  "kp261-img-01.jpg":
+    "Infographic. Insects need food, shelter and a place to raise their young. Left, A field that takes them away: a tractor ploughs dry, bare, cracked land. Labels: Poison kills the guards; Bare soil gives no shelter; Ploughing breaks the nests. Right, A field that brings them back: mulched beds with flowers, many crops, a ladybird and a bird, and deep roots below. Labels: Flowers and many crops give food; Mulch gives shelter; Undisturbed soil is a safe nursery. Middle banner: Give the field back its home, and the workers return. Below, four workers: Pollinators set the fruit; Guards eat the pests; Cleaners recycle the residue; Birds find their food. Closing line: Do not ask how to kill the insect. Ask what the field has lost.",
 };

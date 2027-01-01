@@ -2244,4 +2244,26 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["Which plants first", "Small plants, open stands, field edges and low corners."],
     ["Safety", "Ethanol burns easily. Keep it away from fire and cigarettes. Never use methylated spirit."],
   ] },
+  "kp261-table-01.png": { headers: ["Where", "What was found", "What a careful reader should know"], rows: [
+    ["63 nature areas, Germany", "Flying insect weight down by more than 75% from 1989 to 2016 (Source 1)", "Some scientists say weather explains the change. The first authors have answered that it does not (Source 2)."],
+    ["A mountain meadow, Colorado, USA", "Flying insects down 72.4% in 20 years (Source 3)", "Far from farms. The fall went together with warmer summers."],
+    ["United States", "Butterflies down 22% from 2000 to 2020 (Source 4)", "The film says 2022. A later correction gives about 19%."],
+    ["European Union", "Grassland butterflies down 47% since 1991 (Source 5)", "More intensive farming and changes in land use are named as the main causes."],
+    ["North America", "About 2.9 billion fewer birds since 1970, a fall of 29% (Source 6)", "Loss of insects is one cause among several."],
+  ] },
+  "kp261-table-02.png": { headers: ["ACI practice", "What it does to insects"], rows: [
+    ["Ploughing", "Breaks open the nurseries in the soil. About three out of four kinds of bees nest in the ground, and many build their cells in the top 8 inches (20 cm), where the plough works (Source 8)."],
+    ["Insecticide sprays", "Kill the guards together with the pest. The pest returns first, because it breeds faster."],
+    ["Insecticide on the seed", "Enters the soil and the plant. In one field trial with treated seed, 70 percent fewer adult fireflies appeared (Source 9)."],
+    ["Weedkillers and one crop over wide areas", "Leave nothing to eat except for the few days when the crop is in flower."],
+    ["Burning residue and leaving soil bare", "Burns or exposes eggs, larvae and sleeping adults. Bare soil in summer reaches 60 to 66 °C (140 to 151 °F) (KP-056)."],
+    ["Flooding the field", "Fills the nests and passages in the soil with water."],
+  ] },
+  "kp261-table-03.png": { headers: ["What an insect needs", "How a PQNK field gives it"], rows: [
+    ["A safe nursery", "The hardpan is broken once with a subsoiler and the soil is never ploughed again. Roots stay in the ground, and eggs and larvae are left in peace."],
+    ["Shelter", "Permanent mulch keeps the surface cool in summer, mild in winter and moist. On a hot day it has been measured at 31 °C (88 °F) under mulch, when bare soil was above 60 °C (KP-056)."],
+    ["Food in every month", "Crops follow one another without a gap. Cover crops, intercrops, trees, field edges and flowers add to the table."],
+    ["Freedom from poison", "Where every PQNK step is followed, pests stay below 2 percent and are gone within days. No spray is needed, so the guards stay alive."],
+    ["Soil with air in it", "Water is given in furrows and only when the ball test asks for it. The beds are never flooded."],
+  ] },
 };

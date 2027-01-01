@@ -19973,5 +19973,82 @@
 "why":"how ethanol helps plant membranes to bear the cold"
 }
 ]
+},
+{
+"slug":"the-silent-fields",
+"primarySubject":"Why insects are disappearing, how ploughing, pesticide, bare soil and single crops remove their food, shelter and nurseries, and how PQNK fields bring pollinators, predators and decomposers back",
+"questionsAnswered":[
+"Why are insects disappearing?",
+"Where have the fireflies and butterflies gone?",
+"How does ploughing harm bees and other insects?",
+"How much have insects declined?",
+"Do food crops depend on insects?",
+"How can a farm bring beneficial insects back?",
+"Does mulch help insects?",
+"Is it enough to stop spraying?",
+"What can I do at home to help insects?"
+],
+"keywords":[
+"insects",
+"insect decline",
+"bees",
+"ground-nesting bees",
+"fireflies",
+"butterflies",
+"ladybirds",
+"lacewings",
+"pollinators",
+"predators",
+"birds",
+"drongo",
+"pesticide",
+"ploughing",
+"biodiversity",
+"mulch"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"Beneficial Insect / Predator Decline",
+"Biodiversity Loss",
+"General Pest Pressure"
+],
+"problemFamily":[
+"Pests, Diseases & Weeds"
+],
+"fieldPractices":[
+"Biodiversity Habitat Fostering",
+"Biological Pest Suppression",
+"Surface Mulching (General)",
+"PQNK Transition Protocol (Staged)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Biodiversity",
+"Crop Protection"
+],
+"pqnkPrinciples":[
+"Maximum Biodiversity",
+"No Soil Disturbance",
+"Permanent Biological Cover",
+"No Inundation"
+],
+"productionStages":[
+"Transition/Conversion",
+"Reproductive/Flowering"
+],
+"evidenceType":"Scientific Mechanism",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/biodiversity",
+"why":"how food, shelter and undisturbed soil bring insects and birds back to a farm"
+},
+{
+"page":"/science/crop-protection",
+"why":"why living predators keep pests low without spraying"
+}
+]
 }
 ]

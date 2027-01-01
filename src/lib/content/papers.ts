@@ -6887,6 +6887,31 @@ export const papers: Paper[] = [
       "In an earlier field comparison, potato on mulched raised beds with the 2% ethanol spray stayed green while the ridge-planted control was thin and dull.",
     ],
   },
+  {
+    slug: "the-silent-fields",
+    kpNumber: 261,
+    libraryDate: "2027-01-01",
+    category: "Plant Physiology & Production Systems",
+    title: "The Silent Fields: Why Insects Are Disappearing and How Farms Can Bring Them Back",
+    summary:
+      "A short film now being shared asks a simple question: when did you last see a windshield covered in insects? The silence it describes is real. What the film leaves out is the farm, where much of the loss began and where much of the recovery can begin.",
+    publishedDate: "2027-01-01",
+    pdfPath: "/papers/the-silent-fields.pdf",
+    abstract: [
+      "Insects are becoming fewer in many parts of the world. In nature reserves in Germany the weight of flying insects fell by more than 75 percent in 27 years. A widely shared film presents these losses and asks people to plant flowers and switch off lights. That is good advice, but it does not reach the largest piece of land that people manage, which is the farm.",
+      "This paper checks the film’s figures, adds one fact that it missed, and explains how Ancient Conventional Industrial (ACI) agriculture removes the food, the shelter and the nurseries of insects. It then shows how PQNK restores them through its ordinary work: no ploughing, no poison, permanent mulch, living roots and many kinds of plants. The farmer gains from this directly, because most insects in a balanced field are workers and guards and not enemies.",
+    ],
+    keyTakeaways: [
+      "An insect needs food, shelter and a place to raise its young. Ploughing, poison and bare soil take away all three.",
+      "In 63 nature areas in Germany the weight of flying insects fell by more than 75 percent from 1989 to 2016. The film does not say that 94 percent of the trap sites were enclosed by agricultural fields.",
+      "A reserve is an island. Insects cannot be saved behind a fence while the fields outside have no place for them.",
+      "About three out of four kinds of bees nest in the ground, and many build their cells where the plough works.",
+      "Insects guard the crop, clean the field, feed the birds and set most fruit. A farmer who loses these workers must do their work with money.",
+      "Where every PQNK step is followed, pests stay below 2 percent and are gone within days, so no spray is needed and the guards stay alive.",
+      "Stopping the spray alone is not enough. All eight steps of the PQNK transition belong together.",
+      "Farming cannot solve every cause of the loss, but it is the part that is in our hands, and it covers about 40 percent of the Earth’s land.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
