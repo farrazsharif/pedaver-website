@@ -6872,6 +6872,10 @@ export const papers: Paper[] = [
       "Some farmers report that frost burnt their mulched potato more than the bare field next door. The report deserves a straight answer. This paper explains the reason and gives the farmer a simple plan for the cold nights.",
     publishedDate: "2027-01-01",
     pdfPath: "/papers/frost-and-the-mulched-potato.pdf",
+    translationPdfs: [
+      { label: "Read in Urdu (PDF)", href: "/papers/frost-and-the-mulched-potato-urdu.pdf", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/frost-and-the-mulched-potato-hindi.pdf", lang: "hi" },
+    ],
     abstract: [
       "Mulch protects what is under it. It holds the soil’s warmth around the roots, the stem base and the tubers. For the same reason, less warmth rises from the soil at night to the leaves above. On a clear, still, frosty night the air around low leaves over straw can therefore be a little colder than over bare, moist soil, and the cold can last longer. Field measurements in wheat found a difference of about half a degree Celsius. When the temperature is close to the point where potato leaves freeze, half a degree can decide whether a leaf lives or dies.",
       "The answer is not to remove the mulch, which serves the crop on every day of the season. It is to protect the leaves. PQNK recommends a 2% solution of food-grade ethanol, started when night temperatures are forecast to fall below 7 °C (45 °F) and applied before the frost comes.",
