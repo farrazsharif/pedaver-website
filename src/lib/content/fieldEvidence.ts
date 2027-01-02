@@ -1727,6 +1727,29 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedKpSlug: "the-nutritional-roots-of-healthcare-expansion",
     tags: ["food and health", "ultra-processed food", "fatty liver disease", "children", "United States", "Robert F. Kennedy Jr.", "RFK Jr.", "pesticides", "chemical residue", "whole food", "nutrition", "living soil", "soil microbes", "ACI", "potato", "corn", "three crops a year", "mulch", "raised beds", "advisory", "KP-179", "KP-222"],
   },
+  {
+    feNumber: 107,
+    title: "Who Keeps the Money from 100 Maunds of Maize?",
+    evidenceTypes: ["Farmer Testimony", "Advisory"],
+    cropOrTopic: "Maize: a farmer's cost of production for one acre, conventional and PQNK",
+    year: 2027,
+    date: "2027-01-02",
+    location: "Pakistan",
+    summary:
+      "A farmer in Pakistan added up the whole bill for one acre of maize. Conventional maize costs Rs 219,000 with rent, so a harvest of 100 maunds (4 tonnes) at Rs 2,200 a maund leaves Rs 1,000. On PQNK beds the bill is Rs 70,000, and 60 maunds leave Rs 62,000. The conventional crop needs about 100 maunds to pay its costs; the PQNK crop needs about 32. With the same rent on both sides, PQNK still leaves Rs 22,000. The record checks the addition and the price of the fertiliser, answers three fair questions (cheaper land, the first year, and zero fertiliser), carries the figures through a full year as a calculation and not a promise, and ends with a sum that any farmer can do for their own field.",
+    sourcePlatform: "Other",
+    sourceUrl: "/field-evidence/ke-107-who-keeps-the-money-maize.pdf",
+    clippingImage: "/field-evidence/ke-107-maize-on-mulched-beds.jpg",
+    transcriptPdfsLabel: "Sources and further reading:",
+    transcriptPdfs: [
+      { label: "PQNK Book, Chapter 36: Maize, Up to Four Crops a Year", href: "/books/natural-ecosystem-science/maize/", lang: "en" },
+      { label: "KP-226, Ask PQNK Field Answers 1: the cost of converting a field", href: "/papers/ask-pqnk-field-answers-1/", lang: "en" },
+      { label: "Fertiliser prices, December 2026 (Zarat Ghar)", href: "https://zaratghar.com/fertilizer-price/", lang: "en" },
+      { label: "Crop Yield Calculator", href: "/yield-calculator/", lang: "en" },
+    ],
+    relatedKpSlug: "the-purchased-input-treadmill",
+    tags: ["maize", "corn", "cost of production", "economics", "profit", "break-even", "land rent", "fertiliser price", "urea", "DAP", "hybrid seed", "100 maunds", "three crops a year", "silage", "mulch", "raised beds", "heat", "Pakistan", "KP-192", "KP-226"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {

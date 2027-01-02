@@ -2309,4 +2309,28 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["7. Who paid, and does the answer sell something?", "This does not make the paper false. It is a reason to read it twice."],
     ["8. Can I see it in a field?", "A true result can be seen again. Go and look, dig and touch."],
   ] },
+  "ke107-table-01.png": { headers: ["Cost", "Conventional", "PQNK"], rows: [
+    ["Fertiliser", "90,000", "0"],
+    ["Two caterpillar sprays, two granular pesticides, one fungicide", "15,000", "0"],
+    ["Land preparation", "15,000", "0"],
+    ["Labour for planting", "2,000", "0"],
+    ["Seed", "22,000", "15,000"],
+    ["Land rent for one crop", "75,000", "35,000"],
+    ["Other costs", "Not listed", "20,000"],
+    ["Total cost", "219,000", "70,000"],
+    ["Harvest", "100 maunds", "60 maunds"],
+    ["Income at Rs 2,200 a maund", "220,000", "132,000"],
+    ["Left with the farmer", "1,000", "62,000"],
+  ] },
+  "ke107-table-02.png": { headers: ["What changes", "Conventional", "PQNK"], rows: [
+    ["Nothing goes wrong", "1,000 left", "62,000 left"],
+    ["The harvest is 10 maunds lower", "21,000 lost", "40,000 left"],
+    ["The price falls to Rs 2,000", "19,000 lost", "50,000 left"],
+  ] },
+  "ke107-table-03.png": { headers: ["One acre, one year", "Conventional, two crops", "PQNK, two crops", "PQNK, three crops"], rows: [
+    ["Income", "440,000", "264,000", "396,000"],
+    ["Rent for the year", "150,000", "70,000", "70,000"],
+    ["All other costs", "288,000", "70,000", "105,000"],
+    ["Left with the farmer", "2,000", "124,000", "221,000"],
+  ] },
 };
