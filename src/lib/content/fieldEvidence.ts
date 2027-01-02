@@ -1740,8 +1740,10 @@ export const fieldEvidence: FieldEvidence[] = [
     sourcePlatform: "Other",
     sourceUrl: "/field-evidence/ke-107-who-keeps-the-money-maize.pdf",
     clippingImage: "/field-evidence/ke-107-maize-on-mulched-beds.jpg",
-    transcriptPdfsLabel: "Sources and further reading:",
+    transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF), sources and further reading:",
     transcriptPdfs: [
+      { label: "اردو", href: "/field-evidence/ke-107-who-keeps-the-money-maize-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-107-who-keeps-the-money-maize-hindi.pdf", lang: "hi" },
       { label: "PQNK Book, Chapter 36: Maize, Up to Four Crops a Year", href: "/books/natural-ecosystem-science/maize/", lang: "en" },
       { label: "KP-226, Ask PQNK Field Answers 1: the cost of converting a field", href: "/papers/ask-pqnk-field-answers-1/", lang: "en" },
       { label: "Fertiliser prices, December 2026 (Zarat Ghar)", href: "https://zaratghar.com/fertilizer-price/", lang: "en" },
