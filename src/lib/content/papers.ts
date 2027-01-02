@@ -6929,6 +6929,10 @@ export const papers: Paper[] = [
       "Computers are now finding false numbers in printed papers. That is useful work. But no computer can find the question that was left out of an honest one. With BT, the guard inside the plant, as the clearest example, and eight questions to ask any agricultural paper.",
     publishedDate: "2027-01-02",
     pdfPath: "/papers/the-question-nobody-asked.pdf",
+    translationPdfs: [
+      { label: "Read in Urdu (PDF)", href: "/papers/the-question-nobody-asked-urdu.pdf", lang: "ur" },
+      { label: "Read in Hindi (PDF)", href: "/papers/the-question-nobody-asked-hindi.pdf", lang: "hi" },
+    ],
     abstract: [
       "In December 2026 two groups used artificial intelligence to read about nine million scientific papers. They flagged 740 in which the numbers look as if a computer had made them. A reel now being shared on Facebook presents this and similar reports as proof that science has failed. This paper checks those claims and finds that most of the figures are real, but that the conclusion goes too far.",
       "It then turns to a deeper problem, which matters more to the farmer. A paper can be honest, correct and carefully reviewed, and still mislead, because the experiment never asked the most important question. Agriculture is full of such papers. The clearest example is BT, the soil bacterium that protects plants from within, which was bottled and sold before anyone asked why the soil had stopped supplying it. The paper gives one well-recorded case from the rice fields of Indonesia, and ends with eight questions that any farmer or student can put to an agricultural paper.",
