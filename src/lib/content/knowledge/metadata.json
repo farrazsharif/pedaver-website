@@ -20056,5 +20056,70 @@
 "why":"why living predators keep pests low without spraying"
 }
 ]
+},
+{
+"slug":"the-question-nobody-asked",
+"primarySubject":"What a published scientific paper can and cannot prove, why agricultural experiments on ploughed and bare soil leave out the main question, and how the many kinds of BT in living soil protect plants",
+"questionsAnswered":[
+"Can published scientific papers be trusted?",
+"How many papers were flagged for computer-made data?",
+"How do I read an agricultural research paper?",
+"What is BT and how does it protect plants?",
+"Is BT only for caterpillars?",
+"Does BT live naturally inside plants?",
+"Why did BT cotton not solve the pest problem?",
+"Why did the brown planthopper become a pest in Indonesia?",
+"Has PQNK been published in a scientific journal?"
+],
+"keywords":[
+"science",
+"published papers",
+"peer review",
+"paper mills",
+"artificial intelligence",
+"BT",
+"Bacillus thuringiensis",
+"BT cotton",
+"sucking insects",
+"whitefly",
+"bollworm",
+"brown planthopper",
+"Indonesia",
+"natural pest control",
+"fertiliser trials",
+"hardpan"
+],
+"geography":"Universal",
+"crops":[],
+"fieldProblems":[
+"General Pest Pressure",
+"Beneficial Insect / Predator Decline"
+],
+"problemFamily":[
+"Pests, Diseases & Weeds"
+],
+"fieldPractices":[
+"Biological Pest Suppression",
+"Surface Mulching (General)"
+],
+"machineryTools":[],
+"climateType":[],
+"scientificDomains":[
+"Crop Protection"
+],
+"pqnkPrinciples":[
+"No Soil Disturbance",
+"Permanent Biological Cover",
+"No Inundation"
+],
+"productionStages":[],
+"evidenceType":"Philosophical/Framework Argument",
+"authorityStatus":"Current / Approved PQNK Knowledge",
+"scienceLinks":[
+{
+"page":"/science/crop-protection",
+"why":"why BT and living predators keep pests low without spraying"
+}
+]
 }
 ]

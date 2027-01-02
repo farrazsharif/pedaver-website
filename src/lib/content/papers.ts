@@ -6919,6 +6919,31 @@ export const papers: Paper[] = [
       "Farming cannot solve every cause of the loss, but it is the part that is in our hands, and it covers about 40 percent of the Earth’s land.",
     ],
   },
+  {
+    slug: "the-question-nobody-asked",
+    kpNumber: 262,
+    libraryDate: "2027-01-02",
+    category: "PQNK Philosophy, Framework & Economics",
+    title: "The Question Nobody Asked: What a Published Paper Can and Cannot Prove",
+    summary:
+      "Computers are now finding false numbers in printed papers. That is useful work. But no computer can find the question that was left out of an honest one. With BT, the guard inside the plant, as the clearest example, and eight questions to ask any agricultural paper.",
+    publishedDate: "2027-01-02",
+    pdfPath: "/papers/the-question-nobody-asked.pdf",
+    abstract: [
+      "In December 2026 two groups used artificial intelligence to read about nine million scientific papers. They flagged 740 in which the numbers look as if a computer had made them. A reel now being shared on Facebook presents this and similar reports as proof that science has failed. This paper checks those claims and finds that most of the figures are real, but that the conclusion goes too far.",
+      "It then turns to a deeper problem, which matters more to the farmer. A paper can be honest, correct and carefully reviewed, and still mislead, because the experiment never asked the most important question. Agriculture is full of such papers. The clearest example is BT, the soil bacterium that protects plants from within, which was bottled and sold before anyone asked why the soil had stopped supplying it. The paper gives one well-recorded case from the rice fields of Indonesia, and ends with eight questions that any farmer or student can put to an agricultural paper.",
+    ],
+    keyTakeaways: [
+      "A paper can answer only the question it was given. Before accepting the answer, look at the question.",
+      "False papers are being found by the method of science itself. A flag is a reason to look, not a verdict.",
+      "A fertiliser experiment on ploughed, bare and compacted soil measures the need of a damaged soil. It does not show the need of the plant.",
+      "BT is the fundamental method of plant protection in nature. Many kinds of it live in soil, and each acts on its own group of insects: caterpillars, beetles, flies and sucking insects.",
+      "BT can enter the root and live inside the plant. BT seed carries only one or a few of the proteins that nature keeps.",
+      "In Indonesia, insecticide killed the hunters of the brown planthopper and turned it into a national pest. The better question was why it had become a pest at all.",
+      "Eight questions test an agricultural paper, beginning with these: was the soil ploughed, was it covered, and was there a hardpan?",
+      "Observe nature first, then ask, test, measure and let others see. Publication is the last step and not the first.",
+    ],
+  },
 ];
 
 export function getPaperBySlug(slug: string) {
