@@ -1588,7 +1588,7 @@ export const fieldEvidence: FieldEvidence[] = [
     clippingImage: "/field-evidence/ke-100-wheat-on-raised-beds.jpg",
     transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "اردو", href: "/field-evidence/ke-100-farmer-takes-the-tractor-seat-urdu.pdf", lang: "ur" },
+      { label: "اردو", href: "/field-evidence/ke-100-farmer-takes-the-tractor-seat-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "हिन्दी", href: "/field-evidence/ke-100-farmer-takes-the-tractor-seat-hindi.pdf", lang: "hi" },
     ],
     relatedKpSlug: "tractor-traction-from-engine-to-soil",
@@ -1611,7 +1611,7 @@ export const fieldEvidence: FieldEvidence[] = [
     clippingImage: "/field-evidence/ke-101-wheat-roots-with-soil.jpg",
     transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "اردو", href: "/field-evidence/ke-101-soil-clinging-to-the-roots-urdu.pdf", lang: "ur" },
+      { label: "اردو", href: "/field-evidence/ke-101-soil-clinging-to-the-roots-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "हिन्दी", href: "/field-evidence/ke-101-soil-clinging-to-the-roots-hindi.pdf", lang: "hi" },
     ],
     relatedKpSlug: "what-this-uprooted-wheat-plant-is-telling-us",
@@ -1632,7 +1632,7 @@ export const fieldEvidence: FieldEvidence[] = [
     clippingImage: "/field-evidence/ke-102-papaya-after-frost.jpg",
     transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "اردو", href: "/field-evidence/ke-102-frost-damage-on-papaya-urdu.pdf?v=es0102", lang: "ur" },
+      { label: "اردو", href: "/field-evidence/ke-102-frost-damage-on-papaya-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "हिन्दी", href: "/field-evidence/ke-102-frost-damage-on-papaya-hindi.pdf?v=es0102", lang: "hi" },
     ],
     relatedKpSlug: "pqnk-advisory-frost-cold-weather-irrigation",
@@ -1653,7 +1653,7 @@ export const fieldEvidence: FieldEvidence[] = [
     sourceUrl: "/field-evidence/ke-103-papaya-less-sweet-in-winter.pdf",
     transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF):",
     transcriptPdfs: [
-      { label: "اردو", href: "/field-evidence/ke-103-papaya-less-sweet-in-winter-urdu.pdf", lang: "ur" },
+      { label: "اردو", href: "/field-evidence/ke-103-papaya-less-sweet-in-winter-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "हिन्दी", href: "/field-evidence/ke-103-papaya-less-sweet-in-winter-hindi.pdf", lang: "hi" },
     ],
     audioClips: [
@@ -1742,7 +1742,7 @@ export const fieldEvidence: FieldEvidence[] = [
     clippingImage: "/field-evidence/ke-107-maize-on-mulched-beds.jpg",
     transcriptPdfsLabel: "Read it in Urdu or Hindi (PDF), sources and further reading:",
     transcriptPdfs: [
-      { label: "اردو", href: "/field-evidence/ke-107-who-keeps-the-money-maize-urdu.pdf", lang: "ur" },
+      { label: "اردو", href: "/field-evidence/ke-107-who-keeps-the-money-maize-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "हिन्दी", href: "/field-evidence/ke-107-who-keeps-the-money-maize-hindi.pdf", lang: "hi" },
       { label: "PQNK Book, Chapter 36: Maize, Up to Four Crops a Year", href: "/books/natural-ecosystem-science/maize/", lang: "en" },
       { label: "KP-226, Ask PQNK Field Answers 1: the cost of converting a field", href: "/papers/ask-pqnk-field-answers-1/", lang: "en" },
@@ -1768,6 +1768,8 @@ export const fieldEvidence: FieldEvidence[] = [
     transcriptPdfsLabel: "Read the record (PDF):",
     transcriptPdfs: [
       { label: "English", href: "/field-evidence/ke-108-wheat-with-and-without-mulch.pdf", lang: "en" },
+      { label: "اردو", href: "/field-evidence/ke-108-wheat-with-and-without-mulch-urdu.pdf", lang: "ur" },
+      { label: "हिन्दी", href: "/field-evidence/ke-108-wheat-with-and-without-mulch-hindi.pdf", lang: "hi" },
     ],
     relatedKpSlug: "understanding-mulch-types-functions-and-selection",
     relatedCropSlug: "wheat",

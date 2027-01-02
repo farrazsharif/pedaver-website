@@ -6492,7 +6492,7 @@ export const papers: Paper[] = [
     publishedDate: "2026-12-14",
     pdfPath: "/papers/many-names-one-nature-pqnk.pdf",
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/many-names-one-nature-pqnk-urdu.pdf", lang: "ur" },
+      { label: "Read in Urdu (PDF)", href: "/papers/many-names-one-nature-pqnk-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "Read in Hindi (PDF)", href: "/papers/many-names-one-nature-pqnk-hindi.pdf", lang: "hi" },
     ],
     abstract: [
@@ -6618,7 +6618,7 @@ export const papers: Paper[] = [
     publishedDate: "2026-12-21",
     pdfPath: "/papers/tractor-traction-from-engine-to-soil.pdf?v=2",
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-urdu.pdf?v=2", lang: "ur" },
+      { label: "Read in Urdu (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "Read in Hindi (PDF)", href: "/papers/tractor-traction-from-engine-to-soil-hindi.pdf?v=2", lang: "hi" },
     ],
     abstract: [
@@ -6749,7 +6749,7 @@ export const papers: Paper[] = [
     pdfPath: "/papers/circular-production-vegetable-cropping-plan-on-pqnk.pdf?v=es0102",
     videoIds: ["872QI1q6kxo"],
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/circular-production-vegetable-cropping-plan-on-pqnk-urdu.pdf?v=es0102", lang: "ur" },
+      { label: "Read in Urdu (PDF)", href: "/papers/circular-production-vegetable-cropping-plan-on-pqnk-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "Read in Hindi (PDF)", href: "/papers/circular-production-vegetable-cropping-plan-on-pqnk-hindi.pdf?v=es0102", lang: "hi" },
     ],
     abstract: [
@@ -6873,7 +6873,7 @@ export const papers: Paper[] = [
     publishedDate: "2027-01-01",
     pdfPath: "/papers/frost-and-the-mulched-potato.pdf?v=2",
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/frost-and-the-mulched-potato-urdu.pdf?v=2", lang: "ur" },
+      { label: "Read in Urdu (PDF)", href: "/papers/frost-and-the-mulched-potato-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "Read in Hindi (PDF)", href: "/papers/frost-and-the-mulched-potato-hindi.pdf?v=2", lang: "hi" },
     ],
     abstract: [
@@ -6930,7 +6930,7 @@ export const papers: Paper[] = [
     publishedDate: "2027-01-02",
     pdfPath: "/papers/the-question-nobody-asked.pdf",
     translationPdfs: [
-      { label: "Read in Urdu (PDF)", href: "/papers/the-question-nobody-asked-urdu.pdf", lang: "ur" },
+      { label: "Read in Urdu (PDF)", href: "/papers/the-question-nobody-asked-urdu.pdf?v=ur0102", lang: "ur" },
       { label: "Read in Hindi (PDF)", href: "/papers/the-question-nobody-asked-hindi.pdf", lang: "hi" },
     ],
     abstract: [
