@@ -1752,6 +1752,27 @@ export const fieldEvidence: FieldEvidence[] = [
     relatedKpSlug: "the-purchased-input-treadmill",
     tags: ["maize", "corn", "cost of production", "economics", "profit", "break-even", "land rent", "fertiliser price", "urea", "DAP", "hybrid seed", "100 maunds", "three crops a year", "silage", "mulch", "raised beds", "heat", "Pakistan", "KP-192", "KP-226"],
   },
+  {
+    feNumber: 108,
+    title: "Same Field, Same Day: Wheat With and Without Mulch",
+    evidenceTypes: ["Farmer Testimony", "Field Evidence"],
+    cropOrTopic: "Two-month-old wheat on PQNK beds with rice-straw mulch and without it, beside a conventional field",
+    year: 2027,
+    date: "2027-01-02",
+    farmer: "Atiq",
+    summary:
+      "In this video (Urdu, 6 minutes) farmer Atiq shows two-month-old wheat on a 9-kanal field, a little over one acre, with five rows on each 42-inch PQNK bed. All of it was sown on 28 October 2026. Rice straw was spread over the first five or six beds after sowing; there was not enough for the rest. The beds under straw were given no fertiliser and show many tillers and the best growth. The bare beds were given 9 kg of urea phosphate, 12 kg of SOP and one bag of urea, and are still behind. A conventional field next to them is a darker green, which the farmer puts down to the fertiliser. The field has had two waterings in two months: the first took six to seven hours, the second, with the furrows only half full, took four. To the question of whether the furrows waste land, the farmer answers: complete the number of plants, and the yield will be complete. The grain is still to come; the film records what can be seen at two months.",
+    sourcePlatform: "YouTube",
+    sourceUrl: "https://youtu.be/LhKfuZTAg0c",
+    videoId: "LhKfuZTAg0c",
+    transcriptPdfsLabel: "Read the record (PDF):",
+    transcriptPdfs: [
+      { label: "English", href: "/field-evidence/ke-108-wheat-with-and-without-mulch.pdf", lang: "en" },
+    ],
+    relatedKpSlug: "understanding-mulch-types-functions-and-selection",
+    relatedCropSlug: "wheat",
+    tags: ["wheat", "mulch", "rice straw", "parali", "no fertiliser", "tillers", "tillering", "five rows", "42-inch bed", "raised beds", "furrow", "irrigation water", "water saving", "ball test", "conventional wheat", "comparison", "urea", "SOP", "plant population", "farmer testimony", "Atiq", "Urdu", "KE-093", "KE-094"],
+  },
 ];
 
 export function getFieldEvidenceByFeNumber(feNumber: number) {

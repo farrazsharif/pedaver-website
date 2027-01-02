@@ -2333,4 +2333,9 @@ export const CHAPTER_TABLES: Record<string, ChapterTable> = {
     ["All other costs", "288,000", "70,000", "105,000"],
     ["Left with the farmer", "2,000", "124,000", "221,000"],
   ] },
+  "ke108-table-01.png": { headers: ["What the farmer tells us", "PQNK beds with mulch", "PQNK beds without mulch", "Conventional field next to it"], rows: [
+    ["Soil cover", "Rice straw, spread after sowing", "None", "Not stated"],
+    ["Fertiliser so far", "None", "9 kg urea phosphate with the first water; 12 kg SOP and one bag of urea with the second", "“Quite a lot”; amount not stated"],
+    ["What is seen at two months", "Many tillers, the best growth in the field", "Good growth, but behind the mulched beds; one lighter bed is still making its tillers", "A darker green, which the farmer puts down to the fertiliser"],
+  ] },
 };
